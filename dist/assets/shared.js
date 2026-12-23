@@ -378,6 +378,7 @@ export function createResultCard(pokemon, options = {}) {
           <span>Shiny artwork</span>
         </label>
         <button type="button" class="button button-secondary copy-link">${escapeHtml(copyLabel)}</button>
+        ${pokemon.slug ? `<a class="button button-secondary result-pokemon-link" href="/pokemon/${escapeHtml(pokemon.slug)}/">Pokédex page</a>` : ''}
         ${showPickAgain ? `<button type="button" class="button button-primary pick-again">${escapeHtml(pickAgainLabel)}</button>` : ''}
       </div>
     </div>

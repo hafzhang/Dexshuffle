@@ -46,6 +46,15 @@ export const TYPE_META = {
   fairy: { name: 'Fairy', color: '#f9a8d4', ink: '#831843' },
 };
 
+export const POKEDEX = {
+  key: 'pokedex',
+  slug: 'pokedex',
+  href: '/pokedex/',
+  nav: 'Pokédex',
+  name: 'Pokémon Pokédex',
+  short: 'Search and filter all 1,025 Pokémon by generation and type.',
+};
+
 export const TOOLS = [
   {
     key: 'home',

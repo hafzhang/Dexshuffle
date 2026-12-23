@@ -1,5 +1,6 @@
 #!/usr/bin/env node
-// 构建 5 页静态站点：生成 HTML、sitemap、robots，并复制 data/images/assets 到 dist/。
+// 构建静态站点：工具页 + Pokédex + Generation/Type/Pokémon 详情页，生成 HTML、sitemap、robots，
+// 并复制 data/images/assets 到 dist/。
 
 import { access, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -9,12 +10,36 @@ import {
   NAME_PREFIXES,
   NAME_ROOTS,
   PAGE_META,
+  POKEDEX,
   SITE_NAME,
   SITE_ORIGIN,
   TOOLS,
   TYPE_META,
   TYPE_ORDER,
 } from '../site/assets/content.js';
+import { createPage } from './seo/page-registry.mjs';
+import { generateGenerationPages } from './seo/generate-generation.mjs';
+import { generateTypePages } from './seo/generate-type.mjs';
+import { generatePokemonDetailPages } from './seo/generate-pokemon.mjs';
+import { generatePokedexPages } from './seo/generate-pokedex.mjs';
+import { generateSitemap } from './seo/generate-sitemap.mjs';
+import { buildPageJsonLd, breadcrumbItems } from './seo/generate-jsonld.mjs';
+import { validateSourceData } from './seo/validators/validate-data.mjs';
+import { validatePageRegistry } from './seo/validators/validate-pages.mjs';
+import { validateBuiltLinks } from './seo/validators/validate-links.mjs';
+import { validateSeoOutput } from './seo/validators/validate-seo.mjs';
+import {
+  GEN_REGIONS,
+  escapeHtml,
+  formatNumber,
+  genPath,
+  heroHtml,
+  pokemonCardHtml,
+  pokemonPath,
+  typeBadge,
+  typeName,
+  typePath,
+} from './seo/html-utils.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -25,28 +50,6 @@ const ORIGIN = (process.env.SITE_ORIGIN || SITE_ORIGIN).replace(/\/$/, '');
 
 let manifest = null;
 let pokemon = null;
-
-const GEN_REGIONS = {
-  1: 'Kanto',
-  2: 'Johto',
-  3: 'Hoenn',
-  4: 'Sinnoh',
-  5: 'Unova',
-  6: 'Kalos',
-  7: 'Alola',
-  8: 'Galar',
-  9: 'Paldea',
-};
-
-const escapeHtml = (value) =>
-  String(value)
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;')
-    .replaceAll("'", '&#39;');
-
-const formatNumber = (value) => Number(value).toLocaleString('en-US');
 
 const minifyHtml = (html) => html.replace(/>\s+</g, '><').trim();
 
@@ -59,11 +62,6 @@ function formatUpdatedDate(isoDate) {
     year: 'numeric',
     timeZone: 'UTC',
   });
-}
-
-function typeBadge(type) {
-  const name = TYPE_META[type]?.name || type;
-  return `<span class="type-badge type-${escapeHtml(type)}">${escapeHtml(name)}</span>`;
 }
 
 function genOptionsHtml(selected = 'all', includeAll = true) {
@@ -123,43 +121,9 @@ function faqHtml(faqs) {
     </div>`;
 }
 
-function faqJsonLd(faqs) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map((item) => ({
-      '@type': 'Question',
-      name: item.q,
-      acceptedAnswer: { '@type': 'Answer', text: item.a },
-    })),
-  };
-}
-
-function webAppJsonLd(meta) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: `${SITE_NAME} — ${meta.ogTitle}`,
-    url: `${ORIGIN}${meta.path}`,
-    description: meta.description,
-    applicationCategory: 'GameApplication',
-    operatingSystem: 'Any',
-    browserRequirements: 'Requires JavaScript',
-    isAccessibleForFree: true,
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-  };
-}
-
-function breadcrumbJsonLd(meta) {
-  if (meta.key === 'home') return null;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` },
-      { '@type': 'ListItem', position: 2, name: meta.h1, item: `${ORIGIN}${meta.path}` },
-    ],
-  };
+function navItems() {
+  const [home, ...rest] = TOOLS;
+  return [home, POKEDEX, ...rest];
 }
 
 function headerHtml(activeKey) {
@@ -172,10 +136,12 @@ function headerHtml(activeKey) {
       </a>
       <nav aria-label="Primary">
         <ul class="nav-list">
-          ${TOOLS.map(
-            (tool) =>
-              `<li><a class="nav-link" href="${tool.href}"${tool.key === activeKey ? ' aria-current="page"' : ''}>${escapeHtml(tool.nav)}</a></li>`,
-          ).join('')}
+          ${navItems()
+            .map(
+              (item) =>
+                `<li><a class="nav-link" href="${item.href}"${item.key === activeKey ? ' aria-current="page"' : ''}>${escapeHtml(item.nav)}</a></li>`,
+            )
+            .join('')}
         </ul>
       </nav>
     </div>
@@ -192,6 +158,16 @@ function footerHtml() {
           <h2>Tools</h2>
           <ul class="footer-links">
             ${TOOLS.map((tool) => `<li><a href="${tool.href}">${escapeHtml(tool.name)}</a></li>`).join('')}
+          </ul>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul class="footer-links">
+            <li><a href="${POKEDEX.href}">${escapeHtml(POKEDEX.name)}</a></li>
+            ${Array.from({ length: 9 }, (_, index) => {
+              const gen = index + 1;
+              return `<li><a href="${genPath(gen)}">Generation ${gen} — ${GEN_REGIONS[gen]}</a></li>`;
+            }).join('')}
           </ul>
         </div>
         <div>
@@ -238,8 +214,8 @@ function moreToolsHtml(activeKey) {
   </section>`;
 }
 
-function faqSectionHtml(meta) {
-  const faqs = FAQ_BY_PAGE[meta.faqKey];
+function faqSectionHtml(page) {
+  if (!page.faqs?.length) return '';
   return `
   <section class="section" aria-labelledby="faq-heading">
     <div class="container">
@@ -247,49 +223,64 @@ function faqSectionHtml(meta) {
         <h2 id="faq-heading">Frequently asked questions</h2>
         <p>Short answers about how this page works.</p>
       </div>
-      ${faqHtml(faqs)}
+      ${faqHtml(page.faqs)}
     </div>
   </section>`;
 }
 
-function breadcrumbHtml(meta) {
-  if (meta.key === 'home') return '';
+function breadcrumbHtml(page) {
+  if (page.path === '/') return '';
+  const items = breadcrumbItems(page);
+  if (items.length < 2) return '';
   return `
   <nav class="breadcrumb container" aria-label="Breadcrumb">
     <ol>
-      <li><a href="/">Home</a></li>
-      <li aria-current="page">${escapeHtml(meta.h1)}</li>
+      ${items
+        .map((item, index) => {
+          const last = index === items.length - 1;
+          return last
+            ? `<li><span aria-current="page">${escapeHtml(item.name)}</span></li>`
+            : `<li><a href="${escapeHtml(item.path)}">${escapeHtml(item.name)}</a></li>`;
+        })
+        .join('')}
     </ol>
   </nav>`;
 }
 
-function pageShell(meta, bodyHtml) {
-  const faqs = FAQ_BY_PAGE[meta.faqKey];
-  const canonical = `${ORIGIN}${meta.path}`;
-  const ogImage = `${ORIGIN}/og/${meta.slug || 'home'}.png`;
-  const ldJson = [webAppJsonLd(meta), faqJsonLd(faqs), breadcrumbJsonLd(meta)].filter(Boolean);
+function pageShell(page) {
+  const canonical = `${ORIGIN}${page.path}`;
+  const ogImage = page.ogImage
+    ? /^https?:\/\//.test(page.ogImage)
+      ? page.ogImage
+      : `${ORIGIN}${page.ogImage}`
+    : `${ORIGIN}/og/home.png`;
+  const ldJson = buildPageJsonLd(page, ORIGIN);
+  const scriptHtml = page.script
+    ? `<script type="module" src="/assets/${escapeHtml(page.script)}"></script>`
+    : '';
+  const robotsMeta = page.indexable ? '' : '  <meta name="robots" content="noindex, follow">\n';
   const html = `<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${escapeHtml(meta.title)}</title>
-  <meta name="description" content="${escapeHtml(meta.description)}">
+  <title>${escapeHtml(page.title)}</title>
+  <meta name="description" content="${escapeHtml(page.description)}">
   <link rel="canonical" href="${escapeHtml(canonical)}">
-  <meta name="theme-color" content="#4f46e5">
+${robotsMeta}  <meta name="theme-color" content="#4f46e5">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="${SITE_NAME}">
-  <meta property="og:title" content="${escapeHtml(meta.title)}">
-  <meta property="og:description" content="${escapeHtml(meta.description)}">
+  <meta property="og:title" content="${escapeHtml(page.title)}">
+  <meta property="og:description" content="${escapeHtml(page.description)}">
   <meta property="og:url" content="${escapeHtml(canonical)}">
   <meta property="og:image" content="${escapeHtml(ogImage)}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="${escapeHtml(`${meta.ogTitle} — ${SITE_NAME}`)}">
+  <meta property="og:image:width" content="${page.ogImageWidth || 1200}">
+  <meta property="og:image:height" content="${page.ogImageHeight || 630}">
+  <meta property="og:image:alt" content="${escapeHtml(`${page.ogTitle} — ${SITE_NAME}`)}">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${escapeHtml(meta.title)}">
-  <meta name="twitter:description" content="${escapeHtml(meta.description)}">
+  <meta name="twitter:title" content="${escapeHtml(page.title)}">
+  <meta name="twitter:description" content="${escapeHtml(page.description)}">
   <meta name="twitter:image" content="${escapeHtml(ogImage)}">
   <link rel="stylesheet" href="/assets/styles.css">
   ${ldJson
@@ -299,105 +290,43 @@ function pageShell(meta, bodyHtml) {
     )
     .join('\n  ')}
 </head>
-<body data-page="${meta.key}">
+<body data-page="${escapeHtml(page.activeKey)}">
   <a class="skip-link" href="#main">Skip to main content</a>
-  ${headerHtml(meta.key)}
+  ${headerHtml(page.activeKey)}
   <main id="main">
-    ${bodyHtml}
+    ${breadcrumbHtml(page)}
+    ${page.body}
+    ${faqSectionHtml(page)}
   </main>
   ${footerHtml()}
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <div class="sr-only" id="announcer" aria-live="polite" aria-atomic="true"></div>
-  <script type="module" src="/assets/${meta.script}"></script>
+  ${scriptHtml}
 </body>
 </html>
 `;
   return minifyHtml(html);
 }
 
-function heroHtml({ eyebrow, title, lead, points }) {
-  return `
-  <section class="hero">
-    <div class="container">
-      <span class="eyebrow">${escapeHtml(eyebrow)}</span>
-      <h1>${escapeHtml(title)}</h1>
-      <p class="lead">${escapeHtml(lead)}</p>
-      <ul class="hero-points">
-        ${points.map((point) => `<li>${escapeHtml(point)}</li>`).join('')}
-      </ul>
-    </div>
-  </section>`;
-}
-
-function rosterHtml(pokemon) {
-  const byGen = new Map();
-  for (const entry of pokemon) {
-    if (!byGen.has(entry.gen)) byGen.set(entry.gen, []);
-    byGen.get(entry.gen).push(entry);
-  }
-  const tbodies = [];
-  for (let gen = 1; gen <= 9; gen += 1) {
-    const entries = byGen.get(gen) || [];
-    const rows = entries
-      .map(
-        (entry) => `
-        <tr id="pokemon-${entry.id}">
-          <td class="col-no">${escapeHtml(entry.dexNumber)}</td>
-          <td class="col-name"><a href="/?r=${entry.id}">${escapeHtml(entry.name)}</a></td>
-          <td><div class="type-row">${entry.types.map(typeBadge).join('')}</div></td>
-          <td class="col-gen">Gen ${entry.gen}</td>
-        </tr>`,
-      )
-      .join('');
-    tbodies.push(`
-      <tbody data-gen-body="${gen}">
-        <tr id="gen-${gen}" class="gen-row-marker"><td colspan="4">Generation ${gen} — ${GEN_REGIONS[gen]} (${entries.length})</td></tr>
-        ${rows}
-      </tbody>`);
-  }
-  return `
-  <section class="section" id="pokedex" aria-labelledby="pokedex-heading">
-    <div class="container">
-      <div class="section-head">
-        <h2 id="pokedex-heading">All 1,025 Pokémon (Gen 1–9)</h2>
-        <p>This is the complete National Dex list used by the generator: one row per species, with alternate forms kept as text on the result card. Search by name or jump to a generation; selecting a name opens it in the generator above.</p>
-      </div>
-      <div class="roster-tools">
-        <div class="roster-search-wrap">
-          <label class="sr-only" for="roster-search">Search the full Pokédex list</label>
-          <input class="search-input" id="roster-search" type="search" placeholder="Search the full Pokédex list" autocomplete="off">
-        </div>
-        <nav class="gen-jumps" aria-label="Jump to generation">
-          ${Array.from({ length: 9 }, (_, i) => `<a href="#gen-${i + 1}">Gen ${i + 1}</a>`).join('')}
-        </nav>
-      </div>
-      <p class="roster-count" id="roster-count">Showing 1,025 of 1,025 Pokémon</p>
-      <div class="table-wrap">
-        <table class="roster-table">
-          <caption>Complete National Dex list with number, name, type and generation</caption>
-          <thead>
-            <tr>
-              <th scope="col" class="col-no">No.</th>
-              <th scope="col">Name</th>
-              <th scope="col">Type(s)</th>
-              <th scope="col" class="col-gen">Gen</th>
-            </tr>
-          </thead>
-          ${tbodies.join('')}
-        </table>
-      </div>
-    </div>
-  </section>`;
-}
-
-function homeBody() {
+function homeBody(allPokemon) {
   const meta = PAGE_META.home;
+  const byId = new Map(allPokemon.map((entry) => [entry.id, entry]));
+  const popular = [25, 6, 1, 7, 133, 150, 94, 149, 448, 658, 778, 384]
+    .map((id) => byId.get(id))
+    .filter(Boolean);
+  const genCounts = new Map();
+  const typeCounts = new Map();
+  for (const entry of allPokemon) {
+    genCounts.set(entry.gen, (genCounts.get(entry.gen) || 0) + 1);
+    for (const type of entry.types) typeCounts.set(type, (typeCounts.get(type) || 0) + 1);
+  }
   return `
   ${heroHtml({
     eyebrow: 'Free · No signup · 1,025 species',
     title: meta.h1,
     lead: 'Pick a random Pokémon from all 1,025 species. Filter by generation, type, or Legendary status — then generate in one click.',
     points: ['Gen 1–9', 'Type filters', 'Uniform crypto draws', 'Shareable links'],
+    actions: `<p class="hero-cta"><a class="button button-secondary" href="${POKEDEX.href}">Browse all 1,025 Pokémon</a></p>`,
   })}
   <section class="section" aria-labelledby="home-tool-heading">
     <div class="container">
@@ -461,15 +390,70 @@ function homeBody() {
       </div>
     </div>
   </section>
-  ${moreToolsHtml('home')}
-  ${rosterHtml(pokemon)}
-  ${faqSectionHtml(meta)}`;
+  <section class="section" aria-labelledby="pokedex-banner-heading">
+    <div class="container">
+      <div class="pokedex-banner">
+        <div>
+          <span class="eyebrow">National Pokédex</span>
+          <h2 id="pokedex-banner-heading">Browse all 1,025 Pokémon</h2>
+          <p>Search the full list by name or number, filter by generation and type, and open any species for base stats, abilities, evolution chain and related Pokémon.</p>
+        </div>
+        <div class="pokedex-banner-actions">
+          <a class="button button-primary" href="${POKEDEX.href}">Open the Pokédex</a>
+          <a class="button button-secondary" href="/pokemon-generator/">Build a custom team</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="popular-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="popular-heading">Popular Pokémon</h2>
+        <p>Jump straight to a detail page for a few fan favorites from across the generations.</p>
+      </div>
+      <div class="pokemon-grid">
+        ${popular.map((entry, index) => pokemonCardHtml(entry, { eager: index < 4 })).join('')}
+      </div>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="gen-explore-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="gen-explore-heading">Explore generations</h2>
+        <p>Each generation page lists every species from that region with type breakdowns, base stat totals and links to detail pages.</p>
+      </div>
+      <div class="gen-grid">
+        ${Array.from({ length: 9 }, (_, index) => {
+          const gen = index + 1;
+          return `<a class="explore-card gen-card" href="${genPath(gen)}">
+            <span class="explore-kicker">Generation ${gen}</span>
+            <h3>${GEN_REGIONS[gen]}</h3>
+            <p>${formatNumber(genCounts.get(gen) || 0)} species</p>
+          </a>`;
+        }).join('')}
+      </div>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="type-explore-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="type-explore-heading">Explore types</h2>
+        <p>Open a type page for generation counts, dual-type combinations and every matching Pokémon.</p>
+      </div>
+      <div class="type-explore-grid">
+        ${TYPE_ORDER.map(
+          (type) =>
+            `<a class="type-explore-card" href="${typePath(type)}">${typeBadge(type)}<span>${formatNumber(typeCounts.get(type) || 0)} species</span></a>`,
+        ).join('')}
+      </div>
+    </div>
+  </section>
+  ${moreToolsHtml('home')}`;
 }
 
 function wheelBody() {
   const meta = PAGE_META.wheel;
   return `
-  ${breadcrumbHtml(meta)}
   ${heroHtml({
     eyebrow: '8–24 slots · Animated SVG · Fair odds',
     title: meta.h1,
@@ -541,8 +525,7 @@ function wheelBody() {
       <p>If your device requests reduced motion, the wheel skips the animation and shows the result immediately. Shared links containing a valid result ID rebuild a wheel that includes that Pokémon and highlight it without spinning automatically.</p>
     </div>
   </section>
-  ${moreToolsHtml('wheel')}
-  ${faqSectionHtml(meta)}`;
+  ${moreToolsHtml('wheel')}`;
 }
 
 function generatorBody() {
@@ -556,7 +539,6 @@ function generatorBody() {
     { key: 'spe', label: 'Speed', max: 200 },
   ];
   return `
-  ${breadcrumbHtml(meta)}
   ${heroHtml({
     eyebrow: '1 / 6 / 12 draws · Stats & ability filters · No duplicates',
     title: meta.h1,
@@ -658,14 +640,12 @@ function generatorBody() {
       <p>Choose 1, 6, or 12 Pokémon. When the pool has enough species, the generator uses a Fisher–Yates shuffle to draw unique results with no duplicates. If fewer species match than the requested count, Generate is disabled and the page tells you how many match. <strong>Reroll this slot</strong> excludes every currently displayed Pokémon and draws one replacement uniformly from what remains; each change updates the shareable URL.</p>
     </div>
   </section>
-  ${moreToolsHtml('generator')}
-  ${faqSectionHtml(meta)}`;
+  ${moreToolsHtml('generator')}`;
 }
 
 function quizBody() {
   const meta = PAGE_META.quiz;
   return `
-  ${breadcrumbHtml(meta)}
   ${heroHtml({
     eyebrow: '10 questions · About 2 minutes · Shareable result',
     title: meta.h1,
@@ -699,8 +679,7 @@ function quizBody() {
       <p>When you finish, the URL stores your 10 answers, your result type, and the Pokémon ID. Opening that link reproduces the same type and Pokémon, so you can share your result without an account. Only the result card is drawn at random; your type is fully determined by your answers.</p>
     </div>
   </section>
-  ${moreToolsHtml('quiz')}
-  ${faqSectionHtml(meta)}`;
+  ${moreToolsHtml('quiz')}`;
 }
 
 function namesBody() {
@@ -708,7 +687,6 @@ function namesBody() {
   const prefixCount = NAME_PREFIXES.length;
   const rootCount = NAME_ROOTS.length;
   return `
-  ${breadcrumbHtml(meta)}
   ${heroHtml({
     eyebrow: `${prefixCount} prefixes × ${rootCount} roots · Seed-based · Copy & share`,
     title: meta.h1,
@@ -749,8 +727,7 @@ function namesBody() {
       </div>
     </div>
   </section>
-  ${moreToolsHtml('names')}
-  ${faqSectionHtml(meta)}`;
+  ${moreToolsHtml('names')}`;
 }
 
 function notFoundHtml() {
@@ -791,9 +768,53 @@ async function exists(target) {
   }
 }
 
+function generateToolPages(allPokemon) {
+  const bodies = {
+    home: homeBody(allPokemon),
+    wheel: wheelBody(),
+    generator: generatorBody(),
+    quiz: quizBody(),
+    names: namesBody(),
+  };
+  return ['home', 'wheel', 'generator', 'quiz', 'names'].map((key) => {
+    const meta = PAGE_META[key];
+    return createPage({
+      type: 'tool',
+      path: meta.path,
+      slug: meta.slug || 'home',
+      title: meta.title,
+      description: meta.description,
+      h1: meta.h1,
+      body: bodies[key],
+      breadcrumbs: key === 'home' ? [] : [{ name: meta.h1, path: meta.path }],
+      indexable: true,
+      script: meta.script,
+      ogImage: `/og/${meta.slug || 'home'}.png`,
+      ogImageWidth: 1200,
+      ogImageHeight: 630,
+      ogTitle: meta.ogTitle,
+      activeKey: meta.key,
+      faqs: FAQ_BY_PAGE[meta.faqKey],
+    });
+  });
+}
+
+async function writeStaticPage(page) {
+  const relativePath = page.path.replace(/^\/+|\/+$/g, '');
+  if (relativePath.split('/').some((part) => part === '.' || part === '..')) {
+    throw new Error(`Invalid page path: ${page.path}`);
+  }
+  const targetDir = relativePath ? path.join(DIST, relativePath) : DIST;
+  await mkdir(targetDir, { recursive: true });
+  await writeFile(path.join(targetDir, 'index.html'), pageShell(page), 'utf8');
+  if (page.type !== 'pokemon') console.log(`[page:${page.type}] ${page.path}`);
+}
+
 async function main() {
   pokemon = JSON.parse(await readFile(path.join(DATA_DIR, 'pokemon.json'), 'utf8'));
   manifest = JSON.parse(await readFile(path.join(DATA_DIR, 'manifest.json'), 'utf8'));
+
+  await validateSourceData(pokemon, manifest, { publicDir: PUBLIC_DIR });
 
   await rm(DIST, { recursive: true, force: true });
   await mkdir(DIST, { recursive: true });
@@ -809,19 +830,22 @@ async function main() {
   }
 
   const pages = [
-    { meta: PAGE_META.home, body: homeBody() },
-    { meta: PAGE_META.wheel, body: wheelBody() },
-    { meta: PAGE_META.generator, body: generatorBody() },
-    { meta: PAGE_META.quiz, body: quizBody() },
-    { meta: PAGE_META.names, body: namesBody() },
+    ...generateToolPages(pokemon),
+    ...generatePokedexPages(pokemon),
+    ...generateGenerationPages(pokemon),
+    ...generateTypePages(pokemon),
+    ...generatePokemonDetailPages(pokemon),
   ];
 
-  for (const { meta, body } of pages) {
-    const targetDir = meta.slug ? path.join(DIST, meta.slug) : DIST;
-    await mkdir(targetDir, { recursive: true });
-    await writeFile(path.join(targetDir, 'index.html'), pageShell(meta, body), 'utf8');
-    console.log(`[page] ${meta.path}`);
+  await validatePageRegistry(pages, { assetsDir: SITE_ASSETS_DIR });
+
+  for (const page of pages) {
+    await writeStaticPage(page);
   }
+  const pokemonPages = pages.filter((page) => page.type === 'pokemon');
+  console.log(
+    `[pages] tool=${pages.filter((p) => p.type === 'tool').length} pokedex=${pages.filter((p) => p.type === 'pokedex').length} generation=${pages.filter((p) => p.type === 'generation').length} type=${pages.filter((p) => p.type === 'pokemon-type').length} pokemon=${pokemonPages.length}`,
+  );
 
   await writeFile(path.join(DIST, '404.html'), notFoundHtml(), 'utf8');
   await writeFile(path.join(DIST, 'favicon.svg'), faviconSvg(), 'utf8');
@@ -832,21 +856,19 @@ async function main() {
     'utf8',
   );
 
-  const sitemapUrls = Object.values(PAGE_META)
-    .map(
-      (meta) => `  <url>
-    <loc>${ORIGIN}${meta.path}</loc>
-    <lastmod>${manifest.dataUpdatedAt}</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>${meta.key === 'home' ? '1.0' : '0.8'}</priority>
-  </url>`,
-    )
-    .join('\n');
-  await writeFile(
-    path.join(DIST, 'sitemap.xml'),
-    `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls}\n</urlset>\n`,
-    'utf8',
-  );
+  await generateSitemap({
+    pages,
+    origin: ORIGIN,
+    dataUpdatedAt: manifest.dataUpdatedAt,
+    distDir: DIST,
+  });
+  await validateBuiltLinks({ pages, distDir: DIST });
+  await validateSeoOutput({
+    pages,
+    distDir: DIST,
+    origin: ORIGIN,
+    dataUpdatedAt: manifest.dataUpdatedAt,
+  });
 
   console.log(`Built ${pages.length} pages into dist/ (origin=${ORIGIN}, dataUpdatedAt=${manifest.dataUpdatedAt}).`);
 }
