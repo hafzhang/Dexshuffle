@@ -1,0 +1,302 @@
+{
+  "generatedAt": "2026-12-23T04:42:52.545Z",
+  "schemaVersion": "1.0.0",
+  "passed": true,
+  "summary": {
+    "species": 1025,
+    "generations": 9,
+    "types": 18,
+    "forms": 1351,
+    "legendary": 71,
+    "mythical": 23,
+    "baby": 19,
+    "images": {
+      "regular": 1025,
+      "shiny": 1025,
+      "total": 2050,
+      "failed": 0
+    }
+  },
+  "checks": [
+    {
+      "name": "manifest schemaVersion present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest source is PokeAPI",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "species count is 1025",
+      "pass": true,
+      "detail": "got 1025"
+    },
+    {
+      "name": "ids are unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "ids are contiguous 1..1025",
+      "pass": true,
+      "detail": "first=1 last=1025"
+    },
+    {
+      "name": "slugs are unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-1 count matches expected",
+      "pass": true,
+      "detail": "got 151, expected 151"
+    },
+    {
+      "name": "gen-1 entries all have gen=1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[1] matches file",
+      "pass": true,
+      "detail": "manifest=151, file=151"
+    },
+    {
+      "name": "gen-1 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-2 count matches expected",
+      "pass": true,
+      "detail": "got 100, expected 100"
+    },
+    {
+      "name": "gen-2 entries all have gen=2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[2] matches file",
+      "pass": true,
+      "detail": "manifest=100, file=100"
+    },
+    {
+      "name": "gen-2 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-3 count matches expected",
+      "pass": true,
+      "detail": "got 135, expected 135"
+    },
+    {
+      "name": "gen-3 entries all have gen=3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[3] matches file",
+      "pass": true,
+      "detail": "manifest=135, file=135"
+    },
+    {
+      "name": "gen-3 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-4 count matches expected",
+      "pass": true,
+      "detail": "got 107, expected 107"
+    },
+    {
+      "name": "gen-4 entries all have gen=4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[4] matches file",
+      "pass": true,
+      "detail": "manifest=107, file=107"
+    },
+    {
+      "name": "gen-4 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-5 count matches expected",
+      "pass": true,
+      "detail": "got 156, expected 156"
+    },
+    {
+      "name": "gen-5 entries all have gen=5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[5] matches file",
+      "pass": true,
+      "detail": "manifest=156, file=156"
+    },
+    {
+      "name": "gen-5 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-6 count matches expected",
+      "pass": true,
+      "detail": "got 72, expected 72"
+    },
+    {
+      "name": "gen-6 entries all have gen=6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[6] matches file",
+      "pass": true,
+      "detail": "manifest=72, file=72"
+    },
+    {
+      "name": "gen-6 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-7 count matches expected",
+      "pass": true,
+      "detail": "got 88, expected 88"
+    },
+    {
+      "name": "gen-7 entries all have gen=7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[7] matches file",
+      "pass": true,
+      "detail": "manifest=88, file=88"
+    },
+    {
+      "name": "gen-7 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-8 count matches expected",
+      "pass": true,
+      "detail": "got 96, expected 96"
+    },
+    {
+      "name": "gen-8 entries all have gen=8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[8] matches file",
+      "pass": true,
+      "detail": "manifest=96, file=96"
+    },
+    {
+      "name": "gen-8 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "gen-9 count matches expected",
+      "pass": true,
+      "detail": "got 120, expected 120"
+    },
+    {
+      "name": "gen-9 entries all have gen=9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest generationCounts[9] matches file",
+      "pass": true,
+      "detail": "manifest=120, file=120"
+    },
+    {
+      "name": "gen-9 file matches pokemon.json ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "generation files union equals 1025 ids",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "18 core types",
+      "pass": true,
+      "detail": "got 18"
+    },
+    {
+      "name": "type slugs are the 18 core types in order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "type damage relations only reference core types",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "all pokemon entries pass field validation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "form slugs are unique",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest species count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest forms count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest legendary count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest mythical count matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "regular image count is 1025",
+      "pass": true,
+      "detail": "got 1025"
+    },
+    {
+      "name": "shiny image count is 1025",
+      "pass": true,
+      "detail": "got 1025"
+    },
+    {
+      "name": "no failed images",
+      "pass": true,
+      "detail": "got 0"
+    },
+    {
+      "name": "all local image files exist",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

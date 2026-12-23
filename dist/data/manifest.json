@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-23T04:25:49.310Z",
+  "dataUpdatedAt": "2026-12-23",
+  "source": {
+    "name": "PokeAPI",
+    "url": "https://pokeapi.co/",
+    "apiBase": "https://pokeapi.co/api/v2",
+    "attribution": "Pokémon data via PokeAPI. Pokémon and Pokémon character names are trademarks of Nintendo, Creatures Inc. and GAME FREAK inc."
+  },
+  "counts": {
+    "species": 1025,
+    "generations": 9,
+    "types": 18,
+    "forms": 1351,
+    "legendary": 71,
+    "mythical": 23,
+    "baby": 19,
+    "abilities": 2411
+  },
+  "generationCounts": {
+    "1": 151,
+    "2": 100,
+    "3": 135,
+    "4": 107,
+    "5": 156,
+    "6": 72,
+    "7": 88,
+    "8": 96,
+    "9": 120
+  },
+  "files": {
+    "all": "pokemon.json",
+    "generations": {
+      "1": "generations/gen-1.json",
+      "2": "generations/gen-2.json",
+      "3": "generations/gen-3.json",
+      "4": "generations/gen-4.json",
+      "5": "generations/gen-5.json",
+      "6": "generations/gen-6.json",
+      "7": "generations/gen-7.json",
+      "8": "generations/gen-8.json",
+      "9": "generations/gen-9.json"
+    },
+    "types": "types.json"
+  },
+  "images": {
+    "basePath": "/images/pokemon",
+    "regularCount": 1025,
+    "shinyCount": 1025,
+    "manifest": "/images/images-manifest.json",
+    "naming": "/images/pokemon/{id4}.webp and /images/pokemon/shiny/{id4}.webp"
+  },
+  "notes": [
+    "One entry per National Dex species (1025 total). Forms are nested under forms[] and do not change draw odds.",
+    "Only the 18 core battle types are included in types.json; stellar, unknown and shadow are intentionally excluded.",
+    "evolutionStage is 1-based depth in the evolution chain (e.g. Pichu=1, Pikachu=2, Raichu=3)."
+  ]
+}

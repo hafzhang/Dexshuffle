@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-23T04:35:43Z",
+  "format": "webp",
+  "quality": 82,
+  "maxSize": 512,
+  "counts": {
+    "regular": 1025,
+    "shiny": 1025,
+    "total": 2050,
+    "failed": 0
+  },
+  "totalBytes": 42853184,
+  "averageBytes": 20904,
+  "failures": []
+}

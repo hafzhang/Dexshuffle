@@ -1,0 +1,6499 @@
+[
+  {
+    "id": 906,
+    "dexNumber": "#0906",
+    "name": "Sprigatito",
+    "slug": "sprigatito",
+    "gen": 9,
+    "types": [
+      "grass"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 61,
+      "defense": 54,
+      "specialAttack": 45,
+      "specialDefense": 45,
+      "speed": 65,
+      "total": 310
+    },
+    "abilities": [
+      {
+        "slug": "overgrow",
+        "name": "Overgrow",
+        "hidden": false
+      },
+      {
+        "slug": "protean",
+        "name": "Protean",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "sprigatito",
+        "name": "Sprigatito",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 478,
+    "evolvesFrom": null,
+    "genus": "Grass Cat Pokémon",
+    "flavorText": "The sweet scent its body gives off mesmerizes those around it. The scent grows stronger when this Pokémon is in the sun.",
+    "heightM": 0.4,
+    "weightKg": 4.1,
+    "sprite": "/images/pokemon/0906.webp",
+    "shinySprite": "/images/pokemon/shiny/0906.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/906.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/906.png"
+  },
+  {
+    "id": 907,
+    "dexNumber": "#0907",
+    "name": "Floragato",
+    "slug": "floragato",
+    "gen": 9,
+    "types": [
+      "grass"
+    ],
+    "stats": {
+      "hp": 61,
+      "attack": 80,
+      "defense": 63,
+      "specialAttack": 60,
+      "specialDefense": 63,
+      "speed": 83,
+      "total": 410
+    },
+    "abilities": [
+      {
+        "slug": "overgrow",
+        "name": "Overgrow",
+        "hidden": false
+      },
+      {
+        "slug": "protean",
+        "name": "Protean",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "floragato",
+        "name": "Floragato",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 478,
+    "evolvesFrom": "sprigatito",
+    "genus": "Grass Cat Pokémon",
+    "flavorText": "The hardness of Floragato’s fur depends on the Pokémon’s mood. When Floragato is prepared to battle, its fur becomes pointed and needle sharp.",
+    "heightM": 0.9,
+    "weightKg": 12.2,
+    "sprite": "/images/pokemon/0907.webp",
+    "shinySprite": "/images/pokemon/shiny/0907.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/907.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/907.png"
+  },
+  {
+    "id": 908,
+    "dexNumber": "#0908",
+    "name": "Meowscarada",
+    "slug": "meowscarada",
+    "gen": 9,
+    "types": [
+      "grass",
+      "dark"
+    ],
+    "stats": {
+      "hp": 76,
+      "attack": 110,
+      "defense": 70,
+      "specialAttack": 81,
+      "specialDefense": 70,
+      "speed": 123,
+      "total": 530
+    },
+    "abilities": [
+      {
+        "slug": "overgrow",
+        "name": "Overgrow",
+        "hidden": false
+      },
+      {
+        "slug": "protean",
+        "name": "Protean",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "meowscarada",
+        "name": "Meowscarada",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 478,
+    "evolvesFrom": "floragato",
+    "genus": "Magician Pokémon",
+    "flavorText": "With skillful misdirection, it rigs foes with pollen- packed flower bombs. Meowscarada sets off the bombs before its foes realize what’s going on.",
+    "heightM": 1.5,
+    "weightKg": 31.2,
+    "sprite": "/images/pokemon/0908.webp",
+    "shinySprite": "/images/pokemon/shiny/0908.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/908.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/908.png"
+  },
+  {
+    "id": 909,
+    "dexNumber": "#0909",
+    "name": "Fuecoco",
+    "slug": "fuecoco",
+    "gen": 9,
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 67,
+      "attack": 45,
+      "defense": 59,
+      "specialAttack": 63,
+      "specialDefense": 40,
+      "speed": 36,
+      "total": 310
+    },
+    "abilities": [
+      {
+        "slug": "blaze",
+        "name": "Blaze",
+        "hidden": false
+      },
+      {
+        "slug": "unaware",
+        "name": "Unaware",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "fuecoco",
+        "name": "Fuecoco",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 479,
+    "evolvesFrom": null,
+    "genus": "Fire Croc Pokémon",
+    "flavorText": "Its flame sac is small, so energy is always leaking out. This energy is released from the dent atop Fuecoco’s head and flickers to and fro.",
+    "heightM": 0.4,
+    "weightKg": 9.8,
+    "sprite": "/images/pokemon/0909.webp",
+    "shinySprite": "/images/pokemon/shiny/0909.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/909.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/909.png"
+  },
+  {
+    "id": 910,
+    "dexNumber": "#0910",
+    "name": "Crocalor",
+    "slug": "crocalor",
+    "gen": 9,
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 81,
+      "attack": 55,
+      "defense": 78,
+      "specialAttack": 90,
+      "specialDefense": 58,
+      "speed": 49,
+      "total": 411
+    },
+    "abilities": [
+      {
+        "slug": "blaze",
+        "name": "Blaze",
+        "hidden": false
+      },
+      {
+        "slug": "unaware",
+        "name": "Unaware",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "crocalor",
+        "name": "Crocalor",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 479,
+    "evolvesFrom": "fuecoco",
+    "genus": "Fire Croc Pokémon",
+    "flavorText": "The valve in Crocalor’s flame sac is closely connected to its vocal cords. This Pokémon utters a guttural cry as it spews flames every which way.",
+    "heightM": 1,
+    "weightKg": 30.7,
+    "sprite": "/images/pokemon/0910.webp",
+    "shinySprite": "/images/pokemon/shiny/0910.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/910.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/910.png"
+  },
+  {
+    "id": 911,
+    "dexNumber": "#0911",
+    "name": "Skeledirge",
+    "slug": "skeledirge",
+    "gen": 9,
+    "types": [
+      "fire",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 104,
+      "attack": 75,
+      "defense": 100,
+      "specialAttack": 110,
+      "specialDefense": 75,
+      "speed": 66,
+      "total": 530
+    },
+    "abilities": [
+      {
+        "slug": "blaze",
+        "name": "Blaze",
+        "hidden": false
+      },
+      {
+        "slug": "unaware",
+        "name": "Unaware",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "skeledirge",
+        "name": "Skeledirge",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 479,
+    "evolvesFrom": "crocalor",
+    "genus": "Singer Pokémon",
+    "flavorText": "Skeledirge’s gentle singing soothes the souls of all that hear it. It burns its enemies to a crisp with flames of over 5,400 degrees Fahrenheit.",
+    "heightM": 1.6,
+    "weightKg": 326.5,
+    "sprite": "/images/pokemon/0911.webp",
+    "shinySprite": "/images/pokemon/shiny/0911.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/911.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/911.png"
+  },
+  {
+    "id": 912,
+    "dexNumber": "#0912",
+    "name": "Quaxly",
+    "slug": "quaxly",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 65,
+      "defense": 45,
+      "specialAttack": 50,
+      "specialDefense": 45,
+      "speed": 50,
+      "total": 310
+    },
+    "abilities": [
+      {
+        "slug": "torrent",
+        "name": "Torrent",
+        "hidden": false
+      },
+      {
+        "slug": "moxie",
+        "name": "Moxie",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "quaxly",
+        "name": "Quaxly",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 480,
+    "evolvesFrom": null,
+    "genus": "Duckling Pokémon",
+    "flavorText": "Its strong legs let it easily swim around in even fast-flowing rivers. It likes to keep things tidy and is prone to overthinking things.",
+    "heightM": 0.5,
+    "weightKg": 6.1,
+    "sprite": "/images/pokemon/0912.webp",
+    "shinySprite": "/images/pokemon/shiny/0912.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/912.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/912.png"
+  },
+  {
+    "id": 913,
+    "dexNumber": "#0913",
+    "name": "Quaxwell",
+    "slug": "quaxwell",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 65,
+      "specialAttack": 65,
+      "specialDefense": 60,
+      "speed": 65,
+      "total": 410
+    },
+    "abilities": [
+      {
+        "slug": "torrent",
+        "name": "Torrent",
+        "hidden": false
+      },
+      {
+        "slug": "moxie",
+        "name": "Moxie",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "quaxwell",
+        "name": "Quaxwell",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 480,
+    "evolvesFrom": "quaxly",
+    "genus": "Practicing Pokémon",
+    "flavorText": "The hardworking Quaxwell observes people and Pokémon from various regions and incorporates their movements into its own dance routines.",
+    "heightM": 1.2,
+    "weightKg": 21.5,
+    "sprite": "/images/pokemon/0913.webp",
+    "shinySprite": "/images/pokemon/shiny/0913.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/913.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/913.png"
+  },
+  {
+    "id": 914,
+    "dexNumber": "#0914",
+    "name": "Quaquaval",
+    "slug": "quaquaval",
+    "gen": 9,
+    "types": [
+      "water",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 85,
+      "total": 530
+    },
+    "abilities": [
+      {
+        "slug": "torrent",
+        "name": "Torrent",
+        "hidden": false
+      },
+      {
+        "slug": "moxie",
+        "name": "Moxie",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "quaquaval",
+        "name": "Quaquaval",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 480,
+    "evolvesFrom": "quaxwell",
+    "genus": "Dancer Pokémon",
+    "flavorText": "Dancing in ways that evoke far-away places, this Pokémon mesmerizes all that see it. Flourishes of its decorative water feathers slice into its foes.",
+    "heightM": 1.8,
+    "weightKg": 61.9,
+    "sprite": "/images/pokemon/0914.webp",
+    "shinySprite": "/images/pokemon/shiny/0914.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/914.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/914.png"
+  },
+  {
+    "id": 915,
+    "dexNumber": "#0915",
+    "name": "Lechonk",
+    "slug": "lechonk",
+    "gen": 9,
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 54,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 35,
+      "total": 254
+    },
+    "abilities": [
+      {
+        "slug": "aroma-veil",
+        "name": "Aroma Veil",
+        "hidden": false
+      },
+      {
+        "slug": "gluttony",
+        "name": "Gluttony",
+        "hidden": false
+      },
+      {
+        "slug": "thick-fat",
+        "name": "Thick Fat",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "lechonk",
+        "name": "Lechonk",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 481,
+    "evolvesFrom": null,
+    "genus": "Hog Pokémon",
+    "flavorText": "This Pokémon spurns all but the finest of foods. Its body gives off an herblike scent that bug Pokémon detest.",
+    "heightM": 0.5,
+    "weightKg": 10.2,
+    "sprite": "/images/pokemon/0915.webp",
+    "shinySprite": "/images/pokemon/shiny/0915.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/915.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/915.png"
+  },
+  {
+    "id": 916,
+    "dexNumber": "#0916",
+    "name": "Oinkologne",
+    "slug": "oinkologne",
+    "gen": 9,
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 110,
+      "attack": 100,
+      "defense": 75,
+      "specialAttack": 59,
+      "specialDefense": 80,
+      "speed": 65,
+      "total": 489
+    },
+    "abilities": [
+      {
+        "slug": "lingering-aroma",
+        "name": "Lingering Aroma",
+        "hidden": false
+      },
+      {
+        "slug": "gluttony",
+        "name": "Gluttony",
+        "hidden": false
+      },
+      {
+        "slug": "thick-fat",
+        "name": "Thick Fat",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "oinkologne-male",
+        "name": "Oinkologne",
+        "isDefault": true
+      },
+      {
+        "slug": "oinkologne-female",
+        "name": "Female Oinkologne",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 481,
+    "evolvesFrom": "lechonk",
+    "genus": "Hog Pokémon",
+    "flavorText": "It entrances female Pokémon with the sweet, alluring scent that wafts from all over its body.",
+    "heightM": 1,
+    "weightKg": 120,
+    "sprite": "/images/pokemon/0916.webp",
+    "shinySprite": "/images/pokemon/shiny/0916.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/916.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/916.png"
+  },
+  {
+    "id": 917,
+    "dexNumber": "#0917",
+    "name": "Tarountula",
+    "slug": "tarountula",
+    "gen": 9,
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 41,
+      "defense": 45,
+      "specialAttack": 29,
+      "specialDefense": 40,
+      "speed": 20,
+      "total": 210
+    },
+    "abilities": [
+      {
+        "slug": "insomnia",
+        "name": "Insomnia",
+        "hidden": false
+      },
+      {
+        "slug": "stakeout",
+        "name": "Stakeout",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tarountula",
+        "name": "Tarountula",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 482,
+    "evolvesFrom": null,
+    "genus": "String Ball Pokémon",
+    "flavorText": "The thread it secretes from its rear is as strong as wire. The secret behind the thread’s strength is the topic of ongoing research.",
+    "heightM": 0.3,
+    "weightKg": 4,
+    "sprite": "/images/pokemon/0917.webp",
+    "shinySprite": "/images/pokemon/shiny/0917.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/917.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/917.png"
+  },
+  {
+    "id": 918,
+    "dexNumber": "#0918",
+    "name": "Spidops",
+    "slug": "spidops",
+    "gen": 9,
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 79,
+      "defense": 92,
+      "specialAttack": 52,
+      "specialDefense": 86,
+      "speed": 35,
+      "total": 404
+    },
+    "abilities": [
+      {
+        "slug": "insomnia",
+        "name": "Insomnia",
+        "hidden": false
+      },
+      {
+        "slug": "stakeout",
+        "name": "Stakeout",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "spidops",
+        "name": "Spidops",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 482,
+    "evolvesFrom": "tarountula",
+    "genus": "Trap Pokémon",
+    "flavorText": "Spidops covers its territory in tough, sticky threads to set up traps for intruders.",
+    "heightM": 1,
+    "weightKg": 16.5,
+    "sprite": "/images/pokemon/0918.webp",
+    "shinySprite": "/images/pokemon/shiny/0918.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/918.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/918.png"
+  },
+  {
+    "id": 919,
+    "dexNumber": "#0919",
+    "name": "Nymble",
+    "slug": "nymble",
+    "gen": 9,
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 33,
+      "attack": 46,
+      "defense": 40,
+      "specialAttack": 21,
+      "specialDefense": 25,
+      "speed": 45,
+      "total": 210
+    },
+    "abilities": [
+      {
+        "slug": "swarm",
+        "name": "Swarm",
+        "hidden": false
+      },
+      {
+        "slug": "tinted-lens",
+        "name": "Tinted Lens",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "nymble",
+        "name": "Nymble",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 483,
+    "evolvesFrom": null,
+    "genus": "Grasshopper Pokémon",
+    "flavorText": "It’s highly skilled at a fighting style in which it uses its jumping capabilities to dodge incoming attacks while also dealing damage to opponents.",
+    "heightM": 0.2,
+    "weightKg": 1,
+    "sprite": "/images/pokemon/0919.webp",
+    "shinySprite": "/images/pokemon/shiny/0919.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/919.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/919.png"
+  },
+  {
+    "id": 920,
+    "dexNumber": "#0920",
+    "name": "Lokix",
+    "slug": "lokix",
+    "gen": 9,
+    "types": [
+      "bug",
+      "dark"
+    ],
+    "stats": {
+      "hp": 71,
+      "attack": 102,
+      "defense": 78,
+      "specialAttack": 52,
+      "specialDefense": 55,
+      "speed": 92,
+      "total": 450
+    },
+    "abilities": [
+      {
+        "slug": "swarm",
+        "name": "Swarm",
+        "hidden": false
+      },
+      {
+        "slug": "tinted-lens",
+        "name": "Tinted Lens",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "lokix",
+        "name": "Lokix",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 483,
+    "evolvesFrom": "nymble",
+    "genus": "Grasshopper Pokémon",
+    "flavorText": "It uses its normally folded third set of legs when in Showdown Mode. This places a huge burden on its body, so it can’t stay in this mode for long.",
+    "heightM": 1,
+    "weightKg": 17.5,
+    "sprite": "/images/pokemon/0920.webp",
+    "shinySprite": "/images/pokemon/shiny/0920.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/920.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/920.png"
+  },
+  {
+    "id": 921,
+    "dexNumber": "#0921",
+    "name": "Pawmi",
+    "slug": "pawmi",
+    "gen": 9,
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 50,
+      "defense": 20,
+      "specialAttack": 40,
+      "specialDefense": 25,
+      "speed": 60,
+      "total": 240
+    },
+    "abilities": [
+      {
+        "slug": "static",
+        "name": "Static",
+        "hidden": false
+      },
+      {
+        "slug": "natural-cure",
+        "name": "Natural Cure",
+        "hidden": false
+      },
+      {
+        "slug": "iron-fist",
+        "name": "Iron Fist",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "pawmi",
+        "name": "Pawmi",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 484,
+    "evolvesFrom": null,
+    "genus": "Mouse Pokémon",
+    "flavorText": "The pads of its paws are electricity-discharging organs. Pawmi fires electricity from its forepaws while standing unsteadily on its hind legs.",
+    "heightM": 0.3,
+    "weightKg": 2.5,
+    "sprite": "/images/pokemon/0921.webp",
+    "shinySprite": "/images/pokemon/shiny/0921.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/921.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/921.png"
+  },
+  {
+    "id": 922,
+    "dexNumber": "#0922",
+    "name": "Pawmo",
+    "slug": "pawmo",
+    "gen": 9,
+    "types": [
+      "electric",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 75,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 85,
+      "total": 350
+    },
+    "abilities": [
+      {
+        "slug": "volt-absorb",
+        "name": "Volt Absorb",
+        "hidden": false
+      },
+      {
+        "slug": "natural-cure",
+        "name": "Natural Cure",
+        "hidden": false
+      },
+      {
+        "slug": "iron-fist",
+        "name": "Iron Fist",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "pawmo",
+        "name": "Pawmo",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 484,
+    "evolvesFrom": "pawmi",
+    "genus": "Mouse Pokémon",
+    "flavorText": "Pawmo uses a unique fighting technique in which it uses its forepaws to strike foes and zap them with electricity from its paw pads simultaneously.",
+    "heightM": 0.4,
+    "weightKg": 6.5,
+    "sprite": "/images/pokemon/0922.webp",
+    "shinySprite": "/images/pokemon/shiny/0922.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/922.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/922.png"
+  },
+  {
+    "id": 923,
+    "dexNumber": "#0923",
+    "name": "Pawmot",
+    "slug": "pawmot",
+    "gen": 9,
+    "types": [
+      "electric",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 70,
+      "specialDefense": 60,
+      "speed": 105,
+      "total": 490
+    },
+    "abilities": [
+      {
+        "slug": "volt-absorb",
+        "name": "Volt Absorb",
+        "hidden": false
+      },
+      {
+        "slug": "natural-cure",
+        "name": "Natural Cure",
+        "hidden": false
+      },
+      {
+        "slug": "iron-fist",
+        "name": "Iron Fist",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "pawmot",
+        "name": "Pawmot",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 484,
+    "evolvesFrom": "pawmo",
+    "genus": "Hands-On Pokémon",
+    "flavorText": "Pawmot’s fluffy fur acts as a battery. It can store the same amount of electricity as an electric car.",
+    "heightM": 0.9,
+    "weightKg": 41,
+    "sprite": "/images/pokemon/0923.webp",
+    "shinySprite": "/images/pokemon/shiny/0923.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/923.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/923.png"
+  },
+  {
+    "id": 924,
+    "dexNumber": "#0924",
+    "name": "Tandemaus",
+    "slug": "tandemaus",
+    "gen": 9,
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 50,
+      "defense": 45,
+      "specialAttack": 40,
+      "specialDefense": 45,
+      "speed": 75,
+      "total": 305
+    },
+    "abilities": [
+      {
+        "slug": "run-away",
+        "name": "Run Away",
+        "hidden": false
+      },
+      {
+        "slug": "pickup",
+        "name": "Pickup",
+        "hidden": false
+      },
+      {
+        "slug": "own-tempo",
+        "name": "Own Tempo",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tandemaus",
+        "name": "Tandemaus",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 485,
+    "evolvesFrom": null,
+    "genus": "Couple Pokémon",
+    "flavorText": "The pair sticks together no matter what. They split any food they find exactly in half and then eat it together.",
+    "heightM": 0.3,
+    "weightKg": 1.8,
+    "sprite": "/images/pokemon/0924.webp",
+    "shinySprite": "/images/pokemon/shiny/0924.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/924.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/924.png"
+  },
+  {
+    "id": 925,
+    "dexNumber": "#0925",
+    "name": "Maushold",
+    "slug": "maushold",
+    "gen": 9,
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 74,
+      "attack": 75,
+      "defense": 70,
+      "specialAttack": 65,
+      "specialDefense": 75,
+      "speed": 111,
+      "total": 470
+    },
+    "abilities": [
+      {
+        "slug": "friend-guard",
+        "name": "Friend Guard",
+        "hidden": false
+      },
+      {
+        "slug": "cheek-pouch",
+        "name": "Cheek Pouch",
+        "hidden": false
+      },
+      {
+        "slug": "technician",
+        "name": "Technician",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "maushold-family-of-four",
+        "name": "Maushold",
+        "isDefault": true
+      },
+      {
+        "slug": "maushold-family-of-three",
+        "name": "Maushold (Family of Three)",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 485,
+    "evolvesFrom": "tandemaus",
+    "genus": "Family Pokémon",
+    "flavorText": "The little one just appeared one day. They all live together like a family, but the relationship between the three is still unclear.",
+    "heightM": 0.3,
+    "weightKg": 2.8,
+    "sprite": "/images/pokemon/0925.webp",
+    "shinySprite": "/images/pokemon/shiny/0925.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/925.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/925.png"
+  },
+  {
+    "id": 926,
+    "dexNumber": "#0926",
+    "name": "Fidough",
+    "slug": "fidough",
+    "gen": 9,
+    "types": [
+      "fairy"
+    ],
+    "stats": {
+      "hp": 37,
+      "attack": 55,
+      "defense": 70,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 65,
+      "total": 312
+    },
+    "abilities": [
+      {
+        "slug": "own-tempo",
+        "name": "Own Tempo",
+        "hidden": false
+      },
+      {
+        "slug": "klutz",
+        "name": "Klutz",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "fidough",
+        "name": "Fidough",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 486,
+    "evolvesFrom": null,
+    "genus": "Puppy Pokémon",
+    "flavorText": "The yeast in Fidough’s breath is useful for cooking, so this Pokémon has been protected by people since long ago.",
+    "heightM": 0.3,
+    "weightKg": 10.9,
+    "sprite": "/images/pokemon/0926.webp",
+    "shinySprite": "/images/pokemon/shiny/0926.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/926.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/926.png"
+  },
+  {
+    "id": 927,
+    "dexNumber": "#0927",
+    "name": "Dachsbun",
+    "slug": "dachsbun",
+    "gen": 9,
+    "types": [
+      "fairy"
+    ],
+    "stats": {
+      "hp": 57,
+      "attack": 80,
+      "defense": 115,
+      "specialAttack": 50,
+      "specialDefense": 80,
+      "speed": 95,
+      "total": 477
+    },
+    "abilities": [
+      {
+        "slug": "well-baked-body",
+        "name": "Well Baked Body",
+        "hidden": false
+      },
+      {
+        "slug": "aroma-veil",
+        "name": "Aroma Veil",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "dachsbun",
+        "name": "Dachsbun",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 486,
+    "evolvesFrom": "fidough",
+    "genus": "Dog Pokémon",
+    "flavorText": "The surface of this Pokémon’s skin hardens when exposed to intense heat, and its body has an appetizing aroma.",
+    "heightM": 0.5,
+    "weightKg": 14.9,
+    "sprite": "/images/pokemon/0927.webp",
+    "shinySprite": "/images/pokemon/shiny/0927.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/927.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/927.png"
+  },
+  {
+    "id": 928,
+    "dexNumber": "#0928",
+    "name": "Smoliv",
+    "slug": "smoliv",
+    "gen": 9,
+    "types": [
+      "grass",
+      "normal"
+    ],
+    "stats": {
+      "hp": 41,
+      "attack": 35,
+      "defense": 45,
+      "specialAttack": 58,
+      "specialDefense": 51,
+      "speed": 30,
+      "total": 260
+    },
+    "abilities": [
+      {
+        "slug": "early-bird",
+        "name": "Early Bird",
+        "hidden": false
+      },
+      {
+        "slug": "harvest",
+        "name": "Harvest",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "smoliv",
+        "name": "Smoliv",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 487,
+    "evolvesFrom": null,
+    "genus": "Olive Pokémon",
+    "flavorText": "This Pokémon converts nutrients into oil, which it stores in the fruit on its head. It can easily go a whole week without eating or drinking.",
+    "heightM": 0.3,
+    "weightKg": 6.5,
+    "sprite": "/images/pokemon/0928.webp",
+    "shinySprite": "/images/pokemon/shiny/0928.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/928.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/928.png"
+  },
+  {
+    "id": 929,
+    "dexNumber": "#0929",
+    "name": "Dolliv",
+    "slug": "dolliv",
+    "gen": 9,
+    "types": [
+      "grass",
+      "normal"
+    ],
+    "stats": {
+      "hp": 52,
+      "attack": 53,
+      "defense": 60,
+      "specialAttack": 78,
+      "specialDefense": 78,
+      "speed": 33,
+      "total": 354
+    },
+    "abilities": [
+      {
+        "slug": "early-bird",
+        "name": "Early Bird",
+        "hidden": false
+      },
+      {
+        "slug": "harvest",
+        "name": "Harvest",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "dolliv",
+        "name": "Dolliv",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 487,
+    "evolvesFrom": "smoliv",
+    "genus": "Olive Pokémon",
+    "flavorText": "It basks in the sun to its heart’s content until the fruits on its head ripen. After that, Dolliv departs from human settlements and goes on a journey.",
+    "heightM": 0.6,
+    "weightKg": 11.9,
+    "sprite": "/images/pokemon/0929.webp",
+    "shinySprite": "/images/pokemon/shiny/0929.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/929.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/929.png"
+  },
+  {
+    "id": 930,
+    "dexNumber": "#0930",
+    "name": "Arboliva",
+    "slug": "arboliva",
+    "gen": 9,
+    "types": [
+      "grass",
+      "normal"
+    ],
+    "stats": {
+      "hp": 78,
+      "attack": 69,
+      "defense": 90,
+      "specialAttack": 125,
+      "specialDefense": 109,
+      "speed": 39,
+      "total": 510
+    },
+    "abilities": [
+      {
+        "slug": "seed-sower",
+        "name": "Seed Sower",
+        "hidden": false
+      },
+      {
+        "slug": "harvest",
+        "name": "Harvest",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "arboliva",
+        "name": "Arboliva",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 487,
+    "evolvesFrom": "dolliv",
+    "genus": "Olive Pokémon",
+    "flavorText": "This Pokémon drives back enemies by launching its rich, aromatic oil at them with enough force to smash a boulder.",
+    "heightM": 1.4,
+    "weightKg": 48.2,
+    "sprite": "/images/pokemon/0930.webp",
+    "shinySprite": "/images/pokemon/shiny/0930.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/930.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/930.png"
+  },
+  {
+    "id": 931,
+    "dexNumber": "#0931",
+    "name": "Squawkabilly",
+    "slug": "squawkabilly",
+    "gen": 9,
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "stats": {
+      "hp": 82,
+      "attack": 96,
+      "defense": 51,
+      "specialAttack": 45,
+      "specialDefense": 51,
+      "speed": 92,
+      "total": 417
+    },
+    "abilities": [
+      {
+        "slug": "intimidate",
+        "name": "Intimidate",
+        "hidden": false
+      },
+      {
+        "slug": "hustle",
+        "name": "Hustle",
+        "hidden": false
+      },
+      {
+        "slug": "guts",
+        "name": "Guts",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "squawkabilly-green-plumage",
+        "name": "Squawkabilly",
+        "isDefault": true
+      },
+      {
+        "slug": "squawkabilly-blue-plumage",
+        "name": "Blue Plumage Squawkabilly",
+        "isDefault": false
+      },
+      {
+        "slug": "squawkabilly-yellow-plumage",
+        "name": "Yellow Plumage Squawkabilly",
+        "isDefault": false
+      },
+      {
+        "slug": "squawkabilly-white-plumage",
+        "name": "White Plumage Squawkabilly",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 488,
+    "evolvesFrom": null,
+    "genus": "Parrot Pokémon",
+    "flavorText": "Green-feathered flocks hold the most sway. When they’re out searching for food in the mornings and evenings, it gets very noisy.",
+    "heightM": 0.6,
+    "weightKg": 2.4,
+    "sprite": "/images/pokemon/0931.webp",
+    "shinySprite": "/images/pokemon/shiny/0931.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/931.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/931.png"
+  },
+  {
+    "id": 932,
+    "dexNumber": "#0932",
+    "name": "Nacli",
+    "slug": "nacli",
+    "gen": 9,
+    "types": [
+      "rock"
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 75,
+      "specialAttack": 35,
+      "specialDefense": 35,
+      "speed": 25,
+      "total": 280
+    },
+    "abilities": [
+      {
+        "slug": "purifying-salt",
+        "name": "Purifying Salt",
+        "hidden": false
+      },
+      {
+        "slug": "sturdy",
+        "name": "Sturdy",
+        "hidden": false
+      },
+      {
+        "slug": "clear-body",
+        "name": "Clear Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "nacli",
+        "name": "Nacli",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 489,
+    "evolvesFrom": null,
+    "genus": "Rock Salt Pokémon",
+    "flavorText": "The ground scrapes its body as it travels, causing it to leave salt behind. Salt is constantly being created and replenished inside Nacli’s body.",
+    "heightM": 0.4,
+    "weightKg": 16,
+    "sprite": "/images/pokemon/0932.webp",
+    "shinySprite": "/images/pokemon/shiny/0932.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/932.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/932.png"
+  },
+  {
+    "id": 933,
+    "dexNumber": "#0933",
+    "name": "Naclstack",
+    "slug": "naclstack",
+    "gen": 9,
+    "types": [
+      "rock"
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 60,
+      "defense": 100,
+      "specialAttack": 35,
+      "specialDefense": 65,
+      "speed": 35,
+      "total": 355
+    },
+    "abilities": [
+      {
+        "slug": "purifying-salt",
+        "name": "Purifying Salt",
+        "hidden": false
+      },
+      {
+        "slug": "sturdy",
+        "name": "Sturdy",
+        "hidden": false
+      },
+      {
+        "slug": "clear-body",
+        "name": "Clear Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "naclstack",
+        "name": "Naclstack",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 489,
+    "evolvesFrom": "nacli",
+    "genus": "Rock Salt Pokémon",
+    "flavorText": "It compresses rock salt inside its body and shoots out hardened salt pellets with enough force to perforate an iron sheet.",
+    "heightM": 0.6,
+    "weightKg": 105,
+    "sprite": "/images/pokemon/0933.webp",
+    "shinySprite": "/images/pokemon/shiny/0933.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/933.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/933.png"
+  },
+  {
+    "id": 934,
+    "dexNumber": "#0934",
+    "name": "Garganacl",
+    "slug": "garganacl",
+    "gen": 9,
+    "types": [
+      "rock"
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 100,
+      "defense": 130,
+      "specialAttack": 45,
+      "specialDefense": 90,
+      "speed": 35,
+      "total": 500
+    },
+    "abilities": [
+      {
+        "slug": "purifying-salt",
+        "name": "Purifying Salt",
+        "hidden": false
+      },
+      {
+        "slug": "sturdy",
+        "name": "Sturdy",
+        "hidden": false
+      },
+      {
+        "slug": "clear-body",
+        "name": "Clear Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "garganacl",
+        "name": "Garganacl",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 489,
+    "evolvesFrom": "naclstack",
+    "genus": "Rock Salt Pokémon",
+    "flavorText": "Many Pokémon gather around Garganacl, hoping to lick at its mineral-rich salt.",
+    "heightM": 2.3,
+    "weightKg": 240,
+    "sprite": "/images/pokemon/0934.webp",
+    "shinySprite": "/images/pokemon/shiny/0934.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/934.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/934.png"
+  },
+  {
+    "id": 935,
+    "dexNumber": "#0935",
+    "name": "Charcadet",
+    "slug": "charcadet",
+    "gen": 9,
+    "types": [
+      "fire"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 50,
+      "defense": 40,
+      "specialAttack": 50,
+      "specialDefense": 40,
+      "speed": 35,
+      "total": 255
+    },
+    "abilities": [
+      {
+        "slug": "flash-fire",
+        "name": "Flash Fire",
+        "hidden": false
+      },
+      {
+        "slug": "flame-body",
+        "name": "Flame Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "charcadet",
+        "name": "Charcadet",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 490,
+    "evolvesFrom": null,
+    "genus": "Fire Child Pokémon",
+    "flavorText": "Its firepower increases when it fights, reaching over 1,800 degrees Fahrenheit. It likes berries that are rich in fat.",
+    "heightM": 0.6,
+    "weightKg": 10.5,
+    "sprite": "/images/pokemon/0935.webp",
+    "shinySprite": "/images/pokemon/shiny/0935.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/935.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/935.png"
+  },
+  {
+    "id": 936,
+    "dexNumber": "#0936",
+    "name": "Armarouge",
+    "slug": "armarouge",
+    "gen": 9,
+    "types": [
+      "fire",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 60,
+      "defense": 100,
+      "specialAttack": 125,
+      "specialDefense": 80,
+      "speed": 75,
+      "total": 525
+    },
+    "abilities": [
+      {
+        "slug": "flash-fire",
+        "name": "Flash Fire",
+        "hidden": false
+      },
+      {
+        "slug": "weak-armor",
+        "name": "Weak Armor",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "armarouge",
+        "name": "Armarouge",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 490,
+    "evolvesFrom": "charcadet",
+    "genus": "Fire Warrior Pokémon",
+    "flavorText": "This Pokémon clads itself in armor that has been fortified by psychic and fire energy, and it shoots blazing fireballs.",
+    "heightM": 1.5,
+    "weightKg": 85,
+    "sprite": "/images/pokemon/0936.webp",
+    "shinySprite": "/images/pokemon/shiny/0936.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/936.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/936.png"
+  },
+  {
+    "id": 937,
+    "dexNumber": "#0937",
+    "name": "Ceruledge",
+    "slug": "ceruledge",
+    "gen": 9,
+    "types": [
+      "fire",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 75,
+      "attack": 125,
+      "defense": 80,
+      "specialAttack": 60,
+      "specialDefense": 100,
+      "speed": 85,
+      "total": 525
+    },
+    "abilities": [
+      {
+        "slug": "flash-fire",
+        "name": "Flash Fire",
+        "hidden": false
+      },
+      {
+        "slug": "weak-armor",
+        "name": "Weak Armor",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "ceruledge",
+        "name": "Ceruledge",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 490,
+    "evolvesFrom": "charcadet",
+    "genus": "Fire Blades Pokémon",
+    "flavorText": "An old set of armor steeped in grudges caused this Pokémon’s evolution. Ceruledge cuts its enemies to pieces without mercy.",
+    "heightM": 1.6,
+    "weightKg": 62,
+    "sprite": "/images/pokemon/0937.webp",
+    "shinySprite": "/images/pokemon/shiny/0937.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/937.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/937.png"
+  },
+  {
+    "id": 938,
+    "dexNumber": "#0938",
+    "name": "Tadbulb",
+    "slug": "tadbulb",
+    "gen": 9,
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 61,
+      "attack": 31,
+      "defense": 41,
+      "specialAttack": 59,
+      "specialDefense": 35,
+      "speed": 45,
+      "total": 272
+    },
+    "abilities": [
+      {
+        "slug": "own-tempo",
+        "name": "Own Tempo",
+        "hidden": false
+      },
+      {
+        "slug": "static",
+        "name": "Static",
+        "hidden": false
+      },
+      {
+        "slug": "damp",
+        "name": "Damp",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tadbulb",
+        "name": "Tadbulb",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 491,
+    "evolvesFrom": null,
+    "genus": "EleTadpole Pokémon",
+    "flavorText": "It floats using the electricity stored in its body. When thunderclouds are around, Tadbulb will float higher off the ground.",
+    "heightM": 0.3,
+    "weightKg": 0.4,
+    "sprite": "/images/pokemon/0938.webp",
+    "shinySprite": "/images/pokemon/shiny/0938.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/938.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/938.png"
+  },
+  {
+    "id": 939,
+    "dexNumber": "#0939",
+    "name": "Bellibolt",
+    "slug": "bellibolt",
+    "gen": 9,
+    "types": [
+      "electric"
+    ],
+    "stats": {
+      "hp": 109,
+      "attack": 64,
+      "defense": 91,
+      "specialAttack": 103,
+      "specialDefense": 83,
+      "speed": 45,
+      "total": 495
+    },
+    "abilities": [
+      {
+        "slug": "electromorphosis",
+        "name": "Electromorphosis",
+        "hidden": false
+      },
+      {
+        "slug": "static",
+        "name": "Static",
+        "hidden": false
+      },
+      {
+        "slug": "damp",
+        "name": "Damp",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "bellibolt",
+        "name": "Bellibolt",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 491,
+    "evolvesFrom": "tadbulb",
+    "genus": "EleFrog Pokémon",
+    "flavorText": "What appear to be eyeballs are actually organs for discharging the electricity generated by Bellibolt’s belly-button dynamo.",
+    "heightM": 1.2,
+    "weightKg": 113,
+    "sprite": "/images/pokemon/0939.webp",
+    "shinySprite": "/images/pokemon/shiny/0939.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/939.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/939.png"
+  },
+  {
+    "id": 940,
+    "dexNumber": "#0940",
+    "name": "Wattrel",
+    "slug": "wattrel",
+    "gen": 9,
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 55,
+      "specialDefense": 40,
+      "speed": 70,
+      "total": 280
+    },
+    "abilities": [
+      {
+        "slug": "wind-power",
+        "name": "Wind Power",
+        "hidden": false
+      },
+      {
+        "slug": "volt-absorb",
+        "name": "Volt Absorb",
+        "hidden": false
+      },
+      {
+        "slug": "competitive",
+        "name": "Competitive",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "wattrel",
+        "name": "Wattrel",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 492,
+    "evolvesFrom": null,
+    "genus": "Storm Petrel Pokémon",
+    "flavorText": "These Pokémon make their nests on coastal cliffs. The nests have a strange, crackling texture, and they’re a popular delicacy.",
+    "heightM": 0.4,
+    "weightKg": 3.6,
+    "sprite": "/images/pokemon/0940.webp",
+    "shinySprite": "/images/pokemon/shiny/0940.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/940.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/940.png"
+  },
+  {
+    "id": 941,
+    "dexNumber": "#0941",
+    "name": "Kilowattrel",
+    "slug": "kilowattrel",
+    "gen": 9,
+    "types": [
+      "electric",
+      "flying"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 70,
+      "defense": 60,
+      "specialAttack": 105,
+      "specialDefense": 60,
+      "speed": 125,
+      "total": 490
+    },
+    "abilities": [
+      {
+        "slug": "wind-power",
+        "name": "Wind Power",
+        "hidden": false
+      },
+      {
+        "slug": "volt-absorb",
+        "name": "Volt Absorb",
+        "hidden": false
+      },
+      {
+        "slug": "competitive",
+        "name": "Competitive",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "kilowattrel",
+        "name": "Kilowattrel",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 492,
+    "evolvesFrom": "wattrel",
+    "genus": "Frigatebird Pokémon",
+    "flavorText": "It uses its throat sac to store electricity generated by its wings. There’s hardly any oil in its feathers, so it is a poor swimmer.",
+    "heightM": 1.4,
+    "weightKg": 38.6,
+    "sprite": "/images/pokemon/0941.webp",
+    "shinySprite": "/images/pokemon/shiny/0941.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/941.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/941.png"
+  },
+  {
+    "id": 942,
+    "dexNumber": "#0942",
+    "name": "Maschiff",
+    "slug": "maschiff",
+    "gen": 9,
+    "types": [
+      "dark"
+    ],
+    "stats": {
+      "hp": 60,
+      "attack": 78,
+      "defense": 60,
+      "specialAttack": 40,
+      "specialDefense": 51,
+      "speed": 51,
+      "total": 340
+    },
+    "abilities": [
+      {
+        "slug": "intimidate",
+        "name": "Intimidate",
+        "hidden": false
+      },
+      {
+        "slug": "run-away",
+        "name": "Run Away",
+        "hidden": false
+      },
+      {
+        "slug": "stakeout",
+        "name": "Stakeout",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "maschiff",
+        "name": "Maschiff",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 493,
+    "evolvesFrom": null,
+    "genus": "Rascal Pokémon",
+    "flavorText": "Its well-developed jaw and fangs are strong enough to crunch through boulders, and its thick fat makes for an excellent defense.",
+    "heightM": 0.5,
+    "weightKg": 16,
+    "sprite": "/images/pokemon/0942.webp",
+    "shinySprite": "/images/pokemon/shiny/0942.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/942.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/942.png"
+  },
+  {
+    "id": 943,
+    "dexNumber": "#0943",
+    "name": "Mabosstiff",
+    "slug": "mabosstiff",
+    "gen": 9,
+    "types": [
+      "dark"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 90,
+      "specialAttack": 60,
+      "specialDefense": 70,
+      "speed": 85,
+      "total": 505
+    },
+    "abilities": [
+      {
+        "slug": "intimidate",
+        "name": "Intimidate",
+        "hidden": false
+      },
+      {
+        "slug": "guard-dog",
+        "name": "Guard Dog",
+        "hidden": false
+      },
+      {
+        "slug": "stakeout",
+        "name": "Stakeout",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "mabosstiff",
+        "name": "Mabosstiff",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 493,
+    "evolvesFrom": "maschiff",
+    "genus": "Boss Pokémon",
+    "flavorText": "Mabosstiff loves playing with children. Though usually gentle, it takes on an intimidating look when protecting its family.",
+    "heightM": 1.1,
+    "weightKg": 61,
+    "sprite": "/images/pokemon/0943.webp",
+    "shinySprite": "/images/pokemon/shiny/0943.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/943.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/943.png"
+  },
+  {
+    "id": 944,
+    "dexNumber": "#0944",
+    "name": "Shroodle",
+    "slug": "shroodle",
+    "gen": 9,
+    "types": [
+      "poison",
+      "normal"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 35,
+      "specialAttack": 40,
+      "specialDefense": 35,
+      "speed": 75,
+      "total": 290
+    },
+    "abilities": [
+      {
+        "slug": "unburden",
+        "name": "Unburden",
+        "hidden": false
+      },
+      {
+        "slug": "pickpocket",
+        "name": "Pickpocket",
+        "hidden": false
+      },
+      {
+        "slug": "prankster",
+        "name": "Prankster",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "shroodle",
+        "name": "Shroodle",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 494,
+    "evolvesFrom": null,
+    "genus": "Toxic Mouse Pokémon",
+    "flavorText": "To keep enemies away from its territory, it paints markings around its nest using a poisonous liquid that has an acrid odor.",
+    "heightM": 0.2,
+    "weightKg": 0.7,
+    "sprite": "/images/pokemon/0944.webp",
+    "shinySprite": "/images/pokemon/shiny/0944.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/944.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/944.png"
+  },
+  {
+    "id": 945,
+    "dexNumber": "#0945",
+    "name": "Grafaiai",
+    "slug": "grafaiai",
+    "gen": 9,
+    "types": [
+      "poison",
+      "normal"
+    ],
+    "stats": {
+      "hp": 63,
+      "attack": 95,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 72,
+      "speed": 110,
+      "total": 485
+    },
+    "abilities": [
+      {
+        "slug": "unburden",
+        "name": "Unburden",
+        "hidden": false
+      },
+      {
+        "slug": "poison-touch",
+        "name": "Poison Touch",
+        "hidden": false
+      },
+      {
+        "slug": "prankster",
+        "name": "Prankster",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "grafaiai",
+        "name": "Grafaiai",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 494,
+    "evolvesFrom": "shroodle",
+    "genus": "Toxic Monkey Pokémon",
+    "flavorText": "Each Grafaiai paints its own individual pattern, and it will paint that same pattern over and over again throughout its life.",
+    "heightM": 0.7,
+    "weightKg": 27.2,
+    "sprite": "/images/pokemon/0945.webp",
+    "shinySprite": "/images/pokemon/shiny/0945.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/945.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/945.png"
+  },
+  {
+    "id": 946,
+    "dexNumber": "#0946",
+    "name": "Bramblin",
+    "slug": "bramblin",
+    "gen": 9,
+    "types": [
+      "grass",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 65,
+      "defense": 30,
+      "specialAttack": 45,
+      "specialDefense": 35,
+      "speed": 60,
+      "total": 275
+    },
+    "abilities": [
+      {
+        "slug": "wind-rider",
+        "name": "Wind Rider",
+        "hidden": false
+      },
+      {
+        "slug": "infiltrator",
+        "name": "Infiltrator",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "bramblin",
+        "name": "Bramblin",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 495,
+    "evolvesFrom": null,
+    "genus": "Tumbleweed Pokémon",
+    "flavorText": "Not even Bramblin knows where it is headed as it tumbles across the wilderness, blown by the wind. It loathes getting wet.",
+    "heightM": 0.6,
+    "weightKg": 0.6,
+    "sprite": "/images/pokemon/0946.webp",
+    "shinySprite": "/images/pokemon/shiny/0946.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/946.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/946.png"
+  },
+  {
+    "id": 947,
+    "dexNumber": "#0947",
+    "name": "Brambleghast",
+    "slug": "brambleghast",
+    "gen": 9,
+    "types": [
+      "grass",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 115,
+      "defense": 70,
+      "specialAttack": 80,
+      "specialDefense": 70,
+      "speed": 90,
+      "total": 480
+    },
+    "abilities": [
+      {
+        "slug": "wind-rider",
+        "name": "Wind Rider",
+        "hidden": false
+      },
+      {
+        "slug": "infiltrator",
+        "name": "Infiltrator",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "brambleghast",
+        "name": "Brambleghast",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 495,
+    "evolvesFrom": "bramblin",
+    "genus": "Tumbleweed Pokémon",
+    "flavorText": "Brambleghast wanders around arid regions. On rare occasions, mass outbreaks of these Pokémon will bury an entire town.",
+    "heightM": 1.2,
+    "weightKg": 6,
+    "sprite": "/images/pokemon/0947.webp",
+    "shinySprite": "/images/pokemon/shiny/0947.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/947.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/947.png"
+  },
+  {
+    "id": 948,
+    "dexNumber": "#0948",
+    "name": "Toedscool",
+    "slug": "toedscool",
+    "gen": 9,
+    "types": [
+      "ground",
+      "grass"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 40,
+      "defense": 35,
+      "specialAttack": 50,
+      "specialDefense": 100,
+      "speed": 70,
+      "total": 335
+    },
+    "abilities": [
+      {
+        "slug": "mycelium-might",
+        "name": "Mycelium Might",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "toedscool",
+        "name": "Toedscool",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 496,
+    "evolvesFrom": null,
+    "genus": "Woodear Pokémon",
+    "flavorText": "Though it looks like Tentacool, Toedscool is a completely different species. Its legs may be thin, but it can run at a speed of 30 mph.",
+    "heightM": 0.9,
+    "weightKg": 33,
+    "sprite": "/images/pokemon/0948.webp",
+    "shinySprite": "/images/pokemon/shiny/0948.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/948.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/948.png"
+  },
+  {
+    "id": 949,
+    "dexNumber": "#0949",
+    "name": "Toedscruel",
+    "slug": "toedscruel",
+    "gen": 9,
+    "types": [
+      "ground",
+      "grass"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 65,
+      "specialAttack": 80,
+      "specialDefense": 120,
+      "speed": 100,
+      "total": 515
+    },
+    "abilities": [
+      {
+        "slug": "mycelium-might",
+        "name": "Mycelium Might",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "toedscruel",
+        "name": "Toedscruel",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 496,
+    "evolvesFrom": "toedscool",
+    "genus": "Woodear Pokémon",
+    "flavorText": "It coils its 10 tentacles around prey and sucks out their nutrients, causing the prey pain. The folds along the rim of its head are a popular delicacy.",
+    "heightM": 1.9,
+    "weightKg": 58,
+    "sprite": "/images/pokemon/0949.webp",
+    "shinySprite": "/images/pokemon/shiny/0949.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/949.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/949.png"
+  },
+  {
+    "id": 950,
+    "dexNumber": "#0950",
+    "name": "Klawf",
+    "slug": "klawf",
+    "gen": 9,
+    "types": [
+      "rock"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 35,
+      "specialDefense": 55,
+      "speed": 75,
+      "total": 450
+    },
+    "abilities": [
+      {
+        "slug": "anger-shell",
+        "name": "Anger Shell",
+        "hidden": false
+      },
+      {
+        "slug": "shell-armor",
+        "name": "Shell Armor",
+        "hidden": false
+      },
+      {
+        "slug": "regenerator",
+        "name": "Regenerator",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "klawf",
+        "name": "Klawf",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 497,
+    "evolvesFrom": null,
+    "genus": "Ambush Pokémon",
+    "flavorText": "This Pokémon lives on sheer cliffs. It sidesteps opponents’ attacks, then lunges for their weak spots with its claws.",
+    "heightM": 1.3,
+    "weightKg": 79,
+    "sprite": "/images/pokemon/0950.webp",
+    "shinySprite": "/images/pokemon/shiny/0950.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/950.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/950.png"
+  },
+  {
+    "id": 951,
+    "dexNumber": "#0951",
+    "name": "Capsakid",
+    "slug": "capsakid",
+    "gen": 9,
+    "types": [
+      "grass"
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 62,
+      "defense": 40,
+      "specialAttack": 62,
+      "specialDefense": 40,
+      "speed": 50,
+      "total": 304
+    },
+    "abilities": [
+      {
+        "slug": "chlorophyll",
+        "name": "Chlorophyll",
+        "hidden": false
+      },
+      {
+        "slug": "insomnia",
+        "name": "Insomnia",
+        "hidden": false
+      },
+      {
+        "slug": "klutz",
+        "name": "Klutz",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "capsakid",
+        "name": "Capsakid",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 498,
+    "evolvesFrom": null,
+    "genus": "Spicy Pepper Pokémon",
+    "flavorText": "Traditional Paldean dishes can be extremely spicy because they include the shed front teeth of Capsakid among their ingredients.",
+    "heightM": 0.3,
+    "weightKg": 3,
+    "sprite": "/images/pokemon/0951.webp",
+    "shinySprite": "/images/pokemon/shiny/0951.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/951.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/951.png"
+  },
+  {
+    "id": 952,
+    "dexNumber": "#0952",
+    "name": "Scovillain",
+    "slug": "scovillain",
+    "gen": 9,
+    "types": [
+      "grass",
+      "fire"
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 108,
+      "defense": 65,
+      "specialAttack": 108,
+      "specialDefense": 65,
+      "speed": 75,
+      "total": 486
+    },
+    "abilities": [
+      {
+        "slug": "chlorophyll",
+        "name": "Chlorophyll",
+        "hidden": false
+      },
+      {
+        "slug": "insomnia",
+        "name": "Insomnia",
+        "hidden": false
+      },
+      {
+        "slug": "moody",
+        "name": "Moody",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "scovillain",
+        "name": "Scovillain",
+        "isDefault": true
+      },
+      {
+        "slug": "scovillain-mega",
+        "name": "Mega Scovillain",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 498,
+    "evolvesFrom": "capsakid",
+    "genus": "Spicy Pepper Pokémon",
+    "flavorText": "The green head has turned vicious due to the spicy chemicals stimulating its brain. Once it goes on a rampage, there is no stopping it.",
+    "heightM": 0.9,
+    "weightKg": 15,
+    "sprite": "/images/pokemon/0952.webp",
+    "shinySprite": "/images/pokemon/shiny/0952.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/952.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/952.png"
+  },
+  {
+    "id": 953,
+    "dexNumber": "#0953",
+    "name": "Rellor",
+    "slug": "rellor",
+    "gen": 9,
+    "types": [
+      "bug"
+    ],
+    "stats": {
+      "hp": 41,
+      "attack": 50,
+      "defense": 60,
+      "specialAttack": 31,
+      "specialDefense": 58,
+      "speed": 30,
+      "total": 270
+    },
+    "abilities": [
+      {
+        "slug": "compound-eyes",
+        "name": "Compound Eyes",
+        "hidden": false
+      },
+      {
+        "slug": "shed-skin",
+        "name": "Shed Skin",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "rellor",
+        "name": "Rellor",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 499,
+    "evolvesFrom": null,
+    "genus": "Rolling Pokémon",
+    "flavorText": "It rolls its mud ball around while the energy it needs for evolution matures. Eventually the time comes for it to evolve.",
+    "heightM": 0.2,
+    "weightKg": 1,
+    "sprite": "/images/pokemon/0953.webp",
+    "shinySprite": "/images/pokemon/shiny/0953.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/953.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/953.png"
+  },
+  {
+    "id": 954,
+    "dexNumber": "#0954",
+    "name": "Rabsca",
+    "slug": "rabsca",
+    "gen": 9,
+    "types": [
+      "bug",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 75,
+      "attack": 50,
+      "defense": 85,
+      "specialAttack": 115,
+      "specialDefense": 100,
+      "speed": 45,
+      "total": 470
+    },
+    "abilities": [
+      {
+        "slug": "synchronize",
+        "name": "Synchronize",
+        "hidden": false
+      },
+      {
+        "slug": "telepathy",
+        "name": "Telepathy",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "rabsca",
+        "name": "Rabsca",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 499,
+    "evolvesFrom": "rellor",
+    "genus": "Rolling Pokémon",
+    "flavorText": "An infant sleeps inside the ball. Rabsca rolls the ball soothingly with its legs to ensure the infant sleeps comfortably.",
+    "heightM": 0.3,
+    "weightKg": 3.5,
+    "sprite": "/images/pokemon/0954.webp",
+    "shinySprite": "/images/pokemon/shiny/0954.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/954.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/954.png"
+  },
+  {
+    "id": 955,
+    "dexNumber": "#0955",
+    "name": "Flittle",
+    "slug": "flittle",
+    "gen": 9,
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 30,
+      "attack": 35,
+      "defense": 30,
+      "specialAttack": 55,
+      "specialDefense": 30,
+      "speed": 75,
+      "total": 255
+    },
+    "abilities": [
+      {
+        "slug": "anticipation",
+        "name": "Anticipation",
+        "hidden": false
+      },
+      {
+        "slug": "frisk",
+        "name": "Frisk",
+        "hidden": false
+      },
+      {
+        "slug": "speed-boost",
+        "name": "Speed Boost",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "flittle",
+        "name": "Flittle",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 500,
+    "evolvesFrom": null,
+    "genus": "Frill Pokémon",
+    "flavorText": "It spends its time running around wastelands. If anyone steals its beloved berries, it will chase them down and exact its revenge.",
+    "heightM": 0.2,
+    "weightKg": 1.5,
+    "sprite": "/images/pokemon/0955.webp",
+    "shinySprite": "/images/pokemon/shiny/0955.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/955.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/955.png"
+  },
+  {
+    "id": 956,
+    "dexNumber": "#0956",
+    "name": "Espathra",
+    "slug": "espathra",
+    "gen": 9,
+    "types": [
+      "psychic"
+    ],
+    "stats": {
+      "hp": 95,
+      "attack": 60,
+      "defense": 60,
+      "specialAttack": 101,
+      "specialDefense": 60,
+      "speed": 105,
+      "total": 481
+    },
+    "abilities": [
+      {
+        "slug": "opportunist",
+        "name": "Opportunist",
+        "hidden": false
+      },
+      {
+        "slug": "frisk",
+        "name": "Frisk",
+        "hidden": false
+      },
+      {
+        "slug": "speed-boost",
+        "name": "Speed Boost",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "espathra",
+        "name": "Espathra",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 500,
+    "evolvesFrom": "flittle",
+    "genus": "Ostrich Pokémon",
+    "flavorText": "It emits psychic power from the gaps between its multicolored frills and sprints at speeds greater than 120 mph.",
+    "heightM": 1.9,
+    "weightKg": 90,
+    "sprite": "/images/pokemon/0956.webp",
+    "shinySprite": "/images/pokemon/shiny/0956.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/956.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/956.png"
+  },
+  {
+    "id": 957,
+    "dexNumber": "#0957",
+    "name": "Tinkatink",
+    "slug": "tinkatink",
+    "gen": 9,
+    "types": [
+      "fairy",
+      "steel"
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 64,
+      "speed": 58,
+      "total": 297
+    },
+    "abilities": [
+      {
+        "slug": "mold-breaker",
+        "name": "Mold Breaker",
+        "hidden": false
+      },
+      {
+        "slug": "own-tempo",
+        "name": "Own Tempo",
+        "hidden": false
+      },
+      {
+        "slug": "pickpocket",
+        "name": "Pickpocket",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tinkatink",
+        "name": "Tinkatink",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 501,
+    "evolvesFrom": null,
+    "genus": "Metalsmith Pokémon",
+    "flavorText": "This Pokémon pounds iron scraps together to make a hammer. It will remake the hammer again and again until it’s satisfied with the result.",
+    "heightM": 0.4,
+    "weightKg": 8.9,
+    "sprite": "/images/pokemon/0957.webp",
+    "shinySprite": "/images/pokemon/shiny/0957.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/957.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/957.png"
+  },
+  {
+    "id": 958,
+    "dexNumber": "#0958",
+    "name": "Tinkatuff",
+    "slug": "tinkatuff",
+    "gen": 9,
+    "types": [
+      "fairy",
+      "steel"
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 45,
+      "specialDefense": 82,
+      "speed": 78,
+      "total": 380
+    },
+    "abilities": [
+      {
+        "slug": "mold-breaker",
+        "name": "Mold Breaker",
+        "hidden": false
+      },
+      {
+        "slug": "own-tempo",
+        "name": "Own Tempo",
+        "hidden": false
+      },
+      {
+        "slug": "pickpocket",
+        "name": "Pickpocket",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tinkatuff",
+        "name": "Tinkatuff",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 501,
+    "evolvesFrom": "tinkatink",
+    "genus": "Hammer Pokémon",
+    "flavorText": "These Pokémon make their homes in piles of scrap metal. They test the strength of each other’s hammers by smashing them together.",
+    "heightM": 0.7,
+    "weightKg": 59.1,
+    "sprite": "/images/pokemon/0958.webp",
+    "shinySprite": "/images/pokemon/shiny/0958.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/958.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/958.png"
+  },
+  {
+    "id": 959,
+    "dexNumber": "#0959",
+    "name": "Tinkaton",
+    "slug": "tinkaton",
+    "gen": 9,
+    "types": [
+      "fairy",
+      "steel"
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 75,
+      "defense": 77,
+      "specialAttack": 70,
+      "specialDefense": 105,
+      "speed": 94,
+      "total": 506
+    },
+    "abilities": [
+      {
+        "slug": "mold-breaker",
+        "name": "Mold Breaker",
+        "hidden": false
+      },
+      {
+        "slug": "own-tempo",
+        "name": "Own Tempo",
+        "hidden": false
+      },
+      {
+        "slug": "pickpocket",
+        "name": "Pickpocket",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tinkaton",
+        "name": "Tinkaton",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 501,
+    "evolvesFrom": "tinkatuff",
+    "genus": "Hammer Pokémon",
+    "flavorText": "The hammer tops 220 pounds, yet it gets swung around easily by Tinkaton as it steals whatever it pleases and carries its plunder back home.",
+    "heightM": 0.7,
+    "weightKg": 112.8,
+    "sprite": "/images/pokemon/0959.webp",
+    "shinySprite": "/images/pokemon/shiny/0959.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/959.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/959.png"
+  },
+  {
+    "id": 960,
+    "dexNumber": "#0960",
+    "name": "Wiglett",
+    "slug": "wiglett",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 10,
+      "attack": 55,
+      "defense": 25,
+      "specialAttack": 35,
+      "specialDefense": 25,
+      "speed": 95,
+      "total": 245
+    },
+    "abilities": [
+      {
+        "slug": "gooey",
+        "name": "Gooey",
+        "hidden": false
+      },
+      {
+        "slug": "rattled",
+        "name": "Rattled",
+        "hidden": false
+      },
+      {
+        "slug": "sand-veil",
+        "name": "Sand Veil",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "wiglett",
+        "name": "Wiglett",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 502,
+    "evolvesFrom": null,
+    "genus": "Garden Eel Pokémon",
+    "flavorText": "Though it looks like Diglett, Wiglett is an entirely different species. The resemblance seems to be a coincidental result of environmental adaptation.",
+    "heightM": 1.2,
+    "weightKg": 1.8,
+    "sprite": "/images/pokemon/0960.webp",
+    "shinySprite": "/images/pokemon/shiny/0960.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/960.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/960.png"
+  },
+  {
+    "id": 961,
+    "dexNumber": "#0961",
+    "name": "Wugtrio",
+    "slug": "wugtrio",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 35,
+      "attack": 100,
+      "defense": 50,
+      "specialAttack": 50,
+      "specialDefense": 70,
+      "speed": 120,
+      "total": 425
+    },
+    "abilities": [
+      {
+        "slug": "gooey",
+        "name": "Gooey",
+        "hidden": false
+      },
+      {
+        "slug": "rattled",
+        "name": "Rattled",
+        "hidden": false
+      },
+      {
+        "slug": "sand-veil",
+        "name": "Sand Veil",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "wugtrio",
+        "name": "Wugtrio",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 502,
+    "evolvesFrom": "wiglett",
+    "genus": "Garden Eel Pokémon",
+    "flavorText": "A variety of fish Pokémon, Wugtrio was once considered to be a regional form of Dugtrio.",
+    "heightM": 1.2,
+    "weightKg": 5.4,
+    "sprite": "/images/pokemon/0961.webp",
+    "shinySprite": "/images/pokemon/shiny/0961.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/961.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/961.png"
+  },
+  {
+    "id": 962,
+    "dexNumber": "#0962",
+    "name": "Bombirdier",
+    "slug": "bombirdier",
+    "gen": 9,
+    "types": [
+      "flying",
+      "dark"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 103,
+      "defense": 85,
+      "specialAttack": 60,
+      "specialDefense": 85,
+      "speed": 82,
+      "total": 485
+    },
+    "abilities": [
+      {
+        "slug": "big-pecks",
+        "name": "Big Pecks",
+        "hidden": false
+      },
+      {
+        "slug": "keen-eye",
+        "name": "Keen Eye",
+        "hidden": false
+      },
+      {
+        "slug": "rocky-payload",
+        "name": "Rocky Payload",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "bombirdier",
+        "name": "Bombirdier",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 503,
+    "evolvesFrom": null,
+    "genus": "Item Drop Pokémon",
+    "flavorText": "Bombirdier uses the apron on its chest to bundle up food, which it carries back to its nest. It enjoys dropping things that make loud noises.",
+    "heightM": 1.5,
+    "weightKg": 42.9,
+    "sprite": "/images/pokemon/0962.webp",
+    "shinySprite": "/images/pokemon/shiny/0962.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/962.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/962.png"
+  },
+  {
+    "id": 963,
+    "dexNumber": "#0963",
+    "name": "Finizen",
+    "slug": "finizen",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 45,
+      "defense": 40,
+      "specialAttack": 45,
+      "specialDefense": 40,
+      "speed": 75,
+      "total": 315
+    },
+    "abilities": [
+      {
+        "slug": "water-veil",
+        "name": "Water Veil",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "finizen",
+        "name": "Finizen",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 504,
+    "evolvesFrom": null,
+    "genus": "Dolphin Pokémon",
+    "flavorText": "Its water ring is made from seawater mixed with a sticky fluid that Finizen secretes from its blowhole.",
+    "heightM": 1.3,
+    "weightKg": 60.2,
+    "sprite": "/images/pokemon/0963.webp",
+    "shinySprite": "/images/pokemon/shiny/0963.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/963.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/963.png"
+  },
+  {
+    "id": 964,
+    "dexNumber": "#0964",
+    "name": "Palafin",
+    "slug": "palafin",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 70,
+      "defense": 72,
+      "specialAttack": 53,
+      "specialDefense": 62,
+      "speed": 100,
+      "total": 457
+    },
+    "abilities": [
+      {
+        "slug": "zero-to-hero",
+        "name": "Zero To Hero",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "palafin-zero",
+        "name": "Palafin",
+        "isDefault": true
+      },
+      {
+        "slug": "palafin-hero",
+        "name": "Hero Form Palafin",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 504,
+    "evolvesFrom": "finizen",
+    "genus": "Dolphin Pokémon",
+    "flavorText": "Its physical capabilities are no different than a Finizen’s, but when its allies are in danger, it transforms and powers itself up.",
+    "heightM": 1.3,
+    "weightKg": 60.2,
+    "sprite": "/images/pokemon/0964.webp",
+    "shinySprite": "/images/pokemon/shiny/0964.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/964.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/964.png"
+  },
+  {
+    "id": 965,
+    "dexNumber": "#0965",
+    "name": "Varoom",
+    "slug": "varoom",
+    "gen": 9,
+    "types": [
+      "steel",
+      "poison"
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 70,
+      "defense": 63,
+      "specialAttack": 30,
+      "specialDefense": 45,
+      "speed": 47,
+      "total": 300
+    },
+    "abilities": [
+      {
+        "slug": "overcoat",
+        "name": "Overcoat",
+        "hidden": false
+      },
+      {
+        "slug": "slow-start",
+        "name": "Slow Start",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "varoom",
+        "name": "Varoom",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 505,
+    "evolvesFrom": null,
+    "genus": "Single-Cyl Pokémon",
+    "flavorText": "The steel section is Varoom’s actual body. This Pokémon clings to rocks and converts the minerals within into energy to fuel its activities.",
+    "heightM": 1,
+    "weightKg": 35,
+    "sprite": "/images/pokemon/0965.webp",
+    "shinySprite": "/images/pokemon/shiny/0965.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/965.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/965.png"
+  },
+  {
+    "id": 966,
+    "dexNumber": "#0966",
+    "name": "Revavroom",
+    "slug": "revavroom",
+    "gen": 9,
+    "types": [
+      "steel",
+      "poison"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 119,
+      "defense": 90,
+      "specialAttack": 54,
+      "specialDefense": 67,
+      "speed": 90,
+      "total": 500
+    },
+    "abilities": [
+      {
+        "slug": "overcoat",
+        "name": "Overcoat",
+        "hidden": false
+      },
+      {
+        "slug": "filter",
+        "name": "Filter",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "revavroom",
+        "name": "Revavroom",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 505,
+    "evolvesFrom": "varoom",
+    "genus": "Multi-Cyl Pokémon",
+    "flavorText": "Revavroom viciously threatens others with the sound of its exhaust. It sticks its tongue out from its cylindrical mouth and sprays toxic fluids.",
+    "heightM": 1.8,
+    "weightKg": 120,
+    "sprite": "/images/pokemon/0966.webp",
+    "shinySprite": "/images/pokemon/shiny/0966.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/966.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/966.png"
+  },
+  {
+    "id": 967,
+    "dexNumber": "#0967",
+    "name": "Cyclizar",
+    "slug": "cyclizar",
+    "gen": 9,
+    "types": [
+      "dragon",
+      "normal"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 95,
+      "defense": 65,
+      "specialAttack": 85,
+      "specialDefense": 65,
+      "speed": 121,
+      "total": 501
+    },
+    "abilities": [
+      {
+        "slug": "shed-skin",
+        "name": "Shed Skin",
+        "hidden": false
+      },
+      {
+        "slug": "regenerator",
+        "name": "Regenerator",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "cyclizar",
+        "name": "Cyclizar",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 506,
+    "evolvesFrom": null,
+    "genus": "Mount Pokémon",
+    "flavorText": "It can sprint at over 70 mph while carrying a human. The rider’s body heat warms Cyclizar’s back and lifts the Pokémon’s spirit.",
+    "heightM": 1.6,
+    "weightKg": 63,
+    "sprite": "/images/pokemon/0967.webp",
+    "shinySprite": "/images/pokemon/shiny/0967.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/967.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/967.png"
+  },
+  {
+    "id": 968,
+    "dexNumber": "#0968",
+    "name": "Orthworm",
+    "slug": "orthworm",
+    "gen": 9,
+    "types": [
+      "steel"
+    ],
+    "stats": {
+      "hp": 70,
+      "attack": 85,
+      "defense": 145,
+      "specialAttack": 60,
+      "specialDefense": 55,
+      "speed": 65,
+      "total": 480
+    },
+    "abilities": [
+      {
+        "slug": "earth-eater",
+        "name": "Earth Eater",
+        "hidden": false
+      },
+      {
+        "slug": "sand-veil",
+        "name": "Sand Veil",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "orthworm",
+        "name": "Orthworm",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 507,
+    "evolvesFrom": null,
+    "genus": "Earthworm Pokémon",
+    "flavorText": "This Pokémon lives in arid deserts. It maintains its metal body by consuming iron from the soil.",
+    "heightM": 2.5,
+    "weightKg": 310,
+    "sprite": "/images/pokemon/0968.webp",
+    "shinySprite": "/images/pokemon/shiny/0968.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/968.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/968.png"
+  },
+  {
+    "id": 969,
+    "dexNumber": "#0969",
+    "name": "Glimmet",
+    "slug": "glimmet",
+    "gen": 9,
+    "types": [
+      "rock",
+      "poison"
+    ],
+    "stats": {
+      "hp": 48,
+      "attack": 35,
+      "defense": 42,
+      "specialAttack": 105,
+      "specialDefense": 60,
+      "speed": 60,
+      "total": 350
+    },
+    "abilities": [
+      {
+        "slug": "toxic-debris",
+        "name": "Toxic Debris",
+        "hidden": false
+      },
+      {
+        "slug": "corrosion",
+        "name": "Corrosion",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "glimmet",
+        "name": "Glimmet",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 508,
+    "evolvesFrom": null,
+    "genus": "Ore Pokémon",
+    "flavorText": "Glimmet’s toxic mineral crystals look just like flower petals. This Pokémon scatters poisonous powder like pollen to protect itself.",
+    "heightM": 0.7,
+    "weightKg": 8,
+    "sprite": "/images/pokemon/0969.webp",
+    "shinySprite": "/images/pokemon/shiny/0969.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/969.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/969.png"
+  },
+  {
+    "id": 970,
+    "dexNumber": "#0970",
+    "name": "Glimmora",
+    "slug": "glimmora",
+    "gen": 9,
+    "types": [
+      "rock",
+      "poison"
+    ],
+    "stats": {
+      "hp": 83,
+      "attack": 55,
+      "defense": 90,
+      "specialAttack": 130,
+      "specialDefense": 81,
+      "speed": 86,
+      "total": 525
+    },
+    "abilities": [
+      {
+        "slug": "toxic-debris",
+        "name": "Toxic Debris",
+        "hidden": false
+      },
+      {
+        "slug": "corrosion",
+        "name": "Corrosion",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "glimmora",
+        "name": "Glimmora",
+        "isDefault": true
+      },
+      {
+        "slug": "glimmora-mega",
+        "name": "Mega Glimmora",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 508,
+    "evolvesFrom": "glimmet",
+    "genus": "Ore Pokémon",
+    "flavorText": "Glimmora’s petals are made of crystallized poison energy. It has recently become evident that these petals resemble Tera Jewels.",
+    "heightM": 1.5,
+    "weightKg": 45,
+    "sprite": "/images/pokemon/0970.webp",
+    "shinySprite": "/images/pokemon/shiny/0970.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/970.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/970.png"
+  },
+  {
+    "id": 971,
+    "dexNumber": "#0971",
+    "name": "Greavard",
+    "slug": "greavard",
+    "gen": 9,
+    "types": [
+      "ghost"
+    ],
+    "stats": {
+      "hp": 50,
+      "attack": 61,
+      "defense": 60,
+      "specialAttack": 30,
+      "specialDefense": 55,
+      "speed": 34,
+      "total": 290
+    },
+    "abilities": [
+      {
+        "slug": "pickup",
+        "name": "Pickup",
+        "hidden": false
+      },
+      {
+        "slug": "fluffy",
+        "name": "Fluffy",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "greavard",
+        "name": "Greavard",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 509,
+    "evolvesFrom": null,
+    "genus": "Ghost Dog Pokémon",
+    "flavorText": "This friendly Pokémon doesn’t like being alone. Pay it even the slightest bit of attention, and it will follow you forever.",
+    "heightM": 0.6,
+    "weightKg": 35,
+    "sprite": "/images/pokemon/0971.webp",
+    "shinySprite": "/images/pokemon/shiny/0971.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/971.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/971.png"
+  },
+  {
+    "id": 972,
+    "dexNumber": "#0972",
+    "name": "Houndstone",
+    "slug": "houndstone",
+    "gen": 9,
+    "types": [
+      "ghost"
+    ],
+    "stats": {
+      "hp": 72,
+      "attack": 101,
+      "defense": 100,
+      "specialAttack": 50,
+      "specialDefense": 97,
+      "speed": 68,
+      "total": 488
+    },
+    "abilities": [
+      {
+        "slug": "sand-rush",
+        "name": "Sand Rush",
+        "hidden": false
+      },
+      {
+        "slug": "fluffy",
+        "name": "Fluffy",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "houndstone",
+        "name": "Houndstone",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 509,
+    "evolvesFrom": "greavard",
+    "genus": "Ghost Dog Pokémon",
+    "flavorText": "A lovingly mourned Pokémon was reborn as Houndstone. It doesn’t like anyone touching the protuberance atop its head.",
+    "heightM": 2,
+    "weightKg": 15,
+    "sprite": "/images/pokemon/0972.webp",
+    "shinySprite": "/images/pokemon/shiny/0972.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/972.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/972.png"
+  },
+  {
+    "id": 973,
+    "dexNumber": "#0973",
+    "name": "Flamigo",
+    "slug": "flamigo",
+    "gen": 9,
+    "types": [
+      "flying",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 82,
+      "attack": 115,
+      "defense": 74,
+      "specialAttack": 75,
+      "specialDefense": 64,
+      "speed": 90,
+      "total": 500
+    },
+    "abilities": [
+      {
+        "slug": "scrappy",
+        "name": "Scrappy",
+        "hidden": false
+      },
+      {
+        "slug": "tangled-feet",
+        "name": "Tangled Feet",
+        "hidden": false
+      },
+      {
+        "slug": "costar",
+        "name": "Costar",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "flamigo",
+        "name": "Flamigo",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 510,
+    "evolvesFrom": null,
+    "genus": "Synchronize Pokémon",
+    "flavorText": "Thanks to a behavior of theirs known as “synchronizing,” an entire flock of these Pokémon can attack simultaneously in perfect harmony.",
+    "heightM": 1.6,
+    "weightKg": 37,
+    "sprite": "/images/pokemon/0973.webp",
+    "shinySprite": "/images/pokemon/shiny/0973.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/973.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/973.png"
+  },
+  {
+    "id": 974,
+    "dexNumber": "#0974",
+    "name": "Cetoddle",
+    "slug": "cetoddle",
+    "gen": 9,
+    "types": [
+      "ice"
+    ],
+    "stats": {
+      "hp": 108,
+      "attack": 68,
+      "defense": 45,
+      "specialAttack": 30,
+      "specialDefense": 40,
+      "speed": 43,
+      "total": 334
+    },
+    "abilities": [
+      {
+        "slug": "thick-fat",
+        "name": "Thick Fat",
+        "hidden": false
+      },
+      {
+        "slug": "snow-cloak",
+        "name": "Snow Cloak",
+        "hidden": false
+      },
+      {
+        "slug": "sheer-force",
+        "name": "Sheer Force",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "cetoddle",
+        "name": "Cetoddle",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 511,
+    "evolvesFrom": null,
+    "genus": "Terra Whale Pokémon",
+    "flavorText": "It lives in frigid regions in pods of five or so individuals. It loves the minerals found in snow and ice.",
+    "heightM": 1.2,
+    "weightKg": 45,
+    "sprite": "/images/pokemon/0974.webp",
+    "shinySprite": "/images/pokemon/shiny/0974.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/974.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/974.png"
+  },
+  {
+    "id": 975,
+    "dexNumber": "#0975",
+    "name": "Cetitan",
+    "slug": "cetitan",
+    "gen": 9,
+    "types": [
+      "ice"
+    ],
+    "stats": {
+      "hp": 170,
+      "attack": 113,
+      "defense": 65,
+      "specialAttack": 45,
+      "specialDefense": 55,
+      "speed": 73,
+      "total": 521
+    },
+    "abilities": [
+      {
+        "slug": "thick-fat",
+        "name": "Thick Fat",
+        "hidden": false
+      },
+      {
+        "slug": "slush-rush",
+        "name": "Slush Rush",
+        "hidden": false
+      },
+      {
+        "slug": "sheer-force",
+        "name": "Sheer Force",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "cetitan",
+        "name": "Cetitan",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 511,
+    "evolvesFrom": "cetoddle",
+    "genus": "Terra Whale Pokémon",
+    "flavorText": "Ice energy builds up in the horn on its upper jaw, causing the horn to reach cryogenic temperatures that freeze its surroundings.",
+    "heightM": 4.5,
+    "weightKg": 700,
+    "sprite": "/images/pokemon/0975.webp",
+    "shinySprite": "/images/pokemon/shiny/0975.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/975.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/975.png"
+  },
+  {
+    "id": 976,
+    "dexNumber": "#0976",
+    "name": "Veluza",
+    "slug": "veluza",
+    "gen": 9,
+    "types": [
+      "water",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 102,
+      "defense": 73,
+      "specialAttack": 78,
+      "specialDefense": 65,
+      "speed": 70,
+      "total": 478
+    },
+    "abilities": [
+      {
+        "slug": "mold-breaker",
+        "name": "Mold Breaker",
+        "hidden": false
+      },
+      {
+        "slug": "sharpness",
+        "name": "Sharpness",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "veluza",
+        "name": "Veluza",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 512,
+    "evolvesFrom": null,
+    "genus": "Jettison Pokémon",
+    "flavorText": "Veluza has excellent regenerative capabilities. It sheds spare flesh from its body to boost its agility, then charges at its prey.",
+    "heightM": 2.5,
+    "weightKg": 90,
+    "sprite": "/images/pokemon/0976.webp",
+    "shinySprite": "/images/pokemon/shiny/0976.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/976.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/976.png"
+  },
+  {
+    "id": 977,
+    "dexNumber": "#0977",
+    "name": "Dondozo",
+    "slug": "dondozo",
+    "gen": 9,
+    "types": [
+      "water"
+    ],
+    "stats": {
+      "hp": 150,
+      "attack": 100,
+      "defense": 115,
+      "specialAttack": 65,
+      "specialDefense": 65,
+      "speed": 35,
+      "total": 530
+    },
+    "abilities": [
+      {
+        "slug": "unaware",
+        "name": "Unaware",
+        "hidden": false
+      },
+      {
+        "slug": "oblivious",
+        "name": "Oblivious",
+        "hidden": false
+      },
+      {
+        "slug": "water-veil",
+        "name": "Water Veil",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "dondozo",
+        "name": "Dondozo",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 513,
+    "evolvesFrom": null,
+    "genus": "Big Catfish Pokémon",
+    "flavorText": "It treats Tatsugiri like its boss and follows it loyally. Though powerful, Dondozo is apparently not very smart.",
+    "heightM": 12,
+    "weightKg": 220,
+    "sprite": "/images/pokemon/0977.webp",
+    "shinySprite": "/images/pokemon/shiny/0977.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/977.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/977.png"
+  },
+  {
+    "id": 978,
+    "dexNumber": "#0978",
+    "name": "Tatsugiri",
+    "slug": "tatsugiri",
+    "gen": 9,
+    "types": [
+      "dragon",
+      "water"
+    ],
+    "stats": {
+      "hp": 68,
+      "attack": 50,
+      "defense": 60,
+      "specialAttack": 120,
+      "specialDefense": 95,
+      "speed": 82,
+      "total": 475
+    },
+    "abilities": [
+      {
+        "slug": "commander",
+        "name": "Commander",
+        "hidden": false
+      },
+      {
+        "slug": "storm-drain",
+        "name": "Storm Drain",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "tatsugiri-curly",
+        "name": "Tatsugiri",
+        "isDefault": true
+      },
+      {
+        "slug": "tatsugiri-droopy",
+        "name": "Droopy Form Tatsugiri",
+        "isDefault": false
+      },
+      {
+        "slug": "tatsugiri-stretchy",
+        "name": "Stretchy Form Tatsugiri",
+        "isDefault": false
+      },
+      {
+        "slug": "tatsugiri-curly-mega",
+        "name": "Mega Curly Tatsugiri",
+        "isDefault": false
+      },
+      {
+        "slug": "tatsugiri-droopy-mega",
+        "name": "Mega Droopy Tatsugiri",
+        "isDefault": false
+      },
+      {
+        "slug": "tatsugiri-stretchy-mega",
+        "name": "Mega Stretchy Tatsugiri",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 514,
+    "evolvesFrom": null,
+    "genus": "Mimicry Pokémon",
+    "flavorText": "Tatsugiri is an extremely cunning Pokémon. It feigns weakness to lure in prey, then orders its partner to attack.",
+    "heightM": 0.3,
+    "weightKg": 8,
+    "sprite": "/images/pokemon/0978.webp",
+    "shinySprite": "/images/pokemon/shiny/0978.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/978.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/978.png"
+  },
+  {
+    "id": 979,
+    "dexNumber": "#0979",
+    "name": "Annihilape",
+    "slug": "annihilape",
+    "gen": 9,
+    "types": [
+      "fighting",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 110,
+      "attack": 115,
+      "defense": 80,
+      "specialAttack": 50,
+      "specialDefense": 90,
+      "speed": 90,
+      "total": 535
+    },
+    "abilities": [
+      {
+        "slug": "vital-spirit",
+        "name": "Vital Spirit",
+        "hidden": false
+      },
+      {
+        "slug": "inner-focus",
+        "name": "Inner Focus",
+        "hidden": false
+      },
+      {
+        "slug": "defiant",
+        "name": "Defiant",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "annihilape",
+        "name": "Annihilape",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 24,
+    "evolvesFrom": "primeape",
+    "genus": "Rage Monkey Pokémon",
+    "flavorText": "It imbues its fists with the power of the rage that it kept hidden in its heart. Opponents struck by these imbued fists will be shattered to their core.",
+    "heightM": 1.2,
+    "weightKg": 56,
+    "sprite": "/images/pokemon/0979.webp",
+    "shinySprite": "/images/pokemon/shiny/0979.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/979.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/979.png"
+  },
+  {
+    "id": 980,
+    "dexNumber": "#0980",
+    "name": "Clodsire",
+    "slug": "clodsire",
+    "gen": 9,
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "stats": {
+      "hp": 130,
+      "attack": 75,
+      "defense": 60,
+      "specialAttack": 45,
+      "specialDefense": 100,
+      "speed": 20,
+      "total": 430
+    },
+    "abilities": [
+      {
+        "slug": "poison-point",
+        "name": "Poison Point",
+        "hidden": false
+      },
+      {
+        "slug": "water-absorb",
+        "name": "Water Absorb",
+        "hidden": false
+      },
+      {
+        "slug": "unaware",
+        "name": "Unaware",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "clodsire",
+        "name": "Clodsire",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 96,
+    "evolvesFrom": "wooper",
+    "genus": "Spiny Fish Pokémon",
+    "flavorText": "It lives at the bottom of ponds and swamps. It will carry Wooper on its back and ferry them across water from one shore to the other.",
+    "heightM": 1.8,
+    "weightKg": 223,
+    "sprite": "/images/pokemon/0980.webp",
+    "shinySprite": "/images/pokemon/shiny/0980.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/980.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/980.png"
+  },
+  {
+    "id": 981,
+    "dexNumber": "#0981",
+    "name": "Farigiraf",
+    "slug": "farigiraf",
+    "gen": 9,
+    "types": [
+      "normal",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 120,
+      "attack": 90,
+      "defense": 70,
+      "specialAttack": 110,
+      "specialDefense": 70,
+      "speed": 60,
+      "total": 520
+    },
+    "abilities": [
+      {
+        "slug": "cud-chew",
+        "name": "Cud Chew",
+        "hidden": false
+      },
+      {
+        "slug": "armor-tail",
+        "name": "Armor Tail",
+        "hidden": false
+      },
+      {
+        "slug": "sap-sipper",
+        "name": "Sap Sipper",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "farigiraf",
+        "name": "Farigiraf",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 101,
+    "evolvesFrom": "girafarig",
+    "genus": "Long Neck Pokémon",
+    "flavorText": "The hardened head from the tail protects the head of the main body as Farigiraf whips its long neck around to headbutt enemies.",
+    "heightM": 3.2,
+    "weightKg": 160,
+    "sprite": "/images/pokemon/0981.webp",
+    "shinySprite": "/images/pokemon/shiny/0981.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/981.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/981.png"
+  },
+  {
+    "id": 982,
+    "dexNumber": "#0982",
+    "name": "Dudunsparce",
+    "slug": "dudunsparce",
+    "gen": 9,
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 125,
+      "attack": 100,
+      "defense": 80,
+      "specialAttack": 85,
+      "specialDefense": 75,
+      "speed": 55,
+      "total": 520
+    },
+    "abilities": [
+      {
+        "slug": "serene-grace",
+        "name": "Serene Grace",
+        "hidden": false
+      },
+      {
+        "slug": "run-away",
+        "name": "Run Away",
+        "hidden": false
+      },
+      {
+        "slug": "rattled",
+        "name": "Rattled",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "dudunsparce-two-segment",
+        "name": "Dudunsparce",
+        "isDefault": true
+      },
+      {
+        "slug": "dudunsparce-three-segment",
+        "name": "Three-Segment Form Dudunsparce",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 103,
+    "evolvesFrom": "dunsparce",
+    "genus": "Land Snake Pokémon",
+    "flavorText": "It drives enemies out of its nest by sucking in enough air to fill its long, narrow lungs, then releasing the air in an intense blast.",
+    "heightM": 3.6,
+    "weightKg": 39.2,
+    "sprite": "/images/pokemon/0982.webp",
+    "shinySprite": "/images/pokemon/shiny/0982.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/982.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/982.png"
+  },
+  {
+    "id": 983,
+    "dexNumber": "#0983",
+    "name": "Kingambit",
+    "slug": "kingambit",
+    "gen": 9,
+    "types": [
+      "dark",
+      "steel"
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 135,
+      "defense": 120,
+      "specialAttack": 60,
+      "specialDefense": 85,
+      "speed": 50,
+      "total": 550
+    },
+    "abilities": [
+      {
+        "slug": "defiant",
+        "name": "Defiant",
+        "hidden": false
+      },
+      {
+        "slug": "supreme-overlord",
+        "name": "Supreme Overlord",
+        "hidden": false
+      },
+      {
+        "slug": "pressure",
+        "name": "Pressure",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "kingambit",
+        "name": "Kingambit",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 317,
+    "evolvesFrom": "bisharp",
+    "genus": "Big Blade Pokémon",
+    "flavorText": "Though it commands a massive army in battle, it’s not skilled at devising complex strategies. It just uses brute strength to keep pushing.",
+    "heightM": 2,
+    "weightKg": 120,
+    "sprite": "/images/pokemon/0983.webp",
+    "shinySprite": "/images/pokemon/shiny/0983.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/983.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/983.png"
+  },
+  {
+    "id": 984,
+    "dexNumber": "#0984",
+    "name": "Great Tusk",
+    "slug": "great-tusk",
+    "gen": 9,
+    "types": [
+      "ground",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 115,
+      "attack": 131,
+      "defense": 131,
+      "specialAttack": 53,
+      "specialDefense": 53,
+      "speed": 87,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "great-tusk",
+        "name": "Great Tusk",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 515,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "This creature resembles a mysterious Pokémon that, according to a paranormal magazine, has lived since ancient times.",
+    "heightM": 2.2,
+    "weightKg": 320,
+    "sprite": "/images/pokemon/0984.webp",
+    "shinySprite": "/images/pokemon/shiny/0984.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/984.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/984.png"
+  },
+  {
+    "id": 985,
+    "dexNumber": "#0985",
+    "name": "Scream Tail",
+    "slug": "scream-tail",
+    "gen": 9,
+    "types": [
+      "fairy",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 115,
+      "attack": 65,
+      "defense": 99,
+      "specialAttack": 65,
+      "specialDefense": 115,
+      "speed": 111,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "scream-tail",
+        "name": "Scream Tail",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 516,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It resembles a mysterious Pokémon described in a paranormal magazine as a Jigglypuff from one billion years ago.",
+    "heightM": 1.2,
+    "weightKg": 8,
+    "sprite": "/images/pokemon/0985.webp",
+    "shinySprite": "/images/pokemon/shiny/0985.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/985.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/985.png"
+  },
+  {
+    "id": 986,
+    "dexNumber": "#0986",
+    "name": "Brute Bonnet",
+    "slug": "brute-bonnet",
+    "gen": 9,
+    "types": [
+      "grass",
+      "dark"
+    ],
+    "stats": {
+      "hp": 111,
+      "attack": 127,
+      "defense": 99,
+      "specialAttack": 79,
+      "specialDefense": 99,
+      "speed": 55,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "brute-bonnet",
+        "name": "Brute Bonnet",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 517,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It bears a slight resemblance to a Pokémon described in a dubious magazine as a cross between a dinosaur and a mushroom.",
+    "heightM": 1.2,
+    "weightKg": 21,
+    "sprite": "/images/pokemon/0986.webp",
+    "shinySprite": "/images/pokemon/shiny/0986.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/986.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/986.png"
+  },
+  {
+    "id": 987,
+    "dexNumber": "#0987",
+    "name": "Flutter Mane",
+    "slug": "flutter-mane",
+    "gen": 9,
+    "types": [
+      "ghost",
+      "fairy"
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 55,
+      "defense": 55,
+      "specialAttack": 135,
+      "specialDefense": 135,
+      "speed": 135,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "flutter-mane",
+        "name": "Flutter Mane",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 518,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It has similar features to a ghostly pterosaur that was covered in a paranormal magazine, but the two have little else in common.",
+    "heightM": 1.4,
+    "weightKg": 4,
+    "sprite": "/images/pokemon/0987.webp",
+    "shinySprite": "/images/pokemon/shiny/0987.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/987.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/987.png"
+  },
+  {
+    "id": 988,
+    "dexNumber": "#0988",
+    "name": "Slither Wing",
+    "slug": "slither-wing",
+    "gen": 9,
+    "types": [
+      "bug",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 135,
+      "defense": 79,
+      "specialAttack": 85,
+      "specialDefense": 105,
+      "speed": 81,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "slither-wing",
+        "name": "Slither Wing",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 519,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "This Pokémon somewhat resembles an ancient form of Volcarona that was introduced in a dubious magazine.",
+    "heightM": 3.2,
+    "weightKg": 92,
+    "sprite": "/images/pokemon/0988.webp",
+    "shinySprite": "/images/pokemon/shiny/0988.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/988.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/988.png"
+  },
+  {
+    "id": 989,
+    "dexNumber": "#0989",
+    "name": "Sandy Shocks",
+    "slug": "sandy-shocks",
+    "gen": 9,
+    "types": [
+      "electric",
+      "ground"
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 81,
+      "defense": 97,
+      "specialAttack": 121,
+      "specialDefense": 85,
+      "speed": 101,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "sandy-shocks",
+        "name": "Sandy Shocks",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 520,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It slightly resembles a Magneton that lived for 10,000 years and was featured in an article in a paranormal magazine.",
+    "heightM": 2.3,
+    "weightKg": 60,
+    "sprite": "/images/pokemon/0989.webp",
+    "shinySprite": "/images/pokemon/shiny/0989.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/989.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/989.png"
+  },
+  {
+    "id": 990,
+    "dexNumber": "#0990",
+    "name": "Iron Treads",
+    "slug": "iron-treads",
+    "gen": 9,
+    "types": [
+      "ground",
+      "steel"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 112,
+      "defense": 120,
+      "specialAttack": 72,
+      "specialDefense": 70,
+      "speed": 106,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-treads",
+        "name": "Iron Treads",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 521,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "Sightings of this Pokémon have occurred in recent years. It resembles a mysterious object described in an old expedition journal.",
+    "heightM": 0.9,
+    "weightKg": 240,
+    "sprite": "/images/pokemon/0990.webp",
+    "shinySprite": "/images/pokemon/shiny/0990.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/990.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/990.png"
+  },
+  {
+    "id": 991,
+    "dexNumber": "#0991",
+    "name": "Iron Bundle",
+    "slug": "iron-bundle",
+    "gen": 9,
+    "types": [
+      "ice",
+      "water"
+    ],
+    "stats": {
+      "hp": 56,
+      "attack": 80,
+      "defense": 114,
+      "specialAttack": 124,
+      "specialDefense": 60,
+      "speed": 136,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-bundle",
+        "name": "Iron Bundle",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 522,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It resembles a mysterious object mentioned in an old book. There are only two reported sightings of this Pokémon.",
+    "heightM": 0.6,
+    "weightKg": 11,
+    "sprite": "/images/pokemon/0991.webp",
+    "shinySprite": "/images/pokemon/shiny/0991.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/991.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/991.png"
+  },
+  {
+    "id": 992,
+    "dexNumber": "#0992",
+    "name": "Iron Hands",
+    "slug": "iron-hands",
+    "gen": 9,
+    "types": [
+      "fighting",
+      "electric"
+    ],
+    "stats": {
+      "hp": 154,
+      "attack": 140,
+      "defense": 108,
+      "specialAttack": 50,
+      "specialDefense": 68,
+      "speed": 50,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-hands",
+        "name": "Iron Hands",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 523,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "This Pokémon shares many similarities with Iron Hands, an object mentioned in a certain expedition journal.",
+    "heightM": 1.8,
+    "weightKg": 380.7,
+    "sprite": "/images/pokemon/0992.webp",
+    "shinySprite": "/images/pokemon/shiny/0992.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/992.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/992.png"
+  },
+  {
+    "id": 993,
+    "dexNumber": "#0993",
+    "name": "Iron Jugulis",
+    "slug": "iron-jugulis",
+    "gen": 9,
+    "types": [
+      "dark",
+      "flying"
+    ],
+    "stats": {
+      "hp": 94,
+      "attack": 80,
+      "defense": 86,
+      "specialAttack": 122,
+      "specialDefense": 80,
+      "speed": 108,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-jugulis",
+        "name": "Iron Jugulis",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 524,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It’s possible that Iron Jugulis, an object described in an old book, may actually be this Pokémon.",
+    "heightM": 1.3,
+    "weightKg": 111,
+    "sprite": "/images/pokemon/0993.webp",
+    "shinySprite": "/images/pokemon/shiny/0993.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/993.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/993.png"
+  },
+  {
+    "id": 994,
+    "dexNumber": "#0994",
+    "name": "Iron Moth",
+    "slug": "iron-moth",
+    "gen": 9,
+    "types": [
+      "fire",
+      "poison"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 70,
+      "defense": 60,
+      "specialAttack": 140,
+      "specialDefense": 110,
+      "speed": 110,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-moth",
+        "name": "Iron Moth",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 525,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "No records exist of this species being caught. Data is lacking, but the Pokémon’s traits match up with an object described in an old book.",
+    "heightM": 1.2,
+    "weightKg": 36,
+    "sprite": "/images/pokemon/0994.webp",
+    "shinySprite": "/images/pokemon/shiny/0994.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/994.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/994.png"
+  },
+  {
+    "id": 995,
+    "dexNumber": "#0995",
+    "name": "Iron Thorns",
+    "slug": "iron-thorns",
+    "gen": 9,
+    "types": [
+      "rock",
+      "electric"
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 134,
+      "defense": 110,
+      "specialAttack": 70,
+      "specialDefense": 84,
+      "speed": 72,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-thorns",
+        "name": "Iron Thorns",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 526,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "Some of its notable features match those of an object named within a certain expedition journal as Iron Thorns.",
+    "heightM": 1.6,
+    "weightKg": 303,
+    "sprite": "/images/pokemon/0995.webp",
+    "shinySprite": "/images/pokemon/shiny/0995.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/995.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/995.png"
+  },
+  {
+    "id": 996,
+    "dexNumber": "#0996",
+    "name": "Frigibax",
+    "slug": "frigibax",
+    "gen": 9,
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "stats": {
+      "hp": 65,
+      "attack": 75,
+      "defense": 45,
+      "specialAttack": 35,
+      "specialDefense": 45,
+      "speed": 55,
+      "total": 320
+    },
+    "abilities": [
+      {
+        "slug": "thermal-exchange",
+        "name": "Thermal Exchange",
+        "hidden": false
+      },
+      {
+        "slug": "ice-body",
+        "name": "Ice Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "frigibax",
+        "name": "Frigibax",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 527,
+    "evolvesFrom": null,
+    "genus": "Ice Fin Pokémon",
+    "flavorText": "This Pokémon lives in forests and craggy areas. Using the power of its dorsal fin, it cools the inside of its nest like a refrigerator.",
+    "heightM": 0.5,
+    "weightKg": 17,
+    "sprite": "/images/pokemon/0996.webp",
+    "shinySprite": "/images/pokemon/shiny/0996.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/996.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/996.png"
+  },
+  {
+    "id": 997,
+    "dexNumber": "#0997",
+    "name": "Arctibax",
+    "slug": "arctibax",
+    "gen": 9,
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 95,
+      "defense": 66,
+      "specialAttack": 45,
+      "specialDefense": 65,
+      "speed": 62,
+      "total": 423
+    },
+    "abilities": [
+      {
+        "slug": "thermal-exchange",
+        "name": "Thermal Exchange",
+        "hidden": false
+      },
+      {
+        "slug": "ice-body",
+        "name": "Ice Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "arctibax",
+        "name": "Arctibax",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 527,
+    "evolvesFrom": "frigibax",
+    "genus": "Ice Fin Pokémon",
+    "flavorText": "It attacks with the blade of its frozen dorsal fin by doing a front flip in the air. Arctibax’s strong back and legs allow it to pull off this technique.",
+    "heightM": 0.8,
+    "weightKg": 30,
+    "sprite": "/images/pokemon/0997.webp",
+    "shinySprite": "/images/pokemon/shiny/0997.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/997.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/997.png"
+  },
+  {
+    "id": 998,
+    "dexNumber": "#0998",
+    "name": "Baxcalibur",
+    "slug": "baxcalibur",
+    "gen": 9,
+    "types": [
+      "dragon",
+      "ice"
+    ],
+    "stats": {
+      "hp": 115,
+      "attack": 145,
+      "defense": 92,
+      "specialAttack": 75,
+      "specialDefense": 86,
+      "speed": 87,
+      "total": 600
+    },
+    "abilities": [
+      {
+        "slug": "thermal-exchange",
+        "name": "Thermal Exchange",
+        "hidden": false
+      },
+      {
+        "slug": "ice-body",
+        "name": "Ice Body",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "baxcalibur",
+        "name": "Baxcalibur",
+        "isDefault": true
+      },
+      {
+        "slug": "baxcalibur-mega",
+        "name": "Mega Baxcalibur",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 527,
+    "evolvesFrom": "arctibax",
+    "genus": "Ice Dragon Pokémon",
+    "flavorText": "It launches itself into battle by flipping upside down and spewing frigid air from its mouth. It finishes opponents off with its dorsal blade.",
+    "heightM": 2.1,
+    "weightKg": 210,
+    "sprite": "/images/pokemon/0998.webp",
+    "shinySprite": "/images/pokemon/shiny/0998.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/998.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/998.png"
+  },
+  {
+    "id": 999,
+    "dexNumber": "#0999",
+    "name": "Gimmighoul",
+    "slug": "gimmighoul",
+    "gen": 9,
+    "types": [
+      "ghost"
+    ],
+    "stats": {
+      "hp": 45,
+      "attack": 30,
+      "defense": 70,
+      "specialAttack": 75,
+      "specialDefense": 70,
+      "speed": 10,
+      "total": 300
+    },
+    "abilities": [
+      {
+        "slug": "rattled",
+        "name": "Rattled",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "gimmighoul",
+        "name": "Gimmighoul",
+        "isDefault": true
+      },
+      {
+        "slug": "gimmighoul-roaming",
+        "name": "Roaming Form Gimmighoul",
+        "isDefault": false
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 528,
+    "evolvesFrom": null,
+    "genus": "Coin Chest Pokémon",
+    "flavorText": "It lives inside an old treasure chest. Sometimes it gets left in shop corners since no one realizes it’s actually a Pokémon.",
+    "heightM": 0.3,
+    "weightKg": 5,
+    "sprite": "/images/pokemon/0999.webp",
+    "shinySprite": "/images/pokemon/shiny/0999.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/999.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/999.png"
+  },
+  {
+    "id": 1000,
+    "dexNumber": "#1000",
+    "name": "Gholdengo",
+    "slug": "gholdengo",
+    "gen": 9,
+    "types": [
+      "steel",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 87,
+      "attack": 60,
+      "defense": 95,
+      "specialAttack": 133,
+      "specialDefense": 91,
+      "speed": 84,
+      "total": 550
+    },
+    "abilities": [
+      {
+        "slug": "good-as-gold",
+        "name": "Good As Gold",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "gholdengo",
+        "name": "Gholdengo",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 528,
+    "evolvesFrom": "gimmighoul",
+    "genus": "Coin Entity Pokémon",
+    "flavorText": "It has a sturdy body made up of stacked coins. Gholdengo overwhelms its enemies by firing coin after coin at them in quick succession.",
+    "heightM": 1.2,
+    "weightKg": 30,
+    "sprite": "/images/pokemon/1000.webp",
+    "shinySprite": "/images/pokemon/shiny/1000.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1000.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1000.png"
+  },
+  {
+    "id": 1001,
+    "dexNumber": "#1001",
+    "name": "Wo-Chien",
+    "slug": "wo-chien",
+    "gen": 9,
+    "types": [
+      "dark",
+      "grass"
+    ],
+    "stats": {
+      "hp": 85,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 95,
+      "specialDefense": 135,
+      "speed": 70,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "tablets-of-ruin",
+        "name": "Tablets Of Ruin",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "wo-chien",
+        "name": "Wo-Chien",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 529,
+    "evolvesFrom": null,
+    "genus": "Ruinous Pokémon",
+    "flavorText": "It drains the life-force from vegetation, causing nearby forests to instantly wither and fields to turn barren.",
+    "heightM": 1.5,
+    "weightKg": 74.2,
+    "sprite": "/images/pokemon/1001.webp",
+    "shinySprite": "/images/pokemon/shiny/1001.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1001.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1001.png"
+  },
+  {
+    "id": 1002,
+    "dexNumber": "#1002",
+    "name": "Chien-Pao",
+    "slug": "chien-pao",
+    "gen": 9,
+    "types": [
+      "dark",
+      "ice"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 90,
+      "specialDefense": 65,
+      "speed": 135,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "sword-of-ruin",
+        "name": "Sword Of Ruin",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "chien-pao",
+        "name": "Chien-Pao",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 530,
+    "evolvesFrom": null,
+    "genus": "Ruinous Pokémon",
+    "flavorText": "The hatred of those who perished by the sword long ago has clad itself in snow and become a Pokémon.",
+    "heightM": 1.9,
+    "weightKg": 152.2,
+    "sprite": "/images/pokemon/1002.webp",
+    "shinySprite": "/images/pokemon/shiny/1002.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1002.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1002.png"
+  },
+  {
+    "id": 1003,
+    "dexNumber": "#1003",
+    "name": "Ting-Lu",
+    "slug": "ting-lu",
+    "gen": 9,
+    "types": [
+      "dark",
+      "ground"
+    ],
+    "stats": {
+      "hp": 155,
+      "attack": 110,
+      "defense": 125,
+      "specialAttack": 55,
+      "specialDefense": 80,
+      "speed": 45,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "vessel-of-ruin",
+        "name": "Vessel Of Ruin",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "ting-lu",
+        "name": "Ting-Lu",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 531,
+    "evolvesFrom": null,
+    "genus": "Ruinous Pokémon",
+    "flavorText": "It slowly brings its exceedingly heavy head down upon the ground, splitting the earth open with huge fissures that run over 160 feet deep.",
+    "heightM": 2.7,
+    "weightKg": 699.7,
+    "sprite": "/images/pokemon/1003.webp",
+    "shinySprite": "/images/pokemon/shiny/1003.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1003.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1003.png"
+  },
+  {
+    "id": 1004,
+    "dexNumber": "#1004",
+    "name": "Chi-Yu",
+    "slug": "chi-yu",
+    "gen": 9,
+    "types": [
+      "dark",
+      "fire"
+    ],
+    "stats": {
+      "hp": 55,
+      "attack": 80,
+      "defense": 80,
+      "specialAttack": 135,
+      "specialDefense": 120,
+      "speed": 100,
+      "total": 570
+    },
+    "abilities": [
+      {
+        "slug": "beads-of-ruin",
+        "name": "Beads Of Ruin",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "chi-yu",
+        "name": "Chi-Yu",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 532,
+    "evolvesFrom": null,
+    "genus": "Ruinous Pokémon",
+    "flavorText": "The envy accumulated within curved beads that sparked multiple conflicts has clad itself in fire and become a Pokémon.",
+    "heightM": 0.4,
+    "weightKg": 4.9,
+    "sprite": "/images/pokemon/1004.webp",
+    "shinySprite": "/images/pokemon/shiny/1004.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1004.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1004.png"
+  },
+  {
+    "id": 1005,
+    "dexNumber": "#1005",
+    "name": "Roaring Moon",
+    "slug": "roaring-moon",
+    "gen": 9,
+    "types": [
+      "dragon",
+      "dark"
+    ],
+    "stats": {
+      "hp": 105,
+      "attack": 139,
+      "defense": 71,
+      "specialAttack": 55,
+      "specialDefense": 101,
+      "speed": 119,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "roaring-moon",
+        "name": "Roaring Moon",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 533,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "According to an article in a dubious magazine, this Pokémon has some connection to a phenomenon that occurs in a certain region.",
+    "heightM": 2,
+    "weightKg": 380,
+    "sprite": "/images/pokemon/1005.webp",
+    "shinySprite": "/images/pokemon/shiny/1005.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1005.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1005.png"
+  },
+  {
+    "id": 1006,
+    "dexNumber": "#1006",
+    "name": "Iron Valiant",
+    "slug": "iron-valiant",
+    "gen": 9,
+    "types": [
+      "fairy",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 74,
+      "attack": 130,
+      "defense": 90,
+      "specialAttack": 120,
+      "specialDefense": 60,
+      "speed": 116,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-valiant",
+        "name": "Iron Valiant",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 534,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It’s possible that this is the object listed as Iron Valiant in a certain expedition journal.",
+    "heightM": 1.4,
+    "weightKg": 35,
+    "sprite": "/images/pokemon/1006.webp",
+    "shinySprite": "/images/pokemon/shiny/1006.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1006.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1006.png"
+  },
+  {
+    "id": 1007,
+    "dexNumber": "#1007",
+    "name": "Koraidon",
+    "slug": "koraidon",
+    "gen": 9,
+    "types": [
+      "fighting",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 135,
+      "defense": 115,
+      "specialAttack": 85,
+      "specialDefense": 100,
+      "speed": 135,
+      "total": 670
+    },
+    "abilities": [
+      {
+        "slug": "orichalcum-pulse",
+        "name": "Orichalcum Pulse",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "koraidon",
+        "name": "Koraidon",
+        "isDefault": true
+      },
+      {
+        "slug": "koraidon-limited-build",
+        "name": "Koraidon Limited Build",
+        "isDefault": false
+      },
+      {
+        "slug": "koraidon-sprinting-build",
+        "name": "Koraidon Sprinting Build",
+        "isDefault": false
+      },
+      {
+        "slug": "koraidon-swimming-build",
+        "name": "Koraidon Swimming Build",
+        "isDefault": false
+      },
+      {
+        "slug": "koraidon-gliding-build",
+        "name": "Koraidon Gliding Build",
+        "isDefault": false
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 535,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "This Pokémon resembles Cyclizar, but it is far burlier and more ferocious. Nothing is known about its ecology or other features.",
+    "heightM": 2.5,
+    "weightKg": 303,
+    "sprite": "/images/pokemon/1007.webp",
+    "shinySprite": "/images/pokemon/shiny/1007.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1007.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1007.png"
+  },
+  {
+    "id": 1008,
+    "dexNumber": "#1008",
+    "name": "Miraidon",
+    "slug": "miraidon",
+    "gen": 9,
+    "types": [
+      "electric",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 100,
+      "attack": 85,
+      "defense": 100,
+      "specialAttack": 135,
+      "specialDefense": 115,
+      "speed": 135,
+      "total": 670
+    },
+    "abilities": [
+      {
+        "slug": "hadron-engine",
+        "name": "Hadron Engine",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "miraidon",
+        "name": "Miraidon",
+        "isDefault": true
+      },
+      {
+        "slug": "miraidon-low-power-mode",
+        "name": "Miraidon Low Power Mode",
+        "isDefault": false
+      },
+      {
+        "slug": "miraidon-drive-mode",
+        "name": "Miraidon Drive Mode",
+        "isDefault": false
+      },
+      {
+        "slug": "miraidon-aquatic-mode",
+        "name": "Miraidon Aquatic Mode",
+        "isDefault": false
+      },
+      {
+        "slug": "miraidon-glide-mode",
+        "name": "Miraidon Glide Mode",
+        "isDefault": false
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 536,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "This seems to be the Iron Serpent mentioned in an old book. The Iron Serpent is said to have turned the land to ash with its lightning.",
+    "heightM": 3.5,
+    "weightKg": 240,
+    "sprite": "/images/pokemon/1008.webp",
+    "shinySprite": "/images/pokemon/shiny/1008.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1008.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1008.png"
+  },
+  {
+    "id": 1009,
+    "dexNumber": "#1009",
+    "name": "Walking Wake",
+    "slug": "walking-wake",
+    "gen": 9,
+    "types": [
+      "water",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 99,
+      "attack": 83,
+      "defense": 91,
+      "specialAttack": 125,
+      "specialDefense": 83,
+      "speed": 109,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "walking-wake",
+        "name": "Walking Wake",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 537,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It resembles an illustration published in a paranormal magazine, said to be a depiction of a super-ancient Suicune.",
+    "heightM": 3.5,
+    "weightKg": 280,
+    "sprite": "/images/pokemon/1009.webp",
+    "shinySprite": "/images/pokemon/shiny/1009.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1009.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1009.png"
+  },
+  {
+    "id": 1010,
+    "dexNumber": "#1010",
+    "name": "Iron Leaves",
+    "slug": "iron-leaves",
+    "gen": 9,
+    "types": [
+      "grass",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 130,
+      "defense": 88,
+      "specialAttack": 70,
+      "specialDefense": 108,
+      "speed": 104,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-leaves",
+        "name": "Iron Leaves",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 538,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "According to the few eyewitness accounts that exist, it used its shining blades to julienne large trees and boulders.",
+    "heightM": 1.5,
+    "weightKg": 125,
+    "sprite": "/images/pokemon/1010.webp",
+    "shinySprite": "/images/pokemon/shiny/1010.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1010.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1010.png"
+  },
+  {
+    "id": 1011,
+    "dexNumber": "#1011",
+    "name": "Dipplin",
+    "slug": "dipplin",
+    "gen": 9,
+    "types": [
+      "grass",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 95,
+      "specialDefense": 80,
+      "speed": 40,
+      "total": 485
+    },
+    "abilities": [
+      {
+        "slug": "supersweet-syrup",
+        "name": "Supersweet Syrup",
+        "hidden": false
+      },
+      {
+        "slug": "gluttony",
+        "name": "Gluttony",
+        "hidden": false
+      },
+      {
+        "slug": "sticky-hold",
+        "name": "Sticky Hold",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "dipplin",
+        "name": "Dipplin",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 442,
+    "evolvesFrom": "applin",
+    "genus": "Candy Apple Pokémon",
+    "flavorText": "The head sticking out belongs to the fore-wyrm, while the tail belongs to the core-wyrm. The two share one apple and help each other out.",
+    "heightM": 0.4,
+    "weightKg": 4.4,
+    "sprite": "/images/pokemon/1011.webp",
+    "shinySprite": "/images/pokemon/shiny/1011.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1011.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1011.png"
+  },
+  {
+    "id": 1012,
+    "dexNumber": "#1012",
+    "name": "Poltchageist",
+    "slug": "poltchageist",
+    "gen": 9,
+    "types": [
+      "grass",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 40,
+      "attack": 45,
+      "defense": 45,
+      "specialAttack": 74,
+      "specialDefense": 54,
+      "speed": 50,
+      "total": 308
+    },
+    "abilities": [
+      {
+        "slug": "hospitality",
+        "name": "Hospitality",
+        "hidden": false
+      },
+      {
+        "slug": "heatproof",
+        "name": "Heatproof",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "poltchageist",
+        "name": "Poltchageist",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 539,
+    "evolvesFrom": null,
+    "genus": "Matcha Pokémon",
+    "flavorText": "Poltchageist looks like a regional form of Sinistea, but it was recently discovered that the two Pokémon are entirely unrelated.",
+    "heightM": 0.1,
+    "weightKg": 1.1,
+    "sprite": "/images/pokemon/1012.webp",
+    "shinySprite": "/images/pokemon/shiny/1012.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1012.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1012.png"
+  },
+  {
+    "id": 1013,
+    "dexNumber": "#1013",
+    "name": "Sinistcha",
+    "slug": "sinistcha",
+    "gen": 9,
+    "types": [
+      "grass",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 71,
+      "attack": 60,
+      "defense": 106,
+      "specialAttack": 121,
+      "specialDefense": 80,
+      "speed": 70,
+      "total": 508
+    },
+    "abilities": [
+      {
+        "slug": "hospitality",
+        "name": "Hospitality",
+        "hidden": false
+      },
+      {
+        "slug": "heatproof",
+        "name": "Heatproof",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "sinistcha",
+        "name": "Sinistcha",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 539,
+    "evolvesFrom": "poltchageist",
+    "genus": "Matcha Pokémon",
+    "flavorText": "It prefers cool, dark places, such as the back of a shelf or the space beneath a home’s floorboards. It wanders in search of prey after sunset.",
+    "heightM": 0.2,
+    "weightKg": 2.2,
+    "sprite": "/images/pokemon/1013.webp",
+    "shinySprite": "/images/pokemon/shiny/1013.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1013.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1013.png"
+  },
+  {
+    "id": 1014,
+    "dexNumber": "#1014",
+    "name": "Okidogi",
+    "slug": "okidogi",
+    "gen": 9,
+    "types": [
+      "poison",
+      "fighting"
+    ],
+    "stats": {
+      "hp": 88,
+      "attack": 128,
+      "defense": 115,
+      "specialAttack": 58,
+      "specialDefense": 86,
+      "speed": 80,
+      "total": 555
+    },
+    "abilities": [
+      {
+        "slug": "toxic-chain",
+        "name": "Toxic Chain",
+        "hidden": false
+      },
+      {
+        "slug": "guard-dog",
+        "name": "Guard Dog",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "okidogi",
+        "name": "Okidogi",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 540,
+    "evolvesFrom": null,
+    "genus": "Retainer Pokémon",
+    "flavorText": "Okidogi is a ruffian with a short temper. It can pulverize anything by swinging around the chain on its neck.",
+    "heightM": 1.8,
+    "weightKg": 92.2,
+    "sprite": "/images/pokemon/1014.webp",
+    "shinySprite": "/images/pokemon/shiny/1014.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1014.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1014.png"
+  },
+  {
+    "id": 1015,
+    "dexNumber": "#1015",
+    "name": "Munkidori",
+    "slug": "munkidori",
+    "gen": 9,
+    "types": [
+      "poison",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 88,
+      "attack": 75,
+      "defense": 66,
+      "specialAttack": 130,
+      "specialDefense": 90,
+      "speed": 106,
+      "total": 555
+    },
+    "abilities": [
+      {
+        "slug": "toxic-chain",
+        "name": "Toxic Chain",
+        "hidden": false
+      },
+      {
+        "slug": "frisk",
+        "name": "Frisk",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "munkidori",
+        "name": "Munkidori",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 541,
+    "evolvesFrom": null,
+    "genus": "Retainer Pokémon",
+    "flavorText": "Munkidori keeps itself somewhere safe while it toys with its foes, using psychokinesis to induce intense dizziness.",
+    "heightM": 1,
+    "weightKg": 12.2,
+    "sprite": "/images/pokemon/1015.webp",
+    "shinySprite": "/images/pokemon/shiny/1015.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1015.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1015.png"
+  },
+  {
+    "id": 1016,
+    "dexNumber": "#1016",
+    "name": "Fezandipiti",
+    "slug": "fezandipiti",
+    "gen": 9,
+    "types": [
+      "poison",
+      "fairy"
+    ],
+    "stats": {
+      "hp": 88,
+      "attack": 91,
+      "defense": 82,
+      "specialAttack": 70,
+      "specialDefense": 125,
+      "speed": 99,
+      "total": 555
+    },
+    "abilities": [
+      {
+        "slug": "toxic-chain",
+        "name": "Toxic Chain",
+        "hidden": false
+      },
+      {
+        "slug": "technician",
+        "name": "Technician",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "fezandipiti",
+        "name": "Fezandipiti",
+        "isDefault": true
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 542,
+    "evolvesFrom": null,
+    "genus": "Retainer Pokémon",
+    "flavorText": "Fezandipiti beats its glossy wings to scatter pheromones that captivate people and Pokémon.",
+    "heightM": 1.4,
+    "weightKg": 30.1,
+    "sprite": "/images/pokemon/1016.webp",
+    "shinySprite": "/images/pokemon/shiny/1016.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1016.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1016.png"
+  },
+  {
+    "id": 1017,
+    "dexNumber": "#1017",
+    "name": "Ogerpon",
+    "slug": "ogerpon",
+    "gen": 9,
+    "types": [
+      "grass"
+    ],
+    "stats": {
+      "hp": 80,
+      "attack": 120,
+      "defense": 84,
+      "specialAttack": 60,
+      "specialDefense": 96,
+      "speed": 110,
+      "total": 550
+    },
+    "abilities": [
+      {
+        "slug": "defiant",
+        "name": "Defiant",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "ogerpon",
+        "name": "Ogerpon",
+        "isDefault": true
+      },
+      {
+        "slug": "ogerpon-wellspring-mask",
+        "name": "Wellspring Mask Ogerpon",
+        "isDefault": false
+      },
+      {
+        "slug": "ogerpon-hearthflame-mask",
+        "name": "Hearthflame Mask Ogerpon",
+        "isDefault": false
+      },
+      {
+        "slug": "ogerpon-cornerstone-mask",
+        "name": "Cornerstone Mask Ogerpon",
+        "isDefault": false
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 543,
+    "evolvesFrom": null,
+    "genus": "Mask Pokémon",
+    "flavorText": "This mischief-loving Pokémon is full of curiosity. It battles by drawing out the type-based energy contained within its masks.",
+    "heightM": 1.2,
+    "weightKg": 39.8,
+    "sprite": "/images/pokemon/1017.webp",
+    "shinySprite": "/images/pokemon/shiny/1017.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1017.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1017.png"
+  },
+  {
+    "id": 1018,
+    "dexNumber": "#1018",
+    "name": "Archaludon",
+    "slug": "archaludon",
+    "gen": 9,
+    "types": [
+      "steel",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 105,
+      "defense": 130,
+      "specialAttack": 125,
+      "specialDefense": 65,
+      "speed": 85,
+      "total": 600
+    },
+    "abilities": [
+      {
+        "slug": "stamina",
+        "name": "Stamina",
+        "hidden": false
+      },
+      {
+        "slug": "sturdy",
+        "name": "Sturdy",
+        "hidden": false
+      },
+      {
+        "slug": "stalwart",
+        "name": "Stalwart",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "archaludon",
+        "name": "Archaludon",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 2,
+    "evolutionChainId": 465,
+    "evolvesFrom": "duraludon",
+    "genus": "Alloy Pokémon",
+    "flavorText": "It digs holes on mountains, searching for food. It’s so durable that being caught in a cave-in won’t faze it.",
+    "heightM": 2,
+    "weightKg": 60,
+    "sprite": "/images/pokemon/1018.webp",
+    "shinySprite": "/images/pokemon/shiny/1018.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1018.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1018.png"
+  },
+  {
+    "id": 1019,
+    "dexNumber": "#1019",
+    "name": "Hydrapple",
+    "slug": "hydrapple",
+    "gen": 9,
+    "types": [
+      "grass",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 106,
+      "attack": 80,
+      "defense": 110,
+      "specialAttack": 120,
+      "specialDefense": 80,
+      "speed": 44,
+      "total": 540
+    },
+    "abilities": [
+      {
+        "slug": "supersweet-syrup",
+        "name": "Supersweet Syrup",
+        "hidden": false
+      },
+      {
+        "slug": "regenerator",
+        "name": "Regenerator",
+        "hidden": false
+      },
+      {
+        "slug": "sticky-hold",
+        "name": "Sticky Hold",
+        "hidden": true
+      }
+    ],
+    "forms": [
+      {
+        "slug": "hydrapple",
+        "name": "Hydrapple",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 3,
+    "evolutionChainId": 442,
+    "evolvesFrom": "dipplin",
+    "genus": "Apple Hydra Pokémon",
+    "flavorText": "These capricious syrpents have banded together. On the rare occasion that their moods align, their true power is unleashed.",
+    "heightM": 1.8,
+    "weightKg": 93,
+    "sprite": "/images/pokemon/1019.webp",
+    "shinySprite": "/images/pokemon/shiny/1019.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1019.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1019.png"
+  },
+  {
+    "id": 1020,
+    "dexNumber": "#1020",
+    "name": "Gouging Fire",
+    "slug": "gouging-fire",
+    "gen": 9,
+    "types": [
+      "fire",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 105,
+      "attack": 115,
+      "defense": 121,
+      "specialAttack": 65,
+      "specialDefense": 93,
+      "speed": 91,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "gouging-fire",
+        "name": "Gouging Fire",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 544,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It resembles an eerie Pokémon once shown in a paranormal magazine. That Pokémon was said to be an Entei regenerated from a fossil.",
+    "heightM": 3.5,
+    "weightKg": 590,
+    "sprite": "/images/pokemon/1020.webp",
+    "shinySprite": "/images/pokemon/shiny/1020.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1020.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1020.png"
+  },
+  {
+    "id": 1021,
+    "dexNumber": "#1021",
+    "name": "Raging Bolt",
+    "slug": "raging-bolt",
+    "gen": 9,
+    "types": [
+      "electric",
+      "dragon"
+    ],
+    "stats": {
+      "hp": 125,
+      "attack": 73,
+      "defense": 91,
+      "specialAttack": 137,
+      "specialDefense": 89,
+      "speed": 75,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "protosynthesis",
+        "name": "Protosynthesis",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "raging-bolt",
+        "name": "Raging Bolt",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 545,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It bears resemblance to a Pokémon that became a hot topic for a short while after a paranormal magazine touted it as Raikou’s ancestor.",
+    "heightM": 5.2,
+    "weightKg": 480,
+    "sprite": "/images/pokemon/1021.webp",
+    "shinySprite": "/images/pokemon/shiny/1021.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1021.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1021.png"
+  },
+  {
+    "id": 1022,
+    "dexNumber": "#1022",
+    "name": "Iron Boulder",
+    "slug": "iron-boulder",
+    "gen": 9,
+    "types": [
+      "rock",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 120,
+      "defense": 80,
+      "specialAttack": 68,
+      "specialDefense": 108,
+      "speed": 124,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-boulder",
+        "name": "Iron Boulder",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 547,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "It was named after a mysterious object recorded in an old book. Its body seems to be metallic.",
+    "heightM": 1.5,
+    "weightKg": 162.5,
+    "sprite": "/images/pokemon/1022.webp",
+    "shinySprite": "/images/pokemon/shiny/1022.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1022.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1022.png"
+  },
+  {
+    "id": 1023,
+    "dexNumber": "#1023",
+    "name": "Iron Crown",
+    "slug": "iron-crown",
+    "gen": 9,
+    "types": [
+      "steel",
+      "psychic"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 72,
+      "defense": 100,
+      "specialAttack": 122,
+      "specialDefense": 108,
+      "speed": 98,
+      "total": 590
+    },
+    "abilities": [
+      {
+        "slug": "quark-drive",
+        "name": "Quark Drive",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "iron-crown",
+        "name": "Iron Crown",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 546,
+    "evolvesFrom": null,
+    "genus": "Paradox Pokémon",
+    "flavorText": "There was supposedly an incident in which it launched shining blades to cut everything around it to pieces. Little else is known about it.",
+    "heightM": 1.6,
+    "weightKg": 156,
+    "sprite": "/images/pokemon/1023.webp",
+    "shinySprite": "/images/pokemon/shiny/1023.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1023.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1023.png"
+  },
+  {
+    "id": 1024,
+    "dexNumber": "#1024",
+    "name": "Terapagos",
+    "slug": "terapagos",
+    "gen": 9,
+    "types": [
+      "normal"
+    ],
+    "stats": {
+      "hp": 90,
+      "attack": 65,
+      "defense": 85,
+      "specialAttack": 65,
+      "specialDefense": 85,
+      "speed": 60,
+      "total": 450
+    },
+    "abilities": [
+      {
+        "slug": "tera-shift",
+        "name": "Tera Shift",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "terapagos",
+        "name": "Terapagos",
+        "isDefault": true
+      },
+      {
+        "slug": "terapagos-terastal",
+        "name": "Terastal Form Terapagos",
+        "isDefault": false
+      },
+      {
+        "slug": "terapagos-stellar",
+        "name": "Stellar Form Terapagos",
+        "isDefault": false
+      }
+    ],
+    "legendary": true,
+    "mythical": false,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 548,
+    "evolvesFrom": null,
+    "genus": "Tera Pokémon",
+    "flavorText": "It’s thought that this Pokémon lived in ancient Paldea until it got caught in seismic shifts and went extinct.",
+    "heightM": 0.2,
+    "weightKg": 6.5,
+    "sprite": "/images/pokemon/1024.webp",
+    "shinySprite": "/images/pokemon/shiny/1024.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1024.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1024.png"
+  },
+  {
+    "id": 1025,
+    "dexNumber": "#1025",
+    "name": "Pecharunt",
+    "slug": "pecharunt",
+    "gen": 9,
+    "types": [
+      "poison",
+      "ghost"
+    ],
+    "stats": {
+      "hp": 88,
+      "attack": 88,
+      "defense": 160,
+      "specialAttack": 88,
+      "specialDefense": 88,
+      "speed": 88,
+      "total": 600
+    },
+    "abilities": [
+      {
+        "slug": "poison-puppeteer",
+        "name": "Poison Puppeteer",
+        "hidden": false
+      }
+    ],
+    "forms": [
+      {
+        "slug": "pecharunt",
+        "name": "Pecharunt",
+        "isDefault": true
+      }
+    ],
+    "legendary": false,
+    "mythical": true,
+    "baby": false,
+    "evolutionStage": 1,
+    "evolutionChainId": 549,
+    "evolvesFrom": null,
+    "genus": "Subjugation Pokémon",
+    "flavorText": "Its peach-shaped shell serves as storage for a potent poison. It makes poisonous mochi and serves them to people and Pokémon.",
+    "heightM": 0.3,
+    "weightKg": 0.3,
+    "sprite": "/images/pokemon/1025.webp",
+    "shinySprite": "/images/pokemon/shiny/1025.webp",
+    "spriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1025.png",
+    "shinySpriteSource": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1025.png"
+  }
+]

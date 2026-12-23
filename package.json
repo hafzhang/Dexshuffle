@@ -1,0 +1,21 @@
+{
+  "name": "dexshuffle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "DexShuffle static Pokémon randomizer site data pipeline and product workspace.",
+  "scripts": {
+    "data": "node scripts/fetch-data.mjs",
+    "images": "python scripts/fetch-images.py",
+    "verify": "node scripts/verify-data.mjs",
+    "data:all": "npm run data && npm run images && npm run verify",
+    "og": "python scripts/generate-og.py",
+    "build:site": "node scripts/build-site.mjs",
+    "serve:site": "node scripts/serve-site.mjs",
+    "site": "npm run build:site && npm run serve:site",
+    "build": "npm run build:site"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

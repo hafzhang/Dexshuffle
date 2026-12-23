@@ -1,0 +1,570 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-23T04:25:49.310Z",
+  "source": {
+    "name": "PokeAPI",
+    "url": "https://pokeapi.co/",
+    "endpoint": "https://pokeapi.co/api/v2/type/{type}"
+  },
+  "types": [
+    {
+      "id": 1,
+      "slug": "normal",
+      "name": "Normal",
+      "damageRelations": {
+        "doubleDamageTo": [],
+        "halfDamageTo": [
+          "rock",
+          "steel"
+        ],
+        "noDamageTo": [
+          "ghost"
+        ],
+        "doubleDamageFrom": [
+          "fighting"
+        ],
+        "halfDamageFrom": [],
+        "noDamageFrom": [
+          "ghost"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "slug": "fighting",
+      "name": "Fighting",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "normal",
+          "rock",
+          "steel",
+          "ice",
+          "dark"
+        ],
+        "halfDamageTo": [
+          "flying",
+          "poison",
+          "bug",
+          "psychic",
+          "fairy"
+        ],
+        "noDamageTo": [
+          "ghost"
+        ],
+        "doubleDamageFrom": [
+          "flying",
+          "psychic",
+          "fairy"
+        ],
+        "halfDamageFrom": [
+          "rock",
+          "bug",
+          "dark"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 3,
+      "slug": "flying",
+      "name": "Flying",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "fighting",
+          "bug",
+          "grass"
+        ],
+        "halfDamageTo": [
+          "rock",
+          "steel",
+          "electric"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "rock",
+          "electric",
+          "ice"
+        ],
+        "halfDamageFrom": [
+          "fighting",
+          "bug",
+          "grass"
+        ],
+        "noDamageFrom": [
+          "ground"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "slug": "poison",
+      "name": "Poison",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "grass",
+          "fairy"
+        ],
+        "halfDamageTo": [
+          "poison",
+          "ground",
+          "rock",
+          "ghost"
+        ],
+        "noDamageTo": [
+          "steel"
+        ],
+        "doubleDamageFrom": [
+          "ground",
+          "psychic"
+        ],
+        "halfDamageFrom": [
+          "fighting",
+          "poison",
+          "bug",
+          "grass",
+          "fairy"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 5,
+      "slug": "ground",
+      "name": "Ground",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "poison",
+          "rock",
+          "steel",
+          "fire",
+          "electric"
+        ],
+        "halfDamageTo": [
+          "bug",
+          "grass"
+        ],
+        "noDamageTo": [
+          "flying"
+        ],
+        "doubleDamageFrom": [
+          "water",
+          "grass",
+          "ice"
+        ],
+        "halfDamageFrom": [
+          "poison",
+          "rock"
+        ],
+        "noDamageFrom": [
+          "electric"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "slug": "rock",
+      "name": "Rock",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "flying",
+          "bug",
+          "fire",
+          "ice"
+        ],
+        "halfDamageTo": [
+          "fighting",
+          "ground",
+          "steel"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "fighting",
+          "ground",
+          "steel",
+          "water",
+          "grass"
+        ],
+        "halfDamageFrom": [
+          "normal",
+          "flying",
+          "poison",
+          "fire"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 7,
+      "slug": "bug",
+      "name": "Bug",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "grass",
+          "psychic",
+          "dark"
+        ],
+        "halfDamageTo": [
+          "fighting",
+          "flying",
+          "poison",
+          "ghost",
+          "steel",
+          "fire",
+          "fairy"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "flying",
+          "rock",
+          "fire"
+        ],
+        "halfDamageFrom": [
+          "fighting",
+          "ground",
+          "grass"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 8,
+      "slug": "ghost",
+      "name": "Ghost",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "ghost",
+          "psychic"
+        ],
+        "halfDamageTo": [
+          "dark"
+        ],
+        "noDamageTo": [
+          "normal"
+        ],
+        "doubleDamageFrom": [
+          "ghost",
+          "dark"
+        ],
+        "halfDamageFrom": [
+          "poison",
+          "bug"
+        ],
+        "noDamageFrom": [
+          "normal",
+          "fighting"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "slug": "steel",
+      "name": "Steel",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "rock",
+          "ice",
+          "fairy"
+        ],
+        "halfDamageTo": [
+          "steel",
+          "fire",
+          "water",
+          "electric"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "fighting",
+          "ground",
+          "fire"
+        ],
+        "halfDamageFrom": [
+          "normal",
+          "flying",
+          "rock",
+          "bug",
+          "steel",
+          "grass",
+          "psychic",
+          "ice",
+          "dragon",
+          "fairy"
+        ],
+        "noDamageFrom": [
+          "poison"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "slug": "fire",
+      "name": "Fire",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "bug",
+          "steel",
+          "grass",
+          "ice"
+        ],
+        "halfDamageTo": [
+          "rock",
+          "fire",
+          "water",
+          "dragon"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "ground",
+          "rock",
+          "water"
+        ],
+        "halfDamageFrom": [
+          "bug",
+          "steel",
+          "fire",
+          "grass",
+          "ice",
+          "fairy"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 11,
+      "slug": "water",
+      "name": "Water",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "ground",
+          "rock",
+          "fire"
+        ],
+        "halfDamageTo": [
+          "water",
+          "grass",
+          "dragon"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "grass",
+          "electric"
+        ],
+        "halfDamageFrom": [
+          "steel",
+          "fire",
+          "water",
+          "ice"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 12,
+      "slug": "grass",
+      "name": "Grass",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "ground",
+          "rock",
+          "water"
+        ],
+        "halfDamageTo": [
+          "flying",
+          "poison",
+          "bug",
+          "steel",
+          "fire",
+          "grass",
+          "dragon"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "flying",
+          "poison",
+          "bug",
+          "fire",
+          "ice"
+        ],
+        "halfDamageFrom": [
+          "ground",
+          "water",
+          "grass",
+          "electric"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 13,
+      "slug": "electric",
+      "name": "Electric",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "flying",
+          "water"
+        ],
+        "halfDamageTo": [
+          "grass",
+          "electric",
+          "dragon"
+        ],
+        "noDamageTo": [
+          "ground"
+        ],
+        "doubleDamageFrom": [
+          "ground"
+        ],
+        "halfDamageFrom": [
+          "flying",
+          "steel",
+          "electric"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 14,
+      "slug": "psychic",
+      "name": "Psychic",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "fighting",
+          "poison"
+        ],
+        "halfDamageTo": [
+          "steel",
+          "psychic"
+        ],
+        "noDamageTo": [
+          "dark"
+        ],
+        "doubleDamageFrom": [
+          "bug",
+          "ghost",
+          "dark"
+        ],
+        "halfDamageFrom": [
+          "fighting",
+          "psychic"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 15,
+      "slug": "ice",
+      "name": "Ice",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "flying",
+          "ground",
+          "grass",
+          "dragon"
+        ],
+        "halfDamageTo": [
+          "steel",
+          "fire",
+          "water",
+          "ice"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "fighting",
+          "rock",
+          "steel",
+          "fire"
+        ],
+        "halfDamageFrom": [
+          "ice"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 16,
+      "slug": "dragon",
+      "name": "Dragon",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "dragon"
+        ],
+        "halfDamageTo": [
+          "steel"
+        ],
+        "noDamageTo": [
+          "fairy"
+        ],
+        "doubleDamageFrom": [
+          "ice",
+          "dragon",
+          "fairy"
+        ],
+        "halfDamageFrom": [
+          "fire",
+          "water",
+          "grass",
+          "electric"
+        ],
+        "noDamageFrom": []
+      }
+    },
+    {
+      "id": 17,
+      "slug": "dark",
+      "name": "Dark",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "ghost",
+          "psychic"
+        ],
+        "halfDamageTo": [
+          "fighting",
+          "dark",
+          "fairy"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "fighting",
+          "bug",
+          "fairy"
+        ],
+        "halfDamageFrom": [
+          "ghost",
+          "dark"
+        ],
+        "noDamageFrom": [
+          "psychic"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "slug": "fairy",
+      "name": "Fairy",
+      "damageRelations": {
+        "doubleDamageTo": [
+          "fighting",
+          "dragon",
+          "dark"
+        ],
+        "halfDamageTo": [
+          "poison",
+          "steel",
+          "fire"
+        ],
+        "noDamageTo": [],
+        "doubleDamageFrom": [
+          "poison",
+          "steel"
+        ],
+        "halfDamageFrom": [
+          "fighting",
+          "bug",
+          "dark"
+        ],
+        "noDamageFrom": [
+          "dragon"
+        ]
+      }
+    }
+  ]
+}
