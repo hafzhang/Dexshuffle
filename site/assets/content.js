@@ -2,7 +2,7 @@
 // 构建脚本和浏览器端模块共用本文件，避免文案与逻辑漂移。
 
 export const SITE_NAME = 'DexShuffle';
-export const SITE_ORIGIN = 'https://dexshuffle.example';
+export const SITE_ORIGIN = 'https://www.dexshuffle.com';
 
 export const TYPE_ORDER = [
   'normal',
