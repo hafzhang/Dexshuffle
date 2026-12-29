@@ -319,7 +319,8 @@ function ensureShareDialog() {
 
 export function openSharePanel({ title = 'Share your result', text, url = location.href } = {}) {
   const dialog = ensureShareDialog();
-  const message = `${text || ''}${text ? '\n' : ''}${url}`;
+  const base = String(text || '').trim();
+  const message = base && base.includes(url) ? base : base ? `${base}\n${url}` : url;
   const titleNode = dialog.querySelector('.share-title');
   const textarea = dialog.querySelector('.share-message');
   const nativeButton = dialog.querySelector('.share-native');

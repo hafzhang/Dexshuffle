@@ -2,9 +2,11 @@
 
 import {
   escapeHtml,
+  getQuery,
   loadPokemon,
   shareResult,
   typeBadgeHtml,
+  updateUrl,
 } from './shared.js';
 import { getChallengeRecord, saveChallengeRecord } from './storage.js';
 import { trackChallengeCompleted } from './analytics.js';
@@ -108,6 +110,8 @@ function renderIntro() {
 
 function start() {
   window.clearTimeout(state.advanceTimer);
+  updateUrl('/daily-challenge/', []);
+  els.date.textContent = `Daily challenge · ${state.dateKey}`;
   state.index = 0;
   state.score = 0;
   state.finished = false;
@@ -198,7 +202,12 @@ function renderResult() {
   setProgress();
   const record = saveChallengeRecord(state.dateKey, { score: state.score, total: TOTAL });
   trackChallengeCompleted({ score: state.score, total: TOTAL });
-  const shareText = `I scored ${state.score}/${TOTAL} in the DexShuffle Daily Pokémon Challenge (${state.dateKey}). Can you beat it? ${location.origin}/daily-challenge/`;
+  const shareUrl = `${location.origin}/daily-challenge/?score=${state.score}&d=${state.dateKey}`;
+  updateUrl('/daily-challenge/', [
+    ['score', state.score],
+    ['d', state.dateKey],
+  ]);
+  const shareText = `I scored ${state.score}/${TOTAL} on the DexShuffle Daily Pokémon Challenge (${state.dateKey}). Can you beat it?`;
   els.stage.innerHTML = `
     <div class="challenge-result">
       <span class="eyebrow">${escapeHtml(state.dateKey)}</span>
@@ -217,9 +226,30 @@ function renderResult() {
     shareResult({
       title: 'DexShuffle Daily Challenge',
       text: shareText,
-      url: location.href,
+      url: shareUrl,
     });
   });
+}
+
+function renderSharedResult(score, dateKey) {
+  const isToday = dateKey === state.dateKey;
+  state.finished = true;
+  els.date.textContent = `Shared result · ${dateKey}`;
+  els.progressText.textContent = `Shared result · ${score} / ${TOTAL}`;
+  els.progress.style.width = '100%';
+  els.score.textContent = '';
+  els.stage.innerHTML = `
+    <div class="challenge-result">
+      <span class="eyebrow">Shared result · ${escapeHtml(dateKey)}</span>
+      <h3>${score} / ${TOTAL}</h3>
+      <p>${score === TOTAL ? 'A perfect run was scored on this challenge.' : 'Someone scored this on the challenge. Can you beat it?'}</p>
+      <p class="muted">${isToday ? "This is today's challenge — your score will be saved in this browser." : 'You are looking at a past challenge, so only today\'s questions can be played.'}</p>
+      <div class="result-actions">
+        <button type="button" class="button button-primary" id="challenge-shared-play">Play today's challenge</button>
+        <a class="button button-secondary" href="/collection/">Open Collection</a>
+      </div>
+    </div>`;
+  els.stage.querySelector('#challenge-shared-play')?.addEventListener('click', start);
 }
 
 async function init() {
@@ -232,6 +262,17 @@ async function init() {
     return;
   }
   state.questions = buildQuestions(state.dateKey);
+
+  const query = getQuery();
+  const sharedScore = Number(query.get('score'));
+  const sharedDate = query.get('d');
+  const validDate = /^\d{4}-\d{2}-\d{2}$/.test(sharedDate || '');
+
+  if (Number.isInteger(sharedScore) && sharedScore >= 0 && sharedScore <= TOTAL) {
+    renderSharedResult(sharedScore, validDate ? sharedDate : state.dateKey);
+    return;
+  }
+
   renderIntro();
   setProgress();
 }
