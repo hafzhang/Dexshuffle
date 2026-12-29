@@ -18,6 +18,7 @@ export function createPage({
   activeKey = null,
   faqs = [],
   data = null,
+  dataAttrs = '',
 }) {
   return {
     type,
@@ -37,6 +38,7 @@ export function createPage({
     activeKey: activeKey || type,
     faqs,
     data,
+    dataAttrs,
   };
 }
 

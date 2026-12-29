@@ -1,6 +1,6 @@
 // 构建期共享 HTML 工具：转义、属性徽章、路径与基础组件。
 
-import { TYPE_META } from '../../site/assets/content.js';
+import { TYPE_META, TYPE_ORDER } from '../../site/assets/content.js';
 
 export const GEN_REGIONS = {
   1: 'Kanto',
@@ -95,3 +95,92 @@ export function pokemonCardHtml(entry, { eager = false } = {}) {
       <div class="type-row">${entry.types.map((type) => typeBadge(type)).join('')}</div>
     </a>`;
 }
+
+// 由 types.json 的 damageRelations 计算防守倍率，避免手写属性克制表。
+export function defensiveMultipliers(types, chart) {
+  const result = new Map();
+  for (const attack of TYPE_ORDER) {
+    let multiplier = 1;
+    for (const defend of types) {
+      const relations = chart[defend]?.damageRelations;
+      if (!relations) continue;
+      if (relations.noDamageFrom.includes(attack)) multiplier *= 0;
+      else if (relations.halfDamageFrom.includes(attack)) multiplier *= 0.5;
+      else if (relations.doubleDamageFrom.includes(attack)) multiplier *= 2;
+    }
+    result.set(attack, multiplier);
+  }
+  return result;
+}
+
+export function groupByMultiplier(multipliers) {
+  const groups = new Map([
+    [4, []],
+    [2, []],
+    [1, []],
+    [0.5, []],
+    [0.25, []],
+    [0, []],
+  ]);
+  for (const [type, value] of multipliers) {
+    const key = groups.has(value) ? value : 1;
+    groups.get(key).push(type);
+  }
+  return groups;
+}
+
+const MULTIPLIER_LABELS = {
+  4: '4× damage',
+  2: '2× weak',
+  1: '1× neutral',
+  0.5: '0.5× resist',
+  0.25: '0.25× resist',
+  0: '0× immune',
+};
+
+export function matchupHtml(multipliers, { neutral = false } = {}) {
+  const groups = groupByMultiplier(multipliers);
+  const order = neutral ? [4, 2, 1, 0.5, 0.25, 0] : [4, 2, 0.5, 0.25, 0];
+  return `<ul class="matchup-list">
+    ${order
+      .filter((value) => groups.get(value)?.length)
+      .map(
+        (value) => `<li class="matchup-row">
+          <span class="matchup-label">${MULTIPLIER_LABELS[value]}</span>
+          <span class="type-row">${groups
+            .get(value)
+            .map((type) => typeBadge(type, { link: true }))
+            .join('')}</span>
+        </li>`,
+      )
+      .join('')}
+  </ul>`;
+}
+
+function relationRow(label, list) {
+  if (!list?.length) return '';
+  return `<li class="matchup-row"><span class="matchup-label">${label}</span><span class="type-row">${list
+    .map((value) => typeBadge(value, { link: true }))
+    .join('')}</span></li>`;
+}
+
+export function relationRowsHtml(chart, type) {
+  const relations = chart[type]?.damageRelations;
+  if (!relations) return '';
+  return `<ul class="matchup-list">
+    ${relationRow('Strong against', relations.doubleDamageTo)}
+    ${relationRow('Not very effective', relations.halfDamageTo)}
+    ${relationRow('No effect on', relations.noDamageTo)}
+  </ul>`;
+}
+
+export function defenseRowsHtml(chart, type) {
+  const relations = chart[type]?.damageRelations;
+  if (!relations) return '';
+  return `<ul class="matchup-list">
+    ${relationRow('Weak to', relations.doubleDamageFrom)}
+    ${relationRow('Resists', relations.halfDamageFrom)}
+    ${relationRow('Immune to', relations.noDamageFrom)}
+  </ul>`;
+}
+

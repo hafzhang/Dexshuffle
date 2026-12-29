@@ -7,11 +7,13 @@ import { TYPE_SEO_CONTENT } from './type-content.mjs';
 import {
   GEN_REGIONS,
   POKEDEX_PATH,
+  defenseRowsHtml,
   escapeHtml,
   formatNumber,
   genPath,
   heroHtml,
   pokemonPath,
+  relationRowsHtml,
   typeBadge,
   typeName,
   typePath,
@@ -29,7 +31,7 @@ function comboList(entries) {
   return [...combos.values()].sort((a, b) => b.count - a.count || a.types.join('|').localeCompare(b.types.join('|')));
 }
 
-function typeBody({ type, entries, allEntries }) {
+function typeBody({ type, entries, allEntries, chart }) {
   const meta = TYPE_META[type];
   const content = TYPE_SEO_CONTENT[type] || {
     intro: `${meta.name}-type Pokémon are part of the 18-type Pokémon system and appear across multiple generations.`,
@@ -79,6 +81,18 @@ function typeBody({ type, entries, allEntries }) {
         <h2>${meta.name}-type overview</h2>
         <p>${escapeHtml(content.intro)}</p>
         <p>Across the current dataset, ${formatNumber(entries.length)} of the ${formatNumber(allEntries.length)} species have the ${meta.name} type, including ${formatNumber(dual)} dual-type Pokémon. Use the breakdowns below to browse by generation or type pairing, or open the full <a href="${POKEDEX_PATH}">Pokédex</a>.</p>
+      </div>
+      <div class="detail-layout">
+        <section class="panel detail-panel" aria-labelledby="type-attack-heading">
+          <h2 id="type-attack-heading">Attacking with ${meta.name} moves</h2>
+          <p>Effectiveness of ${meta.name}-type attacks against each defending type, generated from the same damage-relation data used by the tools.</p>
+          ${relationRowsHtml(chart, type)}
+        </section>
+        <section class="panel detail-panel" aria-labelledby="type-defend-heading">
+          <h2 id="type-defend-heading">Defending as a ${meta.name} type</h2>
+          <p>How a single ${meta.name} type takes damage. Dual-type Pokémon multiply these values, so their weaknesses can differ from the list below.</p>
+          ${defenseRowsHtml(chart, type)}
+        </section>
       </div>
       <div class="section-head">
         <h2 id="type-gen-heading">${meta.name}-type Pokémon by generation</h2>
@@ -156,7 +170,7 @@ function typeBody({ type, entries, allEntries }) {
   </section>`;
 }
 
-export function generateTypePages(pokemon) {
+export function generateTypePages(pokemon, chart) {
   const policy = SEO_POLICY.pokemonType;
   if (!policy?.enabled) return [];
 
@@ -176,7 +190,7 @@ export function generateTypePages(pokemon) {
         { name: 'Pokédex', path: POKEDEX_PATH },
         { name: `${meta.name} Type`, path: typePath(type) },
       ],
-      body: typeBody({ type, entries, allEntries: pokemon }),
+      body: typeBody({ type, entries, allEntries: pokemon, chart }),
       indexable: Boolean(policy.indexable),
       script: null,
       ogImage: '/og/home.png',

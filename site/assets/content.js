@@ -98,17 +98,33 @@ export const TOOLS = [
   },
 ];
 
+export const COLLECTION = {
+  key: 'collection',
+  slug: 'collection',
+  href: '/collection/',
+  nav: 'Collection',
+  name: 'My Pokémon Collection',
+};
+
+export const CHALLENGE = {
+  key: 'challenge',
+  slug: 'daily-challenge',
+  href: '/daily-challenge/',
+  nav: 'Daily Challenge',
+  name: 'Daily Pokémon Challenge',
+};
+
 export const PAGE_META = {
   home: {
     key: 'home',
     slug: '',
     path: '/',
-    title: 'Random Pokémon Generator – Pick Random Pokémon (Gen 1–9)',
+    title: 'Random Pokémon Generator – Discover Any Pokémon | DexShuffle',
     description:
-      'Generate a random Pokémon in one click, or filter by generation, type and Legendary status. Free, instant, no signup.',
+      'Generate a random Pokémon instantly, reroll with one click, collect your favourites and share results. Filter by generation, type and Legendary status.',
     h1: 'Random Pokémon Generator',
     ogTitle: 'Random Pokémon Generator',
-    ogSubtitle: 'Pick one random Pokémon from all 1,025 species.',
+    ogSubtitle: 'Discover a random Pokémon. Collect them all.',
     script: 'home.js',
     faqKey: 'home',
   },
@@ -164,13 +180,39 @@ export const PAGE_META = {
     script: 'names.js',
     faqKey: 'names',
   },
+  collection: {
+    key: 'collection',
+    slug: 'collection',
+    path: '/collection/',
+    title: 'My Pokémon Collection – Track Caught & Shiny Pokémon | DexShuffle',
+    description:
+      'Track the Pokémon you collect while using DexShuffle. See completion, shiny counts, draw history and find the Pokémon you still need.',
+    h1: 'My Pokémon Collection',
+    ogTitle: 'My Pokémon Collection',
+    ogSubtitle: 'Track every Pokémon and shiny you collect.',
+    script: 'collection.js',
+    faqKey: 'collection',
+  },
+  challenge: {
+    key: 'challenge',
+    slug: 'daily-challenge',
+    path: '/daily-challenge/',
+    title: 'Daily Pokémon Challenge – Who\'s That Pokémon? | DexShuffle',
+    description:
+      'Play the daily Pokémon challenge: 10 silhouette questions that change every day. Score yourself, share your result and come back tomorrow.',
+    h1: 'Daily Pokémon Challenge',
+    ogTitle: 'Daily Pokémon Challenge',
+    ogSubtitle: "10 questions a day. Who's that Pokémon?",
+    script: 'challenge.js',
+    faqKey: 'challenge',
+  },
 };
 
 export const FAQ_BY_PAGE = {
   home: [
     {
       q: 'How do I use the Random Pokémon Generator?',
-      a: 'Pick a generation (or keep All generations), optionally add up to two types and a Legendary filter, then press Generate Pokémon. The tool filters the 1,025 species first and draws one uniformly at random; the result card shows its base stats, alternate forms as text, and a Shiny artwork toggle. No signup or external API call is needed after the page loads.',
+      a: 'Open the page and a Pokémon is already drawn for you. Press Random again for a fresh uniform draw, Shiny random to force the shiny artwork, or use the previous and next buttons to step through your recent draws. Generation, type and Legendary filters narrow the pool before every draw, and the result card shows base stats plus a Shiny toggle.',
     },
     {
       q: 'What can I filter by on this page?',
@@ -263,6 +305,42 @@ export const FAQ_BY_PAGE = {
     {
       q: 'How do I copy names or share a batch?',
       a: 'Use Copy name next to a single result, or Copy all to copy the 10 names separated by line breaks. Copy share link copies a URL containing the seed so someone else can open the exact same list.',
+    },
+  ],
+  collection: [
+    {
+      q: 'Where is my collection stored?',
+      a: 'Your collection lives in this browser using localStorage. It is not uploaded to a server, so clearing site data, using private browsing or switching devices will not carry your collection over. There is no account and no cloud sync yet.',
+    },
+    {
+      q: 'Do shiny Pokémon count separately?',
+      a: 'Yes. Normal and shiny versions of the same species are stored as two separate entries, so a shiny Pikachu does not fill the normal Pikachu slot. The collection page reports normal, shiny and total counts and shows completion out of 1,025 species.',
+    },
+    {
+      q: 'How do I find Pokémon I have not collected yet?',
+      a: 'Switch the status filter to Not collected. You can combine it with a generation or type filter, then press Random uncollected to draw one Pokémon from the missing pool and add it to your collection.',
+    },
+    {
+      q: 'Can I remove everything and start again?',
+      a: 'Yes. Clear collection removes every saved entry from this browser after a confirmation prompt. It does not affect your draw history or daily challenge scores, and it cannot be undone.',
+    },
+  ],
+  challenge: [
+    {
+      q: 'How does the daily challenge pick its questions?',
+      a: 'Each day uses the date as a seed, so every visitor sees the same 10 questions and the same four answer options for that date. A new set is generated automatically the next day.',
+    },
+    {
+      q: 'Can I replay today\'s challenge?',
+      a: 'Yes. You can restart the same 10 questions as often as you like, but only your best score for the date is saved locally. Come back the next day for a different set of Pokémon.',
+    },
+    {
+      q: 'Are these answers saved online?',
+      a: 'No. Scores are stored in this browser only and are used for personal tracking. They are not ranked, cannot be verified and are not shared with a server.',
+    },
+    {
+      q: 'What is a silhouette question?',
+      a: 'You see the Pokémon artwork darkened to a silhouette and pick its name from four options. After answering, the full colour artwork, the correct name and a link to the Pokémon detail page are revealed.',
     },
   ],
 };

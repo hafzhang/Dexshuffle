@@ -5,9 +5,11 @@ import { SEO_POLICY } from './index-policy.mjs';
 import {
   GEN_REGIONS,
   POKEDEX_PATH,
+  defensiveMultipliers,
   escapeHtml,
   formatNumber,
   genPath,
+  matchupHtml,
   pokemonCardHtml,
   pokemonPath,
   statRowsHtml,
@@ -66,7 +68,32 @@ function statusLabel(entry) {
   return 'Standard';
 }
 
-function detailBody({ entry, chain, related, prev, next, totalSpecies }) {
+const STAT_KEYS = [
+  ['hp', 'HP'],
+  ['attack', 'Attack'],
+  ['defense', 'Defense'],
+  ['specialAttack', 'Sp. Atk'],
+  ['specialDefense', 'Sp. Def'],
+  ['speed', 'Speed'],
+];
+
+function comparisonRows(entry, averages) {
+  return STAT_KEYS.map(([key, label]) => {
+    const value = entry.stats[key];
+    const average = Math.round(averages[key] || 0);
+    const delta = value - average;
+    const sign = delta > 0 ? '+' : '';
+    const tone = delta > 0 ? 'is-high' : delta < 0 ? 'is-low' : '';
+    return `<tr>
+      <th scope="row">${label}</th>
+      <td>${value}</td>
+      <td class="muted">${average}</td>
+      <td class="${tone}">${sign}${delta}</td>
+    </tr>`;
+  }).join('');
+}
+
+function detailBody({ entry, chain, related, prev, next, totalSpecies, chart, averages }) {
   const region = GEN_REGIONS[entry.gen];
   const types = entry.types.map(typeName).join(' / ');
   const typePhrase = `${articleFor(typeName(entry.types[0]))} ${types}-type`;
@@ -150,7 +177,9 @@ function detailBody({ entry, chain, related, prev, next, totalSpecies }) {
           </dl>
           <div class="result-actions">
             <a class="button button-primary" href="/?gen=${entry.gen}&type=${escapeHtml(primaryType)}&r=${entry.id}">Generate this Pokémon</a>
-            <a class="button button-secondary" href="/pokemon-generator/?gen=${entry.gen}&type=${escapeHtml(primaryType)}">Filter in Generator</a>
+            <a class="button button-secondary" href="/?type=${escapeHtml(primaryType)}">Random ${escapeHtml(typeName(primaryType))} Pokémon</a>
+            <button type="button" class="button button-secondary" id="detail-collect" data-shiny="0">Add to Collection</button>
+            <button type="button" class="button button-secondary" id="detail-collect-shiny" data-shiny="1">Add shiny</button>
           </div>
         </div>
       </div>
@@ -169,6 +198,24 @@ function detailBody({ entry, chain, related, prev, next, totalSpecies }) {
           <section class="panel detail-panel" aria-labelledby="abilities-heading">
             <h2 id="abilities-heading">Abilities</h2>
             <ul class="ability-list">${abilities}</ul>
+          </section>
+          <section class="panel detail-panel" aria-labelledby="effectiveness-heading">
+            <h2 id="effectiveness-heading">Type effectiveness</h2>
+            <p>Incoming damage from each attacking type, after combining ${entry.types.map((type) => escapeHtml(typeName(type))).join(' and ')}. Values come from the same damage-relation data used across the site.</p>
+            ${matchupHtml(defensiveMultipliers(entry.types, chart))}
+          </section>
+          <section class="panel detail-panel" aria-labelledby="compare-heading">
+            <h2 id="compare-heading">Stats compared with other ${escapeHtml(typeName(primaryType))} types</h2>
+            <p>Average base stats for all ${formatNumber(averages.count)} ${escapeHtml(typeName(primaryType))}-type Pokémon in the dataset.</p>
+            <div class="table-wrap compare-wrap">
+              <table class="compare-table">
+                <caption>${escapeHtml(entry.name)} base stats against the ${escapeHtml(typeName(primaryType))}-type average</caption>
+                <thead>
+                  <tr><th scope="col">Stat</th><th scope="col">${escapeHtml(entry.name)}</th><th scope="col">Type avg</th><th scope="col">Diff</th></tr>
+                </thead>
+                <tbody>${comparisonRows(entry, averages)}</tbody>
+              </table>
+            </div>
           </section>
           <section class="panel detail-panel" aria-labelledby="forms-heading">
             <h2 id="forms-heading">Forms</h2>
@@ -210,13 +257,14 @@ function detailBody({ entry, chain, related, prev, next, totalSpecies }) {
   </article>`;
 }
 
-export function generatePokemonDetailPages(pokemon) {
+export function generatePokemonDetailPages(pokemon, chart) {
   const policy = SEO_POLICY.pokemon;
   if (!policy?.enabled) return [];
 
   const sorted = [...pokemon].sort((a, b) => a.id - b.id);
   const chains = new Map();
   const byType = new Map();
+  const typeAverages = new Map();
   for (const entry of sorted) {
     if (!chains.has(entry.evolutionChainId)) chains.set(entry.evolutionChainId, []);
     chains.get(entry.evolutionChainId).push(entry);
@@ -224,6 +272,15 @@ export function generatePokemonDetailPages(pokemon) {
       if (!byType.has(type)) byType.set(type, []);
       byType.get(type).push(entry);
     }
+  }
+  for (const [type, entries] of byType) {
+    const totals = { hp: 0, attack: 0, defense: 0, specialAttack: 0, specialDefense: 0, speed: 0 };
+    for (const entry of entries) {
+      for (const key of Object.keys(totals)) totals[key] += entry.stats[key];
+    }
+    const averages = { count: entries.length };
+    for (const key of Object.keys(totals)) averages[key] = totals[key] / entries.length;
+    typeAverages.set(type, averages);
   }
 
   const limit = Number.isInteger(policy.rolloutLimit) ? policy.rolloutLimit : sorted.length;
@@ -268,9 +325,12 @@ export function generatePokemonDetailPages(pokemon) {
         prev,
         next,
         totalSpecies: sorted.length,
+        chart,
+        averages: typeAverages.get(entry.types[0]) || { count: 0 },
       }),
       indexable: Boolean(policy.indexable && index < limit && hasCompletePokemonData(entry)),
-      script: null,
+      script: 'detail.js',
+      dataAttrs: `data-pokemon-id="${entry.id}" data-pokemon-name="${escapeHtml(entry.name)}" data-pokemon-gen="${entry.gen}" data-pokemon-types="${escapeHtml(entry.types.join(','))}"`,
       ogImage: entry.sprite,
       ogImageWidth: 475,
       ogImageHeight: 475,

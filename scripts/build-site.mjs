@@ -6,6 +6,8 @@ import { access, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import {
+  CHALLENGE,
+  COLLECTION,
   FAQ_BY_PAGE,
   NAME_PREFIXES,
   NAME_ROOTS,
@@ -122,11 +124,20 @@ function faqHtml(faqs) {
 }
 
 function navItems() {
-  const [home, ...rest] = TOOLS;
-  return [home, POKEDEX, ...rest];
+  return {
+    home: TOOLS[0],
+    tools: TOOLS.slice(1),
+    pokedex: POKEDEX,
+    collection: COLLECTION,
+    challenge: CHALLENGE,
+  };
 }
 
 function headerHtml(activeKey) {
+  const { home, tools, pokedex, collection, challenge } = navItems();
+  const toolActive = tools.some((tool) => tool.key === activeKey);
+  const link = (item, label = item.nav) =>
+    `<li><a class="nav-link" href="${item.href}"${item.key === activeKey ? ' aria-current="page"' : ''}>${escapeHtml(label)}</a></li>`;
   return `
   <header class="site-header">
     <div class="container header-inner">
@@ -136,12 +147,23 @@ function headerHtml(activeKey) {
       </a>
       <nav aria-label="Primary">
         <ul class="nav-list">
-          ${navItems()
-            .map(
-              (item) =>
-                `<li><a class="nav-link" href="${item.href}"${item.key === activeKey ? ' aria-current="page"' : ''}>${escapeHtml(item.nav)}</a></li>`,
-            )
-            .join('')}
+          ${link(home, 'Random')}
+          <li class="nav-dropdown">
+            <details${toolActive ? ' open' : ''}>
+              <summary class="nav-link"${toolActive ? ' aria-current="true"' : ''}>Random Tools</summary>
+              <ul class="nav-menu">
+                ${tools
+                  .map(
+                    (tool) =>
+                      `<li><a href="${tool.href}"${tool.key === activeKey ? ' aria-current="page"' : ''}>${escapeHtml(tool.name)}</a></li>`,
+                  )
+                  .join('')}
+              </ul>
+            </details>
+          </li>
+          ${link(pokedex)}
+          ${link(collection)}
+          ${link(challenge)}
         </ul>
       </nav>
     </div>
@@ -158,6 +180,8 @@ function footerHtml() {
           <h2>Tools</h2>
           <ul class="footer-links">
             ${TOOLS.map((tool) => `<li><a href="${tool.href}">${escapeHtml(tool.name)}</a></li>`).join('')}
+            <li><a href="${COLLECTION.href}">${escapeHtml(COLLECTION.name)}</a></li>
+            <li><a href="${CHALLENGE.href}">${escapeHtml(CHALLENGE.name)}</a></li>
           </ul>
         </div>
         <div>
@@ -290,7 +314,7 @@ ${robotsMeta}  <meta name="theme-color" content="#4f46e5">
     )
     .join('\n  ')}
 </head>
-<body data-page="${escapeHtml(page.activeKey)}">
+<body ${page.dataAttrs ? `${page.dataAttrs} ` : ''}data-page="${escapeHtml(page.activeKey)}">
   <a class="skip-link" href="#main">Skip to main content</a>
   ${headerHtml(page.activeKey)}
   <main id="main">
@@ -324,9 +348,9 @@ function homeBody(allPokemon) {
   ${heroHtml({
     eyebrow: 'Free · No signup · 1,025 species',
     title: meta.h1,
-    lead: 'Pick a random Pokémon from all 1,025 species. Filter by generation, type, or Legendary status — then generate in one click.',
-    points: ['Gen 1–9', 'Type filters', 'Uniform crypto draws', 'Shareable links'],
-    actions: `<p class="hero-cta"><a class="button button-secondary" href="${POKEDEX.href}">Browse all 1,025 Pokémon</a></p>`,
+    lead: 'Discover a random Pokémon the moment the page loads. Reroll instantly, force a shiny, then collect and revisit every Pokémon you draw.',
+    points: ['Instant result', 'Shiny random', 'Draw history', 'Local collection'],
+    actions: `<p class="hero-cta"><a class="button button-secondary" href="${POKEDEX.href}">Browse all 1,025 Pokémon</a> <a class="button button-secondary" href="${COLLECTION.href}">My Collection</a></p>`,
   })}
   <section class="section" aria-labelledby="home-tool-heading">
     <div class="container">
@@ -354,12 +378,29 @@ function homeBody(allPokemon) {
               <button type="button" class="button button-secondary" id="home-reset">Reset filters</button>
             </div>
           </div>
-          <div class="result-area" id="home-result">
-            <div class="empty-state">
-              <div class="empty-icon" aria-hidden="true">✦</div>
-              <h3>Ready when you are</h3>
-              <p>Click “Generate Pokémon” to pick your first Pokémon from the current pool.</p>
+          <div class="result-column">
+            <div class="result-area" id="home-result" aria-live="polite">
+              <div class="empty-state">
+                <div class="empty-icon" aria-hidden="true">✦</div>
+                <h3>Drawing your first Pokémon…</h3>
+                <p>Your random Pokémon appears here as soon as the local data finishes loading.</p>
+              </div>
             </div>
+            <div class="draw-actions" id="home-actions" hidden>
+              <div class="draw-actions-primary">
+                <button type="button" class="button button-primary" id="home-again">Random again</button>
+                <button type="button" class="button button-secondary" id="home-shiny-random">Shiny random</button>
+                <button type="button" class="button button-secondary" id="home-collect">Add to Collection</button>
+              </div>
+              <div class="draw-actions-secondary">
+                <button type="button" class="button button-ghost" id="home-prev">← Previous</button>
+                <button type="button" class="button button-ghost" id="home-next">Next →</button>
+                <button type="button" class="button button-ghost" id="home-copy-name">Copy name</button>
+                <button type="button" class="button button-ghost" id="home-share">Share</button>
+              </div>
+              <p class="draw-stats" id="home-stats" aria-live="polite"></p>
+            </div>
+            <section class="draw-history" id="home-history" aria-label="Recent draws"></section>
           </div>
         </div>
       </div>
@@ -730,6 +771,111 @@ function namesBody() {
   ${moreToolsHtml('names')}`;
 }
 
+function collectionBody() {
+  const meta = PAGE_META.collection;
+  return `
+  ${heroHtml({
+    eyebrow: 'Local collection · No account needed',
+    title: meta.h1,
+    lead: 'Every Pokémon you add from the generator, spinner, quiz or detail pages is saved in this browser. Track completion, shiny finds and the Pokémon you still need.',
+    points: ['Normal + shiny slots', 'Completion out of 1,025', 'Filter uncollected', 'Random missing pick'],
+    actions: `<p class="hero-cta"><a class="button button-primary" href="/">Draw a Pokémon</a> <a class="button button-secondary" href="${POKEDEX.href}">Open the Pokédex</a></p>`,
+  })}
+  <section class="section" aria-labelledby="collection-heading">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="collection-heading">Your collection</h2>
+        <p>Saved with localStorage in this browser. Clearing site data or switching devices starts a new collection.</p>
+      </div>
+      <div class="collection-stats" aria-live="polite">
+        <div class="collection-stat"><strong id="collection-total">0</strong><span>Collected</span></div>
+        <div class="collection-stat"><strong id="collection-shiny">0</strong><span>Shiny</span></div>
+        <div class="collection-stat"><strong id="collection-completion">0%</strong><span>Completion</span></div>
+        <div class="collection-stat"><strong id="collection-draws">0</strong><span>All-time draws</span></div>
+      </div>
+      <div class="panel collection-controls">
+        <div class="roster-search-wrap">
+          <label class="sr-only" for="collection-search">Search your collection</label>
+          <input class="search-input" id="collection-search" type="search" placeholder="Search by name or number" autocomplete="off">
+        </div>
+        <div class="field">
+          <label class="field-label" for="collection-gen">Generation</label>
+          <select id="collection-gen">${genOptionsHtml('all')}</select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="collection-type">Type</label>
+          <select id="collection-type">
+            <option value="all">All types</option>
+            ${TYPE_ORDER.map((type) => `<option value="${type}">${escapeHtml(TYPE_META[type].name)}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="collection-status">Status</label>
+          <select id="collection-status">
+            <option value="all">All Pokémon</option>
+            <option value="collected">Collected</option>
+            <option value="missing">Not collected</option>
+            <option value="shiny">Shiny collected</option>
+          </select>
+        </div>
+        <div class="toolbar">
+          <button type="button" class="button button-primary" id="collection-random">Random uncollected</button>
+          <button type="button" class="button button-secondary" id="collection-clear">Clear collection</button>
+        </div>
+      </div>
+      <p class="roster-count" id="collection-count" aria-live="polite">Loading your collection…</p>
+      <div class="pokemon-grid" id="collection-grid"></div>
+      <div class="collection-empty" id="collection-empty" hidden>
+        <h3>Nothing here yet</h3>
+        <p>Draw a Pokémon and press <strong>Add to Collection</strong> to start. Normal and shiny versions are tracked separately.</p>
+        <a class="button button-primary" href="/">Draw your first Pokémon</a>
+      </div>
+      <div class="collection-pager">
+        <button type="button" class="button button-secondary" id="collection-more" hidden>Show more</button>
+      </div>
+    </div>
+  </section>
+  ${moreToolsHtml('collection')}`;
+}
+
+function challengeBody() {
+  const meta = PAGE_META.challenge;
+  return `
+  ${heroHtml({
+    eyebrow: 'New set every day · 10 questions',
+    title: meta.h1,
+    lead: "Who's that Pokémon? A new set of 10 silhouette questions is generated from today's date, so everyone playing today sees the same challenge.",
+    points: ['Same questions for everyone', '10 rounds', 'Best score saved locally', 'Share your result'],
+    actions: '',
+  })}
+  <section class="section" aria-labelledby="challenge-heading">
+    <div class="container narrow">
+      <div class="panel challenge-panel">
+        <div class="challenge-head">
+          <span class="eyebrow" id="challenge-date">Today's challenge</span>
+          <h2 id="challenge-heading">Who's That Pokémon?</h2>
+          <p class="muted" id="challenge-progress-text">Question 1 of 10</p>
+        </div>
+        <div class="progress-bar" aria-hidden="true"><span id="challenge-progress" style="width:0%"></span></div>
+        <div class="challenge-stage" id="challenge-stage">
+          <div class="empty-state">
+            <div class="empty-icon" aria-hidden="true">?</div>
+            <h3>Preparing today's challenge…</h3>
+            <p>Loading the Pokémon roster.</p>
+          </div>
+        </div>
+        <p class="challenge-score" id="challenge-score" aria-live="polite"></p>
+      </div>
+      <div class="panel detail-panel">
+        <h2>How the daily challenge works</h2>
+        <p>Each day is used as a seed, which fixes the order of the 10 Pokémon and their four answer options. That means the challenge is identical for every visitor on the same date, and a new one is generated tomorrow.</p>
+        <p>Your best score for today is stored in this browser only. Restart as often as you like, then compare with a friend using the share button after finishing.</p>
+      </div>
+    </div>
+  </section>
+  ${moreToolsHtml('challenge')}`;
+}
+
 function notFoundHtml() {
   return `<!doctype html>
 <html lang="en">
@@ -775,8 +921,12 @@ function generateToolPages(allPokemon) {
     generator: generatorBody(),
     quiz: quizBody(),
     names: namesBody(),
+    collection: collectionBody(),
+    challenge: challengeBody(),
   };
-  return ['home', 'wheel', 'generator', 'quiz', 'names'].map((key) => {
+  const indexable = { home: true, wheel: true, generator: true, quiz: true, names: true, collection: false, challenge: true };
+  const ogImage = { collection: '/og/home.png', challenge: '/og/home.png' };
+  return ['home', 'wheel', 'generator', 'quiz', 'names', 'collection', 'challenge'].map((key) => {
     const meta = PAGE_META[key];
     return createPage({
       type: 'tool',
@@ -787,9 +937,9 @@ function generateToolPages(allPokemon) {
       h1: meta.h1,
       body: bodies[key],
       breadcrumbs: key === 'home' ? [] : [{ name: meta.h1, path: meta.path }],
-      indexable: true,
+      indexable: indexable[key],
       script: meta.script,
-      ogImage: `/og/${meta.slug || 'home'}.png`,
+      ogImage: ogImage[key] || `/og/${meta.slug || 'home'}.png`,
       ogImageWidth: 1200,
       ogImageHeight: 630,
       ogTitle: meta.ogTitle,
@@ -813,6 +963,9 @@ async function writeStaticPage(page) {
 async function main() {
   pokemon = JSON.parse(await readFile(path.join(DATA_DIR, 'pokemon.json'), 'utf8'));
   manifest = JSON.parse(await readFile(path.join(DATA_DIR, 'manifest.json'), 'utf8'));
+  const typeChart = Object.fromEntries(
+    JSON.parse(await readFile(path.join(DATA_DIR, 'types.json'), 'utf8')).types.map((entry) => [entry.slug, entry]),
+  );
 
   await validateSourceData(pokemon, manifest, { publicDir: PUBLIC_DIR });
 
@@ -833,8 +986,8 @@ async function main() {
     ...generateToolPages(pokemon),
     ...generatePokedexPages(pokemon),
     ...generateGenerationPages(pokemon),
-    ...generateTypePages(pokemon),
-    ...generatePokemonDetailPages(pokemon),
+    ...generateTypePages(pokemon, typeChart),
+    ...generatePokemonDetailPages(pokemon, typeChart),
   ];
 
   await validatePageRegistry(pages, { assetsDir: SITE_ASSETS_DIR });
