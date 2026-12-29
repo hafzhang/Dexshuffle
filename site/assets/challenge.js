@@ -1,10 +1,9 @@
 // 每日挑战：以日期为种子生成当天固定的 10 道剪影题，本地记录最好成绩。
 
 import {
-  copyText,
   escapeHtml,
   loadPokemon,
-  showToast,
+  shareResult,
   typeBadgeHtml,
 } from './shared.js';
 import { getChallengeRecord, saveChallengeRecord } from './storage.js';
@@ -205,17 +204,12 @@ function renderResult() {
     </div>`;
   els.score.textContent = `Final score: ${state.score} / ${TOTAL}`;
   els.stage.querySelector('#challenge-restart')?.addEventListener('click', start);
-  els.stage.querySelector('#challenge-share')?.addEventListener('click', async () => {
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: 'DexShuffle Daily Challenge', text: shareText, url: location.href });
-        return;
-      } catch {
-        // 回退到复制
-      }
-    }
-    const ok = await copyText(shareText);
-    showToast(ok ? 'Result copied' : 'Copy the result from the dialog');
+  els.stage.querySelector('#challenge-share')?.addEventListener('click', () => {
+    shareResult({
+      title: 'DexShuffle Daily Challenge',
+      text: shareText,
+      url: location.href,
+    });
   });
 }
 

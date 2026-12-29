@@ -291,6 +291,74 @@ export function renderError(container, message) {
   `;
 }
 
+// 分享面板：直接展示可复制的文案与链接，不依赖 Web Share 是否可用。
+let shareDialog = null;
+
+function ensureShareDialog() {
+  if (shareDialog) return shareDialog;
+  shareDialog = document.createElement('dialog');
+  shareDialog.className = 'share-dialog';
+  shareDialog.innerHTML = `
+    <form method="dialog" class="share-dialog-inner">
+      <h2 class="share-title">Share your result</h2>
+      <textarea class="share-message" rows="3" readonly aria-label="Share text"></textarea>
+      <p class="share-hint muted">Copy the text below, or copy just the link. Some browsers also support the device share sheet.</p>
+      <div class="share-actions">
+        <button type="button" class="button button-primary share-copy-text">Copy text</button>
+        <button type="button" class="button button-secondary share-copy-link">Copy link</button>
+        <button type="button" class="button button-secondary share-native" hidden>Share via device</button>
+        <button value="close" class="button button-ghost share-close">Close</button>
+      </div>
+    </form>`;
+  document.body.appendChild(shareDialog);
+  shareDialog.addEventListener('click', (event) => {
+    if (event.target === shareDialog) shareDialog.close();
+  });
+  return shareDialog;
+}
+
+export function openSharePanel({ title = 'Share your result', text, url = location.href } = {}) {
+  const dialog = ensureShareDialog();
+  const message = `${text || ''}${text ? '\n' : ''}${url}`;
+  const titleNode = dialog.querySelector('.share-title');
+  const textarea = dialog.querySelector('.share-message');
+  const nativeButton = dialog.querySelector('.share-native');
+  titleNode.textContent = title;
+  textarea.value = message;
+
+  const canNative = typeof navigator.share === 'function';
+  nativeButton.hidden = !canNative;
+  nativeButton.onclick = async () => {
+    try {
+      await navigator.share({ title, text: text || message, url });
+    } catch (error) {
+      if (error?.name !== 'AbortError') showToast('Sharing was blocked — copy the text instead');
+    }
+  };
+
+  dialog.querySelector('.share-copy-text').onclick = async () => {
+    const ok = await copyText(message);
+    showToast(ok ? 'Result copied' : 'Select the text and copy it manually');
+    if (ok) textarea.select();
+  };
+  dialog.querySelector('.share-copy-link').onclick = async () => {
+    const ok = await copyText(url);
+    showToast(ok ? 'Link copied' : 'Select the link and copy it manually');
+  };
+
+  if (typeof dialog.showModal === 'function') {
+    if (!dialog.open) dialog.showModal();
+  } else {
+    dialog.setAttribute('open', '');
+  }
+  window.setTimeout(() => dialog.querySelector('.share-copy-text')?.focus(), 40);
+  return dialog;
+}
+
+export function shareResult(options) {
+  return openSharePanel(options);
+}
+
 function statRowsHtml(stats) {
   const keys = ['hp', 'attack', 'defense', 'specialAttack', 'specialDefense', 'speed'];
   const rows = keys

@@ -3,7 +3,6 @@
 import {
   announce,
   buildPool,
-  copyLinkWithToast,
   copyText,
   createResultCard,
   escapeHtml,
@@ -16,6 +15,7 @@ import {
   randomInt,
   renderEmpty,
   renderError,
+  shareResult,
   showToast,
   typeName,
   updateUrl,
@@ -363,19 +363,14 @@ function initActions() {
     showToast(ok ? `Copied “${state.current.name}”` : 'Copy the name from the dialog');
   });
 
-  els.share.addEventListener('click', async () => {
+  els.share.addEventListener('click', () => {
     if (!state.current) return;
     trackShare({ source: 'homepage', pokemon: state.current });
-    const text = `I drew ${state.current.name} (#${state.current.dexNumber}) on DexShuffle!`;
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: 'DexShuffle', text, url: location.href });
-        return;
-      } catch {
-        // 用户取消或不支持时回退到复制链接
-      }
-    }
-    await copyLinkWithToast();
+    shareResult({
+      title: 'Share your result',
+      text: `I drew ${state.current.name} (${state.current.dexNumber}) on DexShuffle!`,
+      url: location.href,
+    });
   });
 }
 

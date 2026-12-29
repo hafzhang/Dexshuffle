@@ -8,6 +8,7 @@ import {
   loadPokemon,
   randomInt,
   renderError,
+  shareResult,
   typeName,
   updateUrl,
   TYPE_META,
@@ -221,24 +222,18 @@ function renderResult() {
     },
   });
   const actions = card.querySelector('.result-actions');
-  if (navigator.share) {
-    const shareButton = document.createElement('button');
-    shareButton.type = 'button';
-    shareButton.className = 'button button-secondary';
-    shareButton.textContent = 'Share result';
-    shareButton.addEventListener('click', async () => {
-      try {
-        await navigator.share({
-          title: 'Which Pokémon Are You?',
-          text: `I got ${pokemon.name} (${typeName(winner)} type) in the Which Pokémon Are You quiz!`,
-          url: location.href,
-        });
-      } catch {
-        // 用户取消分享时不做处理
-      }
+  const shareButton = document.createElement('button');
+  shareButton.type = 'button';
+  shareButton.className = 'button button-secondary';
+  shareButton.textContent = 'Share result';
+  shareButton.addEventListener('click', () => {
+    shareResult({
+      title: 'Which Pokémon Are You?',
+      text: `I got ${pokemon.name} (${typeName(winner)} type) in the Which Pokémon Are You quiz!`,
+      url: location.href,
     });
-    actions.appendChild(shareButton);
-  }
+  });
+  actions.appendChild(shareButton);
   const retake = document.createElement('button');
   retake.type = 'button';
   retake.className = 'button button-primary';
