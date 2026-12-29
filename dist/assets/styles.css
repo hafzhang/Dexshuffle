@@ -1897,6 +1897,12 @@ a.type-badge:hover {
   transform: translate(-50%, 0);
 }
 
+.challenge-auto-note {
+  margin: 10px 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
 /* Share dialog */
 .share-dialog {
   width: min(92vw, 460px);

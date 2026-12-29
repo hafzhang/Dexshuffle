@@ -854,7 +854,7 @@ function challengeBody() {
         <div class="challenge-head">
           <span class="eyebrow" id="challenge-date">Today's challenge</span>
           <h2 id="challenge-heading">Who's That Pokémon?</h2>
-          <p class="muted" id="challenge-progress-text">Question 1 of 10</p>
+          <p class="muted" id="challenge-progress-text" aria-live="polite">Question 1 of 10</p>
         </div>
         <div class="progress-bar" aria-hidden="true"><span id="challenge-progress" style="width:0%"></span></div>
         <div class="challenge-stage" id="challenge-stage">

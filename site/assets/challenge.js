@@ -27,6 +27,7 @@ const state = {
   score: 0,
   answered: false,
   finished: false,
+  advanceTimer: null,
   dateKey: '',
 };
 
@@ -89,6 +90,7 @@ function setProgress() {
 }
 
 function renderIntro() {
+  window.clearTimeout(state.advanceTimer);
   els.stage.hidden = false;
   const record = getChallengeRecord(state.dateKey);
   const best = record ? `Your best today: <strong>${record.score} / ${TOTAL}</strong>` : 'No score saved for today yet.';
@@ -105,6 +107,7 @@ function renderIntro() {
 }
 
 function start() {
+  window.clearTimeout(state.advanceTimer);
   state.index = 0;
   state.score = 0;
   state.finished = false;
@@ -171,20 +174,26 @@ function answerQuestion(selectedId) {
       <div class="type-row">${current.answer.types.map(typeBadgeHtml).join('')}</div>
       <div class="result-actions">
         <a class="button button-secondary" href="/pokemon/${escapeHtml(current.answer.slug)}/">View ${escapeHtml(current.answer.name)}</a>
-        <button type="button" class="button button-primary" id="challenge-next">${state.index + 1 >= TOTAL ? 'See result' : 'Next question'}</button>
-      </div>`;
-    feedback.querySelector('#challenge-next')?.addEventListener('click', () => {
-      state.index += 1;
-      setProgress();
-      if (state.index >= TOTAL) renderResult();
-      else renderQuestion();
-    });
+      </div>
+      <p class="challenge-auto-note muted">${state.index + 1 >= TOTAL ? 'Showing your result…' : 'Next question in a moment…'}</p>`;
   }
   els.score.textContent = `Score: ${state.score} / ${TOTAL}`;
   setProgress();
+  scheduleAdvance();
+}
+
+function scheduleAdvance() {
+  window.clearTimeout(state.advanceTimer);
+  state.advanceTimer = window.setTimeout(() => {
+    state.index += 1;
+    if (state.index >= TOTAL) renderResult();
+    else renderQuestion();
+    setProgress();
+  }, 1500);
 }
 
 function renderResult() {
+  window.clearTimeout(state.advanceTimer);
   state.finished = true;
   setProgress();
   const record = saveChallengeRecord(state.dateKey, { score: state.score, total: TOTAL });
